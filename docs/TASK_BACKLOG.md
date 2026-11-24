@@ -1,5 +1,7 @@
 # UtahBills authoritative task backlog
 
+**November 23 production data readiness:** No candidate prepared: current official title conflicts remain; reconciliation safeguards are unchanged. Signed election certification is available, but roster identity/duplicate-district issues remain. Local production/rollback hashes pass; live re-verification blocked by HTTP 403. [Evidence, inventories and decisions](NOV23_PRODUCTION_READINESS.md).
+
 **November 23 scheduled-refresh repair — final local receipt:** PRs #37–39 merged test/documentation-only corrections at `e63995dd476c57506efb39f8842f2747dccd6c95`. Full [CI/Pages 45264078785](https://github.com/utahbug/UtahBills/actions/runs/45264078785) passed; live Main/Review returned 200 with noindex and unchanged application/style/catalog/Calendar hashes. No post-repair genuine schedule was available: latest inspected schedule November 22 acquired successfully but failed before publication; last fully successful schedule remains November 15. Scheduled end-to-end recovery remains pending. [Causes, assertions, source limitations and final receipt](NOV23_REFRESH_REPAIR.md). Cloudflare runtime/deployment/rollback evidence is unchanged. This post-publication receipt is local and recorded on PR #39, for inclusion in the next normal documentation update.
 
 Updated: November 9, 2026 (verified public release and UTAH BILLS 6 handoff). Application: **UtahBug**. This is the authoritative inventory of unfinished approved work, proposed ideas and deferred enhancements. [ROADMAP.md](../ROADMAP.md) remains the high-level strategy; this file supplies stable task IDs and acceptance criteria. Recording approval of a direction does **not** authorize automatic implementation. [UI_ACCEPTANCE_CHECKLIST.md](UI_ACCEPTANCE_CHECKLIST.md) tracks continuing UI observations, regression evidence and separate human acceptance.
@@ -91,6 +93,8 @@ Priority is a planning order, not a new defect-severity finding. Blocked tasks r
 ## 2. 2027 legislative-session readiness
 
 ### SESSION-002
+
+- **November 23 update:** Signed statewide canvass now supports election-result evidence; no import-ready 2027 roster. Endpoint has 108 rows, four duplicate district occupants and no stable links; preserve 2026 history and review affiliation contradictions. [Readiness evidence](NOV23_PRODUCTION_READINESS.md#election-certification-and-roster-readiness).
 
 **Verify and publish the official 2027 roster** — **High** · **Blocked**
 
@@ -356,6 +360,8 @@ TEST-001 is complete under the [Phase 6A acceptance decision](#test-001); its cr
 - **Phase 5B partial progress (October 25):** Contact route and owner-approved temporary email, documented correction procedure and empty substantive correction log prepared; see [verification](PHASE5B_VERIFICATION.md). Real email send/receipt and monitoring assignments remain owner acceptance. All four independent editorial reviews remain pending; RELEASE-001 is not complete. **Follow-up pre-release correction:** the owner requested displaying contact@utahbug.com while mailto still targets kenroberts@live.com during testing. Branded mailbox operation is unverified; owner configuration, real delivery testing and approval must precede aligning/activating it. This mismatch remains open. The approved shared Lucide Contact envelope provides a 44px header target; focused sticky/navigation checks are recorded in Phase 5B verification. It does not complete human accessibility acceptance.
 
 ### RELEASE-002
+
+- **November 23 next data release:** **Blocked; no candidate.** Latest successful genuine schedule November 15 (43749346005). November 23 schedule fails official titles and snapshot push; 101 Calendar events reported but not published. Require authoritative title reconciliation, accepted dated data, live production verification and mandatory candidate/source/indexing/frozen-interface checks. Do not relax validation or auto-promote 304 title-agreeing pairs. [Exact inventory and package evidence](NOV23_PRODUCTION_READINESS.md).
 
 **Verify release data completeness and freshness** — **Medium** · **Current release assessment verified; ongoing freshness/operational acceptance remains open**
 

@@ -1,0 +1,636 @@
+{
+  "checkedAt": "2026-11-24T03:44:30.346916+00:00",
+  "decision": "blocked-no-candidate",
+  "candidate": null,
+  "applicationDataModified": false,
+  "workflowsStarted": false,
+  "cloudflareModified": false,
+  "sources": {
+    "requests": {
+      "url": "https://le.utah.gov/data/2027GS/filelist.json",
+      "finalUrl": "https://le.utah.gov/data/2027GS/filelist.json",
+      "status": 200,
+      "sha256": "257a327bd76a0f94edc0660ca3267587764835f8178bf27007977de55f2a8aa8",
+      "bytes": 29865,
+      "retrievedAt": "2026-11-24T03:38:45.802004+00:00"
+    },
+    "statuses": {
+      "url": "https://le.utah.gov/bills/billSearch.jsp?sess=2027GS&disp=all&sub=all",
+      "finalUrl": "https://le.utah.gov/bills/billSearch.jsp?sess=2027GS&disp=all&sub=all",
+      "status": 200,
+      "sha256": "5ed29deb65a5863780d2d62b1e689b70492600f9d43fc7826b46c6f6a581253b",
+      "bytes": 131431,
+      "retrievedAt": "2026-11-24T03:38:45.986956+00:00"
+    },
+    "introduced": {
+      "url": "https://le.utah.gov/data/2027GS/billlist.json",
+      "finalUrl": "https://le.utah.gov/data/2027GS/billlist.json",
+      "status": 200,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "bytes": 2,
+      "retrievedAt": "2026-11-24T03:38:45.785537+00:00"
+    },
+    "roster2027": {
+      "url": "https://le.utah.gov/asp/roster/roster.asp?year=2027",
+      "finalUrl": "https://le.utah.gov/asp/roster/roster.asp?year=2027",
+      "status": 200,
+      "sha256": "e749d44a810844c9af19b8135753fdb986c53a1f4a1d9c2bd922003a4b23f4b8",
+      "bytes": 40396,
+      "retrievedAt": "2026-11-24T03:38:45.868670+00:00"
+    },
+    "certification": {
+      "url": "https://www.utah.gov/pmn/files/1522219.pdf",
+      "finalUrl": "https://www.utah.gov/pmn/files/1522219.pdf",
+      "status": 200,
+      "sha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "bytes": 950908,
+      "retrievedAt": "2026-11-24T03:38:46.202715+00:00"
+    }
+  },
+  "currentSourceDiagnosis": {
+    "requestCount": 306,
+    "statusCount": 306,
+    "introducedCount": 0,
+    "titleConflicts": [
+      {
+        "trackingID": "YKJMYBKKRR",
+        "requestTitle": "Immigration Amendments",
+        "statusTitle": "Guest Worker and Sponsored Resident Amendments",
+        "status": "In Process"
+      },
+      {
+        "trackingID": "SJKUSJKOGY",
+        "requestTitle": "State Veterans Nursing Home Amendments",
+        "statusTitle": "State Veterans Nursing Home Capacity Amendments",
+        "status": "In Process"
+      }
+    ],
+    "missingStatus": [],
+    "agreeingTitleCount": 304
+  },
+  "savedRequestsVsProduction": {
+    "production": {
+      "verified": 282,
+      "observed": 1,
+      "checkedAt": "2026-11-08T22:36:06.519370+00:00"
+    },
+    "github": {
+      "verified": 289,
+      "observed": 2,
+      "checkedAt": "2026-11-15T18:54:32.064175+00:00"
+    },
+    "added": [
+      {
+        "trackingID": "BJKQQOPGKA",
+        "title": "Energy Procurement Amendments",
+        "verification": "status-verified"
+      },
+      {
+        "trackingID": "JGUYJGJWXU",
+        "title": "Respiratory Care Interstate Compact",
+        "verification": "status-verified"
+      },
+      {
+        "trackingID": "KBFOJTQTGE",
+        "title": "First Responder Mental Health Adjustments",
+        "verification": "source-observed"
+      },
+      {
+        "trackingID": "PKCSPKFIWU",
+        "title": "Public Safety Sunset Amendments",
+        "verification": "status-verified"
+      },
+      {
+        "trackingID": "SJKUSJKOGY",
+        "title": "State Veterans Nursing Home Amendments",
+        "verification": "source-observed"
+      },
+      {
+        "trackingID": "UVUQPHQSQN",
+        "title": "Sterilization Victim Compensation Amendments",
+        "verification": "status-verified"
+      },
+      {
+        "trackingID": "WURQBYJPDJ",
+        "title": "Colorado River Authority Membership Amendments",
+        "verification": "status-verified"
+      },
+      {
+        "trackingID": "XUGPQNLXYD",
+        "title": "Increasing State Hospital Capacity",
+        "verification": "status-verified"
+      }
+    ],
+    "removed": [],
+    "changed": [
+      {
+        "trackingID": "HMPJCFJHNG",
+        "changes": {
+          "officialStatus": {
+            "before": "In Process",
+            "after": "Bill Abandoned per Sponsor"
+          }
+        }
+      },
+      {
+        "trackingID": "QBWKOEJCDG",
+        "changes": {
+          "shortTitle": {
+            "before": "Ballot Measure Deadlines Amendments",
+            "after": "Ballot Measure Amendments"
+          }
+        }
+      },
+      {
+        "trackingID": "RJTCOOKAWU",
+        "changes": {
+          "shortTitle": {
+            "before": "Telecommunications Tax Amendments",
+            "after": "Telecommunications Amendments"
+          }
+        }
+      },
+      {
+        "trackingID": "SSCVKDNGKT",
+        "changes": {
+          "shortTitle": {
+            "before": "Restricted Account Modifications",
+            "after": "Nicotine Product Restricted Account Amendments"
+          }
+        }
+      },
+      {
+        "trackingID": "YPQWEJNNQR",
+        "changes": {
+          "officialStatus": {
+            "before": null,
+            "after": "In Process"
+          },
+          "verificationState": {
+            "before": "source-observed",
+            "after": "status-verified"
+          }
+        }
+      }
+    ]
+  },
+  "savedCalendarVsProduction": {
+    "productionCount": 97,
+    "productionCheckedAt": "2026-11-08T22:36:05.440534+00:00",
+    "githubCount": 98,
+    "githubCheckedAt": "2026-11-16T22:10:05.169147+00:00",
+    "added": [
+      {
+        "id": "meeting-20792",
+        "date": "2026-11-16",
+        "start": "2026-11-16T08:00:00-07:00",
+        "time": "8:00 AM",
+        "name": "Senate Government Operations Confirmation Committee",
+        "category": "meeting",
+        "location": "445 State Capitol",
+        "status": "",
+        "sourceUrl": "https://www.utleg.gov/Calendar/month?month=11&year=2026",
+        "officialUrl": "https://le.utah.gov/committee/committee.jsp?year=2026&com=SPEGOV&mtgid=20792",
+        "agenda": "https://le.utah.gov/Interim/2026/html/00003970.htm",
+        "documentType": "AGENDA",
+        "media": "https://www.utleg.gov/event-streaming/committee/20792",
+        "participation": "https://us02web.zoom.us/j/87938704913",
+        "map": "https://le.utah.gov/maps/map.asp?room=C445&frame=true",
+        "end": "",
+        "bills": []
+      }
+    ],
+    "removed": [],
+    "changed": [
+      {
+        "id": "meeting-20605",
+        "changes": {
+          "historicalAgendas": {
+            "before": null,
+            "after": [
+              {
+                "url": "https://le.utah.gov/Interim/2026/html/00003615.htm",
+                "retrievedAt": "2026-11-10T19:47:22.174608+00:00",
+                "sha256": "efc25f8f06171e2d11e45aefdf801c40fa37cdc45e179e4829e5c9695a53f7f7",
+                "bills": []
+              }
+            ]
+          },
+          "documentType": {
+            "before": "AGENDA",
+            "after": "MINUTES"
+          },
+          "agenda": {
+            "before": "https://le.utah.gov/Interim/2026/html/00003615.htm",
+            "after": "https://le.utah.gov/interim/2026/html/00003962.htm"
+          }
+        }
+      },
+      {
+        "id": "meeting-20609",
+        "changes": {
+          "documentType": {
+            "before": "NOTICE",
+            "after": "AGENDA"
+          },
+          "agenda": {
+            "before": "https://le.utah.gov/Interim/2026/html/00002124.htm",
+            "after": "https://le.utah.gov/Interim/2026/html/00003971.htm"
+          },
+          "participation": {
+            "before": "",
+            "after": "https://us02web.zoom.us/j/89527082298"
+          }
+        }
+      },
+      {
+        "id": "meeting-20645",
+        "changes": {
+          "documentType": {
+            "before": "NOTICE",
+            "after": "AGENDA"
+          },
+          "agenda": {
+            "before": "https://le.utah.gov/Interim/2026/html/00002173.htm",
+            "after": "https://le.utah.gov/Interim/2026/html/00004016.htm"
+          }
+        }
+      },
+      {
+        "id": "meeting-20651",
+        "changes": {
+          "documentType": {
+            "before": "NOTICE",
+            "after": "AGENDA"
+          },
+          "agenda": {
+            "before": "https://le.utah.gov/Interim/2026/html/00002179.htm",
+            "after": "https://le.utah.gov/Interim/2026/html/00003969.htm"
+          }
+        }
+      },
+      {
+        "id": "meeting-20657",
+        "changes": {
+          "documentType": {
+            "before": "NOTICE",
+            "after": "AGENDA"
+          },
+          "agenda": {
+            "before": "https://le.utah.gov/Interim/2026/html/00002185.htm",
+            "after": "https://le.utah.gov/Interim/2026/html/00003965.htm"
+          }
+        }
+      },
+      {
+        "id": "meeting-20681",
+        "changes": {
+          "documentType": {
+            "before": "NOTICE",
+            "after": "AGENDA"
+          },
+          "agenda": {
+            "before": "https://le.utah.gov/Interim/2026/html/00002209.htm",
+            "after": "https://le.utah.gov/Interim/2026/html/00003998.htm"
+          }
+        }
+      },
+      {
+        "id": "meeting-20691",
+        "changes": {
+          "bills": {
+            "before": [],
+            "after": [
+              {
+                "url": "https://le.utah.gov/~2024/bills/static/SB0173.html",
+                "label": "2024 SB 173"
+              },
+              {
+                "url": "https://le.utah.gov/~2026/bills/static/SB0324.html",
+                "label": "2026 SB 324"
+              }
+            ]
+          },
+          "documentType": {
+            "before": "NOTICE",
+            "after": "AGENDA"
+          },
+          "agenda": {
+            "before": "https://le.utah.gov/Interim/2026/html/00002219.htm",
+            "after": "https://le.utah.gov/Interim/2026/html/00003982.htm"
+          }
+        }
+      },
+      {
+        "id": "meeting-20692",
+        "changes": {
+          "historicalAgendas": {
+            "before": null,
+            "after": [
+              {
+                "url": "https://le.utah.gov/Interim/2026/html/00003809.htm",
+                "retrievedAt": "2026-11-08T22:36:02.118446+00:00",
+                "sha256": "5060e478a717d1e41eefc5433f799b5e559b64b1475c89f72f2b5d03fc25b34c",
+                "bills": []
+              }
+            ]
+          },
+          "documentType": {
+            "before": "AGENDA",
+            "after": "MINUTES"
+          },
+          "agenda": {
+            "before": "https://le.utah.gov/Interim/2026/html/00003809.htm",
+            "after": "https://le.utah.gov/interim/2026/html/00003957.htm"
+          }
+        }
+      },
+      {
+        "id": "meeting-20693",
+        "changes": {
+          "time": {
+            "before": "11:30 AM",
+            "after": "2:30 PM"
+          },
+          "start": {
+            "before": "2026-11-19T11:30:00-07:00",
+            "after": "2026-11-19T14:30:00-07:00"
+          },
+          "status": {
+            "before": "",
+            "after": "Revised"
+          }
+        }
+      },
+      {
+        "id": "meeting-20699",
+        "changes": {
+          "documentType": {
+            "before": "NOTICE",
+            "after": "AGENDA"
+          },
+          "agenda": {
+            "before": "https://le.utah.gov/Interim/2026/html/00002227.htm",
+            "after": "https://le.utah.gov/Interim/2026/html/00003995.htm"
+          }
+        }
+      },
+      {
+        "id": "meeting-20729",
+        "changes": {
+          "documentType": {
+            "before": "NOTICE",
+            "after": "AGENDA"
+          },
+          "agenda": {
+            "before": "https://le.utah.gov/Interim/2026/html/00002269.htm",
+            "after": "https://le.utah.gov/Interim/2026/html/00003999.htm"
+          },
+          "participation": {
+            "before": "",
+            "after": "https://us02web.zoom.us/j/86278236022"
+          }
+        }
+      },
+      {
+        "id": "meeting-20734",
+        "changes": {
+          "documentType": {
+            "before": "NOTICE",
+            "after": "AGENDA"
+          },
+          "agenda": {
+            "before": "https://le.utah.gov/Interim/2026/html/00002278.htm",
+            "after": "https://le.utah.gov/Interim/2026/html/00003992.htm"
+          }
+        }
+      },
+      {
+        "id": "meeting-20749",
+        "changes": {
+          "location": {
+            "before": "445 State Capitol",
+            "after": "120 Senate Building"
+          },
+          "map": {
+            "before": "https://le.utah.gov/maps/map.asp?room=C445&frame=true",
+            "after": "https://le.utah.gov/maps/map.asp?room=E120&frame=true"
+          },
+          "bills": {
+            "before": [],
+            "after": [
+              {
+                "url": "https://le.utah.gov/~2026/bills/static/HB0075.html",
+                "label": "2026 HB 75"
+              }
+            ]
+          },
+          "status": {
+            "before": "",
+            "after": "Revised"
+          },
+          "documentType": {
+            "before": "NOTICE",
+            "after": "AGENDA"
+          },
+          "agenda": {
+            "before": "https://le.utah.gov/Interim/2026/html/00002575.htm",
+            "after": "https://le.utah.gov/Interim/2026/html/00003984.htm"
+          },
+          "participation": {
+            "before": "",
+            "after": "https://us02web.zoom.us/j/84489224391"
+          }
+        }
+      },
+      {
+        "id": "meeting-20782",
+        "changes": {
+          "documentType": {
+            "before": "NOTICE",
+            "after": "AGENDA"
+          },
+          "agenda": {
+            "before": "https://le.utah.gov/Interim/2026/html/00003660.htm",
+            "after": "https://le.utah.gov/Interim/2026/html/00003994.htm"
+          },
+          "participation": {
+            "before": "",
+            "after": "https://us02web.zoom.us/j/83145627911"
+          }
+        }
+      },
+      {
+        "id": "meeting-20783",
+        "changes": {
+          "documentType": {
+            "before": "NOTICE",
+            "after": "AGENDA"
+          },
+          "agenda": {
+            "before": "https://le.utah.gov/Interim/2026/html/00003676.htm",
+            "after": "https://le.utah.gov/Interim/2026/html/00003967.htm"
+          }
+        }
+      },
+      {
+        "id": "meeting-20785",
+        "changes": {
+          "media": {
+            "before": "",
+            "after": "https://www.utleg.gov/event-streaming/committee/20785"
+          },
+          "participation": {
+            "before": "",
+            "after": "https://us02web.zoom.us/j/83106123783"
+          }
+        }
+      },
+      {
+        "id": "meeting-20787",
+        "changes": {
+          "historicalAgendas": {
+            "before": null,
+            "after": [
+              {
+                "url": "https://le.utah.gov/Interim/2026/html/00003941.htm",
+                "retrievedAt": "2026-11-10T19:47:25.491916+00:00",
+                "sha256": "1b28a58edc96a26cb452bc17ed572be6f48801d0eaf0b24b83795c4a3c747700",
+                "bills": []
+              }
+            ]
+          },
+          "documentType": {
+            "before": "AGENDA",
+            "after": "MINUTES"
+          },
+          "agenda": {
+            "before": "https://le.utah.gov/Interim/2026/html/00003941.htm",
+            "after": "https://le.utah.gov/interim/2026/html/00003964.htm"
+          },
+          "media": {
+            "before": "",
+            "after": "https://www.utleg.gov/event-streaming/committee/20787"
+          },
+          "participation": {
+            "before": "",
+            "after": "https://us02web.zoom.us/j/89746937665"
+          }
+        }
+      },
+      {
+        "id": "meeting-20788",
+        "changes": {
+          "media": {
+            "before": "",
+            "after": "https://www.utleg.gov/event-streaming/committee/20788"
+          },
+          "participation": {
+            "before": "",
+            "after": "https://us02web.zoom.us/j/83207125414"
+          }
+        }
+      },
+      {
+        "id": "meeting-20789",
+        "changes": {
+          "historicalAgendas": {
+            "before": null,
+            "after": [
+              {
+                "url": "https://le.utah.gov/Interim/2026/html/00003948.htm",
+                "retrievedAt": "2026-11-08T22:36:02.954508+00:00",
+                "sha256": "8c3a2c5e5d3d1c5d7e0f2bd16e24d49153a781ba49d7d6276db1e99ab459c89b",
+                "bills": []
+              }
+            ]
+          },
+          "documentType": {
+            "before": "AGENDA",
+            "after": "MINUTES"
+          },
+          "agenda": {
+            "before": "https://le.utah.gov/Interim/2026/html/00003948.htm",
+            "after": "https://le.utah.gov/interim/2026/html/00003956.htm"
+          }
+        }
+      },
+      {
+        "id": "meeting-20790",
+        "changes": {
+          "participation": {
+            "before": "",
+            "after": "https://us02web.zoom.us/j/84278547320"
+          }
+        }
+      },
+      {
+        "id": "meeting-20791",
+        "changes": {
+          "media": {
+            "before": "",
+            "after": "https://www.utleg.gov/event-streaming/committee/20791"
+          },
+          "participation": {
+            "before": "",
+            "after": "https://us02web.zoom.us/j/83952280750"
+          }
+        }
+      }
+    ]
+  },
+  "latestSuccessfulSchedule": {
+    "run": 43749346005,
+    "date": "2026-11-15",
+    "snapshotCommit": "0ef884847baea6b34aa76bf64b779fd0274e4594",
+    "verifiedRequests": 289,
+    "qualifiedObservations": 2,
+    "introduced": 0,
+    "calendarEvents": 98
+  },
+  "latestScheduledAttempt": {
+    "run": 45293092593,
+    "result": "failure",
+    "calendarEventsReported": 101,
+    "completeMonthsReported": 8,
+    "catalogError": "Request/status title mismatch for YKJMYBKKRR",
+    "snapshotPush": "non-fast-forward rejection",
+    "deployment": "skipped"
+  },
+  "latestCI": {
+    "run": 45309132327,
+    "attempt": 2,
+    "commit": "47fcc1642ea596b2750fc2d599b3ab1c6193175b",
+    "result": "success",
+    "pages": "success"
+  },
+  "roster2027": {
+    "rows": 108,
+    "representatives": 78,
+    "senators": 30,
+    "duplicateDistricts": [
+      "House 4",
+      "Senate 11",
+      "House 48",
+      "House 8"
+    ],
+    "stableIdentityLinks": 0,
+    "year2027SelectorPresent": false,
+    "readyForImport": false
+  },
+  "production": {
+    "runtime": "41e6c63e8d2d328178aa50df645557be7e99add1",
+    "deployment": "e89d8426-df1e-422a-9ae7-890570279788",
+    "packageSha256": "a496d85fd5635a3bfa868ca9c8023123e77bb5ad54a551de5980a95db5a28bf4",
+    "localPackageVerified": true,
+    "files": 9625,
+    "liveReverification": "HTTP 403 via direct reads; web read inaccessible; not reverified"
+  },
+  "rollback": {
+    "runtime": "8af6ca7d990d0b6dec156561aa89ce0140a36e15",
+    "deployment": "9cd53e01-15f6-43b1-8185-b48f9522348a",
+    "packageSha256": "285232f20c53011cc0255b50021300c091da28aec9db79641778c985cad5d504",
+    "localPackageVerified": true,
+    "files": 9625
+  }
+}
