@@ -1,0 +1,50 @@
+{
+  "verifiedAt": "2026-11-24T03:36:13.069Z",
+  "commit": "47fcc1642ea596b2750fc2d599b3ab1c6193175b",
+  "ciRun": 45309132327,
+  "attempt": 2,
+  "ciResult": "success",
+  "pagesResult": "success",
+  "assets": [
+    {
+      "path": "index.html",
+      "sha256": "0b66ff1aa2d63ef97c6555d0d73aaf6a13775e12e286b781900053320179ffa1"
+    },
+    {
+      "path": "app.js",
+      "sha256": "d0ebf524e58f0b63707235dd388a23b9eedecea597fc59473ca648c7bfc28baa"
+    },
+    {
+      "path": "styles.css",
+      "sha256": "8adbe721a7b202b085c6fd20d70e4623def5f6f269bf76486d977ff56084a757"
+    },
+    {
+      "path": "data/catalog-ui.json",
+      "sha256": "48eaa15248a1efc000c69f6aaacc5cadfc8c098e1667ec6184bcf79b5dfe79bb"
+    },
+    {
+      "path": "data/calendar-ui.json",
+      "sha256": "26bdaf7e91826afcb1573ead408791a329130e56bb8248b933660c5726ed1d03"
+    },
+    {
+      "path": "review/review-release.js",
+      "sha256": "5de2a93fd351b5b5f860c62083a04945e08aaf118f88aa7b5a6bb0183436b2a9"
+    },
+    {
+      "path": "review/review-news.css",
+      "sha256": "0800be949286c748d1983ca27c15aa1765f2594d9fb612e337b6f50cf20603a9"
+    },
+    {
+      "path": "review/review-news.json",
+      "sha256": "da4f92f75f9dea737fc3136603b6f4348d917b3635ad5b4a5e775b9029c66d2f"
+    }
+  ],
+  "priorHostedBrowserReceipt": "docs/evidence/NEWS_002_PUBLICATION.json",
+  "researchOutputsPublished": false,
+  "cloudflareChanged": false,
+  "firstAttempt": {
+    "result": "cancelled",
+    "reason": "Stopped after approximately 20 minutes of unusually slow Ubuntu browser-dependency downloads; tests and deployment had not started.",
+    "noCodeOrWorkflowChange": true
+  }
+}
