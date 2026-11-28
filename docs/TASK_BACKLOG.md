@@ -94,6 +94,8 @@ Priority is a planning order, not a new defect-severity finding. Blocked tasks r
 
 ### SESSION-002
 
+- **November 28 update — evidence packet completed; implementation/publication blocked:** 104 unique seats inventoried; 103 independently checked outcomes (22 state-certified multi-county, 67 county-crosschecked, 14 continuing terms), H71 county corroboration outstanding. Dated ballot affiliation for all 104; Belmont/Sotelo Unaffiliated, caucus unverified. Official roster has 105 rows, duplicate H48 and no stable links; current feed omits H16. Preserve historical identities, resolve appointment/current-service evidence and stable joins before Review implementation. 130 offline checks passed; no UI change, CI dispatch, acquisition or deployment. [Full evidence and gates](SESSION_002_NOV28.md).
+
 - **November 23 update:** Signed statewide canvass now supports election-result evidence; no import-ready 2027 roster. Endpoint has 108 rows, four duplicate district occupants and no stable links; preserve 2026 history and review affiliation contradictions. [Readiness evidence](NOV23_PRODUCTION_READINESS.md#election-certification-and-roster-readiness).
 
 **Verify and publish the official 2027 roster** — **High** · **Blocked**
