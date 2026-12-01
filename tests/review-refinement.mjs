@@ -15,7 +15,7 @@ for(const engine of [chromium,webkit]){
    for(const [route,ready] of [['requests','.bill-row'],['activity','#activity-results'],['calendar','.calendar-controls'],['legislators','.legislator-row']]){
     await p.goto(base+'review/#'+route);await p.locator(ready).first().waitFor();
     if(route==='activity')await p.locator('#activity-period').selectOption('thirty');
-    const expected=theme==='dark'?'rgb(24, 33, 43)':'rgb(245, 245, 247)';
+    const expected=theme==='dark'?'rgb(0, 0, 0)':'rgb(245, 245, 247)';
     assert.equal(await p.locator('html').evaluate(e=>getComputedStyle(e).backgroundColor),expected,route+' '+viewport.width+' '+theme);
     assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1),false);
     const link=p.locator('header nav a[href="#activity"]');assert.equal((await link.innerText()).trim(),'Recent');
@@ -52,4 +52,4 @@ for(const engine of [chromium,webkit]){
   await p.goto(base+'review/');await p.locator('.bill-row').first().waitFor();await p.getByRole('button',{name:'Settings',exact:true}).click();await p.locator('#review-theme-toggle').click();assert.equal(await p.locator('html').getAttribute('data-theme'),'dark');assert.match(await p.locator('#review-theme-status').innerText(),/could not save/);await p.close();
  }finally{await browser.close()}
 }
-console.log('Review refinement: phone/desktop route-specific backgrounds, unchanged dark palette, Recent destination/icon/history, aligned compact Settings, keyboard order/Escape/light dismissal, blocked storage, screenshots and axe passed in Chromium/WebKit.');
+console.log('Review refinement: phone/desktop route-specific backgrounds, Review black palette, Recent destination/icon/history, aligned compact Settings, keyboard order/Escape/light dismissal, blocked storage, screenshots and axe passed in Chromium/WebKit.');
