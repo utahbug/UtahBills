@@ -1,0 +1,11 @@
+# Party (2026) production release — preparation
+
+Owner authorized the Party-column-only Cloudflare release on November 30 after all required safeguards pass, and reported iPhone acceptance of the existing GitHub Review implementation. This is not approval for unrelated Review features or newer data.
+
+The current approved production package and prior rollback were fully checksum-reverified. Live production metadata still identifies runtime 41e6c63e8d2d328178aa50df645557be7e99add1; Cloudflare still lists production deployment e89d8426-df1e-422a-9ae7-890570279788. Current package SHA-256: a496d85fd5635a3bfa868ca9c8023123e77bb5ad54a551de5980a95db5a28bf4. Older rollback deployment: 9cd53e01-15f6-43b1-8185-b48f9522348a; package SHA-256: 285232f20c53011cc0255b50021300c091da28aec9db79641778c985cad5d504.
+
+The isolated builder pins the tested Party source and five Party CSS rules, adapts only its JSON asset filename, and projects the 100 exact-ID affiliations/four Unavailable records from the frozen production package. No moving Review build/data is copied. The allowed changes are index.html (loader only), release.json and three added assets: party-2026.js, party-2026.css, party-2026.json. All other 9,623 baseline files must remain byte-identical, including app.js, styles.css, accepted UI, data, static records, sitemap, crawler rules, Google verification and analytics-related configuration.
+
+The existing preference key and native column preferences are preserved. Party is unchecked for new users; Restore defaults clears it. No 2027 membership/affiliation inference, party sorting or export schema change is included. Existing full regression tests remain unchanged. A dedicated immutable-package test covers exact affiliations, defaults/persistence/restoration, historical separation, portrait/landscape/desktop, text/zoom, keyboard/axe, source failure, search/sort/profile links and unchanged directory Copy/CSV.
+
+State: candidate preparation only. Required candidate checks, exact-commit mandatory CI/Pages, immutable approval, final allowlist/package checks and live post-deployment verification must pass before a release can be reported. No Cloudflare upload has occurred. On a required safeguard failure, stop and record the blocker rather than deploy. Existing production and rollback are preserved.
