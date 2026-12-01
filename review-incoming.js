@@ -1,0 +1,29 @@
+import {incomingRecords,selectIncoming,termLabel} from './review-incoming-model.js';
+export function installIncoming(){
+ const main=document.querySelector('main');if(!main)return;
+ const style=document.createElement('link');style.rel='stylesheet';style.href='./review-incoming.css';document.head.append(style);
+ const dialog=document.createElement('dialog');dialog.id='review-incoming';dialog.setAttribute('aria-labelledby','incoming-title');
+ dialog.innerHTML=`<div class="incoming-heading"><h2 id="incoming-title" tabindex="-1">Incoming 2027 Legislature</h2><button type="button" class="incoming-close">Close</button></div>
+ <p>104 seats · 103 verified outcomes · House 71 pending county certification. Election evidence preview, not a confirmed seated roster. Checked November 30, 2026.</p>
+ <p>New terms begin January 1, 2027. Profiles, sponsor links and activity totals are unavailable in this preview.</p>
+ <div class="incoming-controls"><label>Find a name or district<input type="search" id="incoming-search"></label><label>Chamber<select id="incoming-chamber"><option value="">Both chambers</option><option value="H">House</option><option value="S">Senate</option></select></label><label>Sort<select id="incoming-sort"><option value="district">District</option><option value="name">Last name</option></select></label><details><summary>Columns</summary><label><input id="incoming-party" type="checkbox"> Party (election evidence)</label><p>Party reflects dated election evidence, not caucus membership. Caucus affiliation is unverified.</p></details></div>
+ <p class="incoming-status" role="status"></p><ul class="incoming-list"></ul><button type="button" class="incoming-retry" hidden>Retry incoming evidence</button>`;
+ document.body.append(dialog);const list=dialog.querySelector('ul'),status=dialog.querySelector('.incoming-status'),party=dialog.querySelector('#incoming-party'),retry=dialog.querySelector('.incoming-retry');const key='utahbills-review-incoming-party-column';let rows=null,pending=false,trigger=null;
+ function readPreference(){try{party.checked=(localStorage.getItem(key)??localStorage.getItem('utahbills-review-party-column'))==='true'}catch{party.checked=false}}
+ function render(){if(!rows)return;const selected=selectIncoming(rows,{query:dialog.querySelector('#incoming-search').value,chamber:dialog.querySelector('#incoming-chamber').value,sort:dialog.querySelector('#incoming-sort').value});
+  list.replaceChildren(...selected.map(r=>{const li=document.createElement('li');li.dataset.seat=r.seatKey;const title=document.createElement('h3');title.textContent=`${r.chamber==='H'?'House':'Senate'} ${r.district} · ${r.name||'Verification pending'}`;const term=document.createElement('p');term.textContent=termLabel(r);const evidence=document.createElement('a');evidence.href=r.evidenceUrl;evidence.rel='noopener noreferrer';evidence.textContent=r.verification==='pending-county'?'State-listed outcome; county verification pending':'Official election / term evidence';li.append(title,term);
+   if(party.checked){const p=document.createElement('p');p.className='incoming-affiliation';p.textContent=r.party?`Party: ${r.party} · ${r.affiliationYear} election evidence`:'Party: Unavailable';li.append(p)}li.append(evidence);return li}));status.textContent=`${selected.length} of 104 seats shown. ${selected.filter(r=>r.verification==='pending-county').length} pending county verification.`;
+ }
+ async function load(){if(rows){render();return}if(pending)return;pending=true;status.textContent='Loading incoming evidence…';retry.hidden=true;const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),8000);
+  try{const response=await fetch('./review-incoming.json',{credentials:'omit',signal:controller.signal});if(!response.ok)throw Error('Unavailable');rows=incomingRecords(await response.json());render()}catch{rows=null;list.replaceChildren();status.textContent='Incoming evidence is unavailable. Historical legislative records are unaffected.';retry.hidden=false}finally{clearTimeout(timer);pending=false}
+ }
+ party.addEventListener('change',()=>{render();try{localStorage.setItem(key,String(party.checked))}catch{status.textContent+=' Column choice could not be saved; applies to this visit.'}});
+ for(const id of ['incoming-search','incoming-chamber','incoming-sort'])dialog.querySelector('#'+id).addEventListener(id==='incoming-search'?'input':'change',render);
+ retry.addEventListener('click',load);dialog.querySelector('.incoming-close').addEventListener('click',()=>dialog.close());dialog.addEventListener('close',()=>{if(trigger?.isConnected)trigger.focus()});
+ dialog.addEventListener('keydown',event=>{if(event.key!=='Tab')return;const stops=[...dialog.querySelectorAll('button,input,select,summary,a[href]')].filter(e=>e.getClientRects().length),first=stops[0],last=stops.at(-1);if(event.shiftKey&&(document.activeElement===first||!stops.includes(document.activeElement))){event.preventDefault();last.focus()}else if(!event.shiftKey&&document.activeElement===last){event.preventDefault();first.focus()}});
+ addEventListener('hashchange',()=>{if(dialog.open)dialog.close()});
+ function attach(){const controls=main.querySelector('.directory-controls');if(!controls||controls.querySelector('.incoming-trigger'))return;trigger=document.createElement('button');trigger.type='button';trigger.className='incoming-trigger';trigger.textContent='Incoming 2027 · evidence preview';trigger.setAttribute('aria-haspopup','dialog');trigger.setAttribute('aria-controls','review-incoming');controls.after(trigger);trigger.addEventListener('click',()=>{readPreference();dialog.showModal();dialog.querySelector('h2').focus();load()})}
+ // Trigger is adjacent to the toolbar; avoid adding it again on native directory redraws.
+ function attachOnce(){if(main.querySelector('.incoming-trigger'))return;attach()}
+ new MutationObserver(attachOnce).observe(main,{childList:true,subtree:true});attachOnce();
+}

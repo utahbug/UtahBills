@@ -1,0 +1,3629 @@
+{
+  "checkedOn": "2026-11-30",
+  "basisPacket": "../SESSION_002_NOV30/roster-research.json",
+  "personRecords": [
+    {
+      "officialId": "WILSOCH",
+      "officialName": "Chris H. Wilson",
+      "chamber": "S",
+      "district": 2,
+      "sourceKeys": [
+        "historicalRosterSource",
+        "journal2025",
+        "members"
+      ],
+      "basis": "Exact official historical ID link and current ID/name/district corroborate the named four-year Senate term certified in 2025 journal page 81. No successor or sponsor-name inference."
+    },
+    {
+      "officialId": "JOHNSJD",
+      "officialName": "John D. Johnson",
+      "chamber": "S",
+      "district": 3,
+      "sourceKeys": [
+        "historicalRosterSource",
+        "journal2025",
+        "members"
+      ],
+      "basis": "Exact official historical ID link and current ID/name/district corroborate the named four-year Senate term certified in 2025 journal page 81. No successor or sponsor-name inference."
+    },
+    {
+      "officialId": "MUSSECR",
+      "officialName": "Calvin R. Musselman",
+      "chamber": "S",
+      "district": 4,
+      "sourceKeys": [
+        "historicalRosterSource",
+        "journal2025",
+        "members"
+      ],
+      "basis": "Exact official historical ID link and current ID/name/district corroborate the named four-year Senate term certified in 2025 journal page 81. No successor or sponsor-name inference."
+    },
+    {
+      "officialId": "WEILET",
+      "officialName": "Todd Weiler",
+      "chamber": "S",
+      "district": 8,
+      "sourceKeys": [
+        "historicalRosterSource",
+        "journal2025",
+        "members"
+      ],
+      "basis": "Exact official historical ID link and current ID/name/district corroborate the named four-year Senate term certified in 2025 journal page 81. No successor or sponsor-name inference."
+    },
+    {
+      "officialId": "ESCAML",
+      "officialName": "Luz Escamilla",
+      "chamber": "S",
+      "district": 10,
+      "sourceKeys": [
+        "historicalRosterSource",
+        "journal2025",
+        "members"
+      ],
+      "basis": "Exact official historical ID link and current ID/name/district corroborate the named four-year Senate term certified in 2025 journal page 81. No successor or sponsor-name inference."
+    },
+    {
+      "officialId": "RIEBEK",
+      "officialName": "Kathleen A. Riebe",
+      "chamber": "S",
+      "district": 15,
+      "sourceKeys": [
+        "historicalRosterSource",
+        "journal2025",
+        "members"
+      ],
+      "basis": "Exact official historical ID link and current ID/name/district corroborate the named four-year Senate term certified in 2025 journal page 81. No successor or sponsor-name inference."
+    },
+    {
+      "officialId": "HARPEWA",
+      "officialName": "Wayne A. Harper",
+      "chamber": "S",
+      "district": 16,
+      "sourceKeys": [
+        "historicalRosterSource",
+        "journal2025",
+        "members"
+      ],
+      "basis": "Exact official historical ID link and current ID/name/district corroborate the named four-year Senate term certified in 2025 journal page 81. No successor or sponsor-name inference."
+    },
+    {
+      "officialId": "FILLML",
+      "officialName": "Lincoln Fillmore",
+      "chamber": "S",
+      "district": 17,
+      "sourceKeys": [
+        "historicalRosterSource",
+        "journal2025",
+        "members"
+      ],
+      "basis": "Exact official historical ID link and current ID/name/district corroborate the named four-year Senate term certified in 2025 journal page 81. No successor or sponsor-name inference."
+    },
+    {
+      "officialId": "BALDEH",
+      "officialName": "Heidi Balderree",
+      "chamber": "S",
+      "district": 22,
+      "sourceKeys": [
+        "historicalRosterSource",
+        "journal2025",
+        "members"
+      ],
+      "basis": "Exact official historical ID link and current ID/name/district corroborate the named four-year Senate term certified in 2025 journal page 81. No successor or sponsor-name inference."
+    },
+    {
+      "officialId": "STRATKJ",
+      "officialName": "Keven J. Stratton",
+      "chamber": "S",
+      "district": 24,
+      "sourceKeys": [
+        "historicalRosterSource",
+        "journal2025",
+        "members"
+      ],
+      "basis": "Exact official historical ID link and current ID/name/district corroborate the named four-year Senate term certified in 2025 journal page 81. No successor or sponsor-name inference."
+    },
+    {
+      "officialId": "MCKELMK",
+      "officialName": "Michael K. McKell",
+      "chamber": "S",
+      "district": 25,
+      "sourceKeys": [
+        "historicalRosterSource",
+        "journal2025",
+        "members"
+      ],
+      "basis": "Exact official historical ID link and current ID/name/district corroborate the named four-year Senate term certified in 2025 journal page 81. No successor or sponsor-name inference."
+    },
+    {
+      "officialId": "HINKIDP",
+      "officialName": "David P. Hinkins",
+      "chamber": "S",
+      "district": 26,
+      "sourceKeys": [
+        "historicalRosterSource",
+        "journal2025",
+        "members"
+      ],
+      "basis": "Exact official historical ID link and current ID/name/district corroborate the named four-year Senate term certified in 2025 journal page 81. No successor or sponsor-name inference."
+    },
+    {
+      "officialId": "OWENSD",
+      "officialName": "Derrin R. Owens",
+      "chamber": "S",
+      "district": 27,
+      "sourceKeys": [
+        "historicalRosterSource",
+        "journal2025",
+        "members"
+      ],
+      "basis": "Exact official historical ID link and current ID/name/district corroborate the named four-year Senate term certified in 2025 journal page 81. No successor or sponsor-name inference."
+    },
+    {
+      "officialId": "IPSONDL",
+      "officialName": "Don L. Ipson",
+      "chamber": "S",
+      "district": 29,
+      "sourceKeys": [
+        "historicalRosterSource",
+        "journal2025",
+        "members"
+      ],
+      "basis": "Exact official historical ID link and current ID/name/district corroborate the named four-year Senate term certified in 2025 journal page 81. No successor or sponsor-name inference."
+    }
+  ],
+  "memberships": [
+    {
+      "seatKey": "2027/H/01",
+      "name": "THOMAS PETERSON",
+      "chamber": "H",
+      "district": 1,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 12
+        },
+        {
+          "source": "cache",
+          "pdfPage": 2,
+          "candidateVotes": 573,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Peterson, Thomas W.",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/02",
+      "name": "MIKE PETERSEN",
+      "chamber": "H",
+      "district": 2,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "cache",
+          "pdfPage": 2,
+          "candidateVotes": 8704,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Petersen, Michael J.",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/03",
+      "name": "PATRICK BELMONT",
+      "chamber": "H",
+      "district": 3,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "cache",
+          "pdfPage": 2,
+          "candidateVotes": 6595,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Thompson, Jason E.",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/04",
+      "name": "ZANE WOOLSTENHULME",
+      "chamber": "H",
+      "district": 4,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 12
+        }
+      ],
+      "historicalSeatOccupant": "Auxier, Tiara",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/05",
+      "name": "CASEY SNIDER",
+      "chamber": "H",
+      "district": 5,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "cache",
+          "pdfPage": 2,
+          "candidateVotes": 10296,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Snider, Casey",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/06",
+      "name": "ROB BISHOP",
+      "chamber": "H",
+      "district": 6,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 12
+        },
+        {
+          "source": "weber",
+          "pdfPage": 1,
+          "candidateVotes": 5715,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Gwynn, Matthew H.",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/07",
+      "name": "RYAN D. WILCOX",
+      "chamber": "H",
+      "district": 7,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "weber",
+          "pdfPage": 2,
+          "candidateVotes": 6484,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Wilcox, Ryan D.",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/08",
+      "name": "KIM JAMES",
+      "chamber": "H",
+      "district": 8,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 13
+        },
+        {
+          "source": "weber",
+          "pdfPage": 2,
+          "candidateVotes": 7258,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Kyle, Jason B.",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/09",
+      "name": "ANGELA CHOBERKA",
+      "chamber": "H",
+      "district": 9,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "weber",
+          "pdfPage": 2,
+          "candidateVotes": 6113,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Sawyer, Jake",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/10",
+      "name": "ROSEMARY T LESSER",
+      "chamber": "H",
+      "district": 10,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "weber",
+          "pdfPage": 2,
+          "candidateVotes": 7149,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Koford, Jill",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/11",
+      "name": "KATY HALL",
+      "chamber": "H",
+      "district": 11,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 13
+        },
+        {
+          "source": "weber",
+          "pdfPage": 2,
+          "candidateVotes": 3842,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Hall, Katy",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/12",
+      "name": "MIKE SCHULTZ",
+      "chamber": "H",
+      "district": 12,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 13
+        },
+        {
+          "source": "weber",
+          "pdfPage": 3,
+          "candidateVotes": 6541,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Schultz, Mike",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/13",
+      "name": "ERIK R. CRAYTHORNE",
+      "chamber": "H",
+      "district": 13,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "davis-canvass",
+          "pdfPage": 13,
+          "candidateVotes": 6428,
+          "scope": "county-only",
+          "method": "visual transcription of official scanned summary; names, party, and all opponent totals checked"
+        }
+      ],
+      "historicalSeatOccupant": "Peterson, Karen M.",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/14",
+      "name": "JOHN TAYLOR",
+      "chamber": "H",
+      "district": 14,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "davis-canvass",
+          "pdfPage": 13,
+          "candidateVotes": 6368,
+          "scope": "county-only",
+          "method": "visual transcription of official scanned summary; names, party, and all opponent totals checked"
+        }
+      ],
+      "historicalSeatOccupant": "Lisonbee, Karianne",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/15",
+      "name": "ARIEL DEFAY",
+      "chamber": "H",
+      "district": 15,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "davis-canvass",
+          "pdfPage": 13,
+          "candidateVotes": 8611,
+          "scope": "county-only",
+          "method": "visual transcription of official scanned summary; names, party, and all opponent totals checked"
+        }
+      ],
+      "historicalSeatOccupant": "Defay, Ariel",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/16",
+      "name": "BOB J STEVENSON",
+      "chamber": "H",
+      "district": 16,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "davis-canvass",
+          "pdfPage": 14,
+          "candidateVotes": 6673,
+          "scope": "county-only",
+          "method": "visual transcription of official scanned summary; names, party, and all opponent totals checked"
+        }
+      ],
+      "historicalSeatOccupant": "Lee, Trevor",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/17",
+      "name": "LILI BITNER",
+      "chamber": "H",
+      "district": 17,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "davis-canvass",
+          "pdfPage": 14,
+          "candidateVotes": 8835,
+          "scope": "county-only",
+          "method": "visual transcription of official scanned summary; names, party, and all opponent totals checked"
+        }
+      ],
+      "historicalSeatOccupant": "Barlow, Stewart E.",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/18",
+      "name": "PAUL CUTLER",
+      "chamber": "H",
+      "district": 18,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "davis-canvass",
+          "pdfPage": 14,
+          "candidateVotes": 9214,
+          "scope": "county-only",
+          "method": "visual transcription of official scanned summary; names, party, and all opponent totals checked"
+        }
+      ],
+      "historicalSeatOccupant": "Cutler, Paul A.",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/19",
+      "name": "RAYMOND P. WARD",
+      "chamber": "H",
+      "district": 19,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "davis-canvass",
+          "pdfPage": 14,
+          "candidateVotes": 11056,
+          "scope": "county-only",
+          "method": "visual transcription of official scanned summary; names, party, and all opponent totals checked"
+        }
+      ],
+      "historicalSeatOccupant": "Ward, Raymond P.",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/20",
+      "name": "PHIL GRAVES",
+      "chamber": "H",
+      "district": 20,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "davis-canvass",
+          "pdfPage": 14,
+          "candidateVotes": 6713,
+          "scope": "county-only",
+          "method": "visual transcription of official scanned summary; names, party, and all opponent totals checked"
+        }
+      ],
+      "historicalSeatOccupant": "Ballard, Melissa G.",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/21",
+      "name": "STEPHEN OTTERSTROM",
+      "chamber": "H",
+      "district": 21,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 4,
+          "candidateVotes": 8926,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Hollins, Sandra",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/22",
+      "name": "JEN DAILEY-PROVOST",
+      "chamber": "H",
+      "district": 22,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 4,
+          "candidateVotes": 14154,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Dailey-Provost, Jennifer",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/23",
+      "name": "HOANG NGUYEN",
+      "chamber": "H",
+      "district": 23,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 14
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 4,
+          "candidateVotes": 16478,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Nguyen, Hoang",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/24",
+      "name": "GRANT AMJAD MILLER",
+      "chamber": "H",
+      "district": 24,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 4,
+          "candidateVotes": 14611,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Miller, Grant Amjad",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/25",
+      "name": "ANGELA ROMERO",
+      "chamber": "H",
+      "district": 25,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 5,
+          "candidateVotes": 5875,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Romero, Angela",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/26",
+      "name": "MICHAEL E FINCH",
+      "chamber": "H",
+      "district": 26,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 5,
+          "candidateVotes": 7115,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "MacPherson, Matt",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/27",
+      "name": "LIZ OATES",
+      "chamber": "H",
+      "district": 27,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 5,
+          "candidateVotes": 7209,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Loubet, Anthony E.",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/28",
+      "name": "NICHOLEEN PECK",
+      "chamber": "H",
+      "district": 28,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "tooele",
+          "pdfPage": 2,
+          "candidateVotes": 6178,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Peck, Nicholeen P.",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/29",
+      "name": "SHELDON BIRCH",
+      "chamber": "H",
+      "district": 29,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 14
+        },
+        {
+          "source": "tooele",
+          "pdfPage": 3,
+          "candidateVotes": 5926,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Bolinder, Bridger",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/30",
+      "name": "JAKE FITISEMANU",
+      "chamber": "H",
+      "district": 30,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 5,
+          "candidateVotes": 7260,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Fitisemanu, Jake",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/31",
+      "name": "VERONA MAUGA",
+      "chamber": "H",
+      "district": 31,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 5,
+          "candidateVotes": 6859,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Mauga, Verona",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/32",
+      "name": "SAHARA HAYES",
+      "chamber": "H",
+      "district": 32,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 6,
+          "candidateVotes": 11433,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Hayes, Sahara",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/33",
+      "name": "DOUG OWENS",
+      "chamber": "H",
+      "district": 33,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 6,
+          "candidateVotes": 15587,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Owens, Doug",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/34",
+      "name": "JULIE JACKSON",
+      "chamber": "H",
+      "district": 34,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 6,
+          "candidateVotes": 12710,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Moss, Carol S.",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/35",
+      "name": "ROSALBA DOMINGUEZ",
+      "chamber": "H",
+      "district": 35,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 6,
+          "candidateVotes": 9252,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Dominguez, Rosalba",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/36",
+      "name": "BLAKE TOWNSEND",
+      "chamber": "H",
+      "district": 36,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 6,
+          "candidateVotes": 7702,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Dunnigan, James A.",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/37",
+      "name": "ASHLEE MATTHEWS",
+      "chamber": "H",
+      "district": 37,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 7,
+          "candidateVotes": 6355,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Matthews, Ashlee",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/38",
+      "name": "SERGIO SOTELO",
+      "chamber": "H",
+      "district": 38,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 7,
+          "candidateVotes": 6272,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Acton, Cheryl K.",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/39",
+      "name": "DREW HOWELLS",
+      "chamber": "H",
+      "district": 39,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 7,
+          "candidateVotes": 7283,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Ivory, Ken",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/40",
+      "name": "ANDREW STODDARD",
+      "chamber": "H",
+      "district": 40,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 7,
+          "candidateVotes": 9454,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Stoddard, Andrew",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/41",
+      "name": "JOHN ARTHUR",
+      "chamber": "H",
+      "district": 41,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 7,
+          "candidateVotes": 13092,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Arthur, John",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/42",
+      "name": "IVA WILLIAMS",
+      "chamber": "H",
+      "district": 42,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 8,
+          "candidateVotes": 10832,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Okerlund, Clinton",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/43",
+      "name": "OFA MATAGI",
+      "chamber": "H",
+      "district": 43,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 8,
+          "candidateVotes": 8458,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Eliason, Steve",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/44",
+      "name": "JESS BIRTCHER",
+      "chamber": "H",
+      "district": 44,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 8,
+          "candidateVotes": 8636,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Teuscher, Jordan D.",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/45",
+      "name": "TRACY MILLER",
+      "chamber": "H",
+      "district": 45,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 8,
+          "candidateVotes": 8333,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Miller, Tracy",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/46",
+      "name": "CAL ROBERTS",
+      "chamber": "H",
+      "district": 46,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 8,
+          "candidateVotes": 8229,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Roberts, Calvin",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/47",
+      "name": "MARK A. STRONG",
+      "chamber": "H",
+      "district": 47,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 9,
+          "candidateVotes": 10035,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Strong, Mark A.",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/48",
+      "name": "JAKE HUNSAKER",
+      "chamber": "H",
+      "district": 48,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 9,
+          "candidateVotes": 7492,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Fiefia, Doug",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/49",
+      "name": "CANDICE B. PIERUCCI",
+      "chamber": "H",
+      "district": 49,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 9,
+          "candidateVotes": 7708,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Pierucci, Candice B.",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/50",
+      "name": "STEPHANIE GRICIUS",
+      "chamber": "H",
+      "district": 50,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "utah",
+          "pdfPage": 3,
+          "candidateVotes": 7961,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Gricius, Stephanie",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/51",
+      "name": "LEAH HANSEN",
+      "chamber": "H",
+      "district": 51,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "utah",
+          "pdfPage": 3,
+          "candidateVotes": 8590,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Hansen, Leah",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/52",
+      "name": "CORY MALOY",
+      "chamber": "H",
+      "district": 52,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "utah",
+          "pdfPage": 3,
+          "candidateVotes": 7324,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Maloy, A. Cory",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/53",
+      "name": "KAY J. CHRISTOFFERSON",
+      "chamber": "H",
+      "district": 53,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "utah",
+          "pdfPage": 3,
+          "candidateVotes": 7562,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Christofferson, Kay J.",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/54",
+      "name": "KRISTEN S. CHEVRIER",
+      "chamber": "H",
+      "district": 54,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "utah",
+          "pdfPage": 4,
+          "candidateVotes": 10777,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Chevrier, Kristen",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/55",
+      "name": "JON HAWKINS",
+      "chamber": "H",
+      "district": 55,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "utah",
+          "pdfPage": 4,
+          "candidateVotes": 8665,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Hawkins, Jon",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/56",
+      "name": "VAL L. PETERSON",
+      "chamber": "H",
+      "district": 56,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "utah",
+          "pdfPage": 4,
+          "candidateVotes": 5722,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Peterson, Val L.",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/57",
+      "name": "NELSON ABBOTT",
+      "chamber": "H",
+      "district": 57,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "utah",
+          "pdfPage": 4,
+          "candidateVotes": 7486,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Abbott, Nelson T.",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/58",
+      "name": "DAVID SHALLENBERGER",
+      "chamber": "H",
+      "district": 58,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "utah",
+          "pdfPage": 5,
+          "candidateVotes": 9865,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Shallenberger, David",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/59",
+      "name": "CELESTE T. JOHNSON",
+      "chamber": "H",
+      "district": 59,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 15
+        }
+      ],
+      "historicalSeatOccupant": "Kohler, Mike L.",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/60",
+      "name": "GRANT PACE",
+      "chamber": "H",
+      "district": 60,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "utah",
+          "pdfPage": 5,
+          "candidateVotes": 3178,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Clancy, Tyler",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/61",
+      "name": "LISA SHEPHERD",
+      "chamber": "H",
+      "district": 61,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "utah",
+          "pdfPage": 5,
+          "candidateVotes": 4878,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Shepherd, Lisa",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/62",
+      "name": "DAVID CHAPPELL",
+      "chamber": "H",
+      "district": 62,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "utah",
+          "pdfPage": 5,
+          "candidateVotes": 5279,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Thurston, Norman K",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/63",
+      "name": "STEPHEN L. WHYTE",
+      "chamber": "H",
+      "district": 63,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "utah",
+          "pdfPage": 6,
+          "candidateVotes": 10427,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Whyte, Stephen L.",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/64",
+      "name": "JACKIE LARSON",
+      "chamber": "H",
+      "district": 64,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 31
+        },
+        {
+          "source": "utah",
+          "pdfPage": 6,
+          "candidateVotes": 8402,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Burton, Jefferson S.",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/65",
+      "name": "DOUG WELTON",
+      "chamber": "H",
+      "district": 65,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 31
+        },
+        {
+          "source": "utah",
+          "pdfPage": 6,
+          "candidateVotes": 10768,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Welton, Doug",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/66",
+      "name": "TROY SHELLEY",
+      "chamber": "H",
+      "district": 66,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 15
+        },
+        {
+          "source": "utah",
+          "pdfPage": 6,
+          "candidateVotes": 335,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Shelley, Troy",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/67",
+      "name": "JR BIRD",
+      "chamber": "H",
+      "district": 67,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 15
+        }
+      ],
+      "historicalSeatOccupant": "Watkins, Christine F.",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/68",
+      "name": "SCOTT H CHEW",
+      "chamber": "H",
+      "district": 68,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 16
+        }
+      ],
+      "historicalSeatOccupant": "Chew, Scott H.",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/69",
+      "name": "LOGAN J. MONSON",
+      "chamber": "H",
+      "district": 69,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 16
+        }
+      ],
+      "historicalSeatOccupant": "Monson, Logan",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/70",
+      "name": "CARL R. ALBRECHT",
+      "chamber": "H",
+      "district": 70,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 17
+        }
+      ],
+      "historicalSeatOccupant": "Albrecht, Carl R.",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/71",
+      "name": "REX P SHIPP",
+      "chamber": "H",
+      "district": 71,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 31
+        }
+      ],
+      "historicalSeatOccupant": "Shipp, Rex P.",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/72",
+      "name": "JOSEPH ELISON",
+      "chamber": "H",
+      "district": 72,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 31
+        },
+        {
+          "source": "washington",
+          "pdfPage": 1,
+          "candidateVotes": 12678,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Elison, Joseph",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/73",
+      "name": "COLIN W. JACK",
+      "chamber": "H",
+      "district": 73,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 31
+        },
+        {
+          "source": "washington",
+          "pdfPage": 2,
+          "candidateVotes": 9888,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Jack, Colin W.",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/74",
+      "name": "R. NEIL WALTER",
+      "chamber": "H",
+      "district": 74,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 31
+        },
+        {
+          "source": "washington",
+          "pdfPage": 2,
+          "candidateVotes": 12000,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Walter, R. Neil",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/H/75",
+      "name": "WALT BROOKS",
+      "chamber": "H",
+      "district": 75,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 31
+        },
+        {
+          "source": "washington",
+          "pdfPage": 2,
+          "candidateVotes": 9307,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Brooks, Walt",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/S/01",
+      "name": "SCOTT SANDALL",
+      "chamber": "S",
+      "district": 1,
+      "termStart": "2027-01-01",
+      "termEnd": "2030-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 8
+        },
+        {
+          "source": "cache",
+          "pdfPage": 1,
+          "candidateVotes": 5743,
+          "scope": "county-only"
+        },
+        {
+          "source": "tooele",
+          "pdfPage": 2,
+          "candidateVotes": 5328,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Sandall, Scott D.",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/S/02",
+      "name": "Chris H. Wilson",
+      "chamber": "S",
+      "district": 2,
+      "termStart": "2025-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": "WILSOCH",
+      "identityStatus": "verified continuing term crosswalk",
+      "electionEvidence": [
+        {
+          "source": "journal2025",
+          "pdfPage": 81
+        },
+        {
+          "source": "elected2024",
+          "locator": "State Senate 2; Elected"
+        }
+      ],
+      "historicalSeatOccupant": "Wilson, Chris H.",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/S/03",
+      "name": "John D. Johnson",
+      "chamber": "S",
+      "district": 3,
+      "termStart": "2025-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": "JOHNSJD",
+      "identityStatus": "verified continuing term crosswalk",
+      "electionEvidence": [
+        {
+          "source": "journal2025",
+          "pdfPage": 81
+        },
+        {
+          "source": "elected2024",
+          "locator": "State Senate 3; Elected"
+        }
+      ],
+      "historicalSeatOccupant": "Johnson, John D.",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/S/04",
+      "name": "Calvin R. Musselman",
+      "chamber": "S",
+      "district": 4,
+      "termStart": "2025-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": "MUSSECR",
+      "identityStatus": "verified continuing term crosswalk",
+      "electionEvidence": [
+        {
+          "source": "journal2025",
+          "pdfPage": 81
+        },
+        {
+          "source": "elected2024",
+          "locator": "State Senate 4; Elected"
+        }
+      ],
+      "historicalSeatOccupant": "Musselman, Calvin R.",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/S/05",
+      "name": "\"CJ\" CHRISTINA HERNANDEZ",
+      "chamber": "S",
+      "district": 5,
+      "termStart": "2027-01-01",
+      "termEnd": "2030-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 8
+        },
+        {
+          "source": "weber",
+          "pdfPage": 1,
+          "candidateVotes": 13818,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Millner, Ann",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/S/06",
+      "name": "TAMI TRAN",
+      "chamber": "S",
+      "district": 6,
+      "termStart": "2027-01-01",
+      "termEnd": "2030-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "davis-canvass",
+          "pdfPage": 12,
+          "candidateVotes": 18430,
+          "scope": "county-only",
+          "method": "visual transcription of official scanned summary; names, party, and all opponent totals checked"
+        }
+      ],
+      "historicalSeatOccupant": "Stevenson, Jerry W",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/S/07",
+      "name": "STEPHANIE HOLLIST",
+      "chamber": "S",
+      "district": 7,
+      "termStart": "2027-01-01",
+      "termEnd": "2030-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 9
+        }
+      ],
+      "historicalSeatOccupant": "Adams, J. Stuart",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/S/08",
+      "name": "Todd D. Weiler",
+      "chamber": "S",
+      "district": 8,
+      "termStart": "2025-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": "WEILET",
+      "identityStatus": "verified continuing term crosswalk",
+      "electionEvidence": [
+        {
+          "source": "journal2025",
+          "pdfPage": 81
+        },
+        {
+          "source": "elected2024",
+          "locator": "State Senate 8; Elected"
+        }
+      ],
+      "historicalSeatOccupant": "Weiler, Todd",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/S/09",
+      "name": "JEN PLUMB",
+      "chamber": "S",
+      "district": 9,
+      "termStart": "2027-01-01",
+      "termEnd": "2030-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 2,
+          "candidateVotes": 34404,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Plumb, Jen",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/S/10",
+      "name": "Luz Escamilla",
+      "chamber": "S",
+      "district": 10,
+      "termStart": "2025-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": "ESCAML",
+      "identityStatus": "verified continuing term crosswalk",
+      "electionEvidence": [
+        {
+          "source": "journal2025",
+          "pdfPage": 81
+        },
+        {
+          "source": "elected2024",
+          "locator": "State Senate 10; Elected"
+        }
+      ],
+      "historicalSeatOccupant": "Escamilla, Luz",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/S/11",
+      "name": "BROOKS BENSON",
+      "chamber": "S",
+      "district": 11,
+      "termStart": "2027-01-01",
+      "termEnd": "2030-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 9
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 3,
+          "candidateVotes": 4987,
+          "scope": "county-only"
+        },
+        {
+          "source": "utah",
+          "pdfPage": 1,
+          "candidateVotes": 4861,
+          "scope": "county-only"
+        },
+        {
+          "source": "tooele",
+          "pdfPage": 2,
+          "candidateVotes": 6510,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Buss, Emily",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/S/12",
+      "name": "KAREN KWAN",
+      "chamber": "S",
+      "district": 12,
+      "termStart": "2027-01-01",
+      "termEnd": "2030-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 3,
+          "candidateVotes": 17592,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Kwan, Karen",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/S/13",
+      "name": "SILVIA CATTEN",
+      "chamber": "S",
+      "district": 13,
+      "termStart": "2027-01-01",
+      "termEnd": "2030-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 3,
+          "candidateVotes": 26396,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Blouin, Nate",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/S/14",
+      "name": "STEPHANIE PITCHER",
+      "chamber": "S",
+      "district": 14,
+      "termStart": "2027-01-01",
+      "termEnd": "2030-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 3,
+          "candidateVotes": 39351,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Pitcher, Stephanie",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/S/15",
+      "name": "Kathleen A. Riebe",
+      "chamber": "S",
+      "district": 15,
+      "termStart": "2025-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": "RIEBEK",
+      "identityStatus": "verified continuing term crosswalk",
+      "electionEvidence": [
+        {
+          "source": "journal2025",
+          "pdfPage": 81
+        },
+        {
+          "source": "elected2024",
+          "locator": "State Senate 15; Elected"
+        }
+      ],
+      "historicalSeatOccupant": "Riebe, Kathleen A.",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/S/16",
+      "name": "Wayne A. Harper",
+      "chamber": "S",
+      "district": 16,
+      "termStart": "2025-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": "HARPEWA",
+      "identityStatus": "verified continuing term crosswalk",
+      "electionEvidence": [
+        {
+          "source": "journal2025",
+          "pdfPage": 81
+        },
+        {
+          "source": "elected2024",
+          "locator": "State Senate 16; Elected"
+        }
+      ],
+      "historicalSeatOccupant": "Harper, Wayne A.",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/S/17",
+      "name": "Lincoln Fillmore",
+      "chamber": "S",
+      "district": 17,
+      "termStart": "2025-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": "FILLML",
+      "identityStatus": "verified continuing term crosswalk",
+      "electionEvidence": [
+        {
+          "source": "journal2025",
+          "pdfPage": 81
+        },
+        {
+          "source": "elected2024",
+          "locator": "State Senate 17; Elected"
+        }
+      ],
+      "historicalSeatOccupant": "Fillmore, Lincoln",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/S/18",
+      "name": "DOUG FIEFIA",
+      "chamber": "S",
+      "district": 18,
+      "termStart": "2027-01-01",
+      "termEnd": "2030-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 10
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 3,
+          "candidateVotes": 19397,
+          "scope": "county-only"
+        },
+        {
+          "source": "utah",
+          "pdfPage": 2,
+          "candidateVotes": 1088,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "McCay, Daniel",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/S/19",
+      "name": "SHANA ANDERSON",
+      "chamber": "S",
+      "district": 19,
+      "termStart": "2027-01-01",
+      "termEnd": "2030-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 10
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 4,
+          "candidateVotes": 23149,
+          "scope": "county-only"
+        },
+        {
+          "source": "utah",
+          "pdfPage": 2,
+          "candidateVotes": 1710,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Cullimore, Kirk A.",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/S/20",
+      "name": "RONALD M WINTERTON",
+      "chamber": "S",
+      "district": 20,
+      "termStart": "2027-01-01",
+      "termEnd": "2030-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 10
+        }
+      ],
+      "historicalSeatOccupant": "Winterton, Ronald M.",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/S/21",
+      "name": "BRADY BRAMMER",
+      "chamber": "S",
+      "district": 21,
+      "termStart": "2027-01-01",
+      "termEnd": "2030-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "utah",
+          "pdfPage": 2,
+          "candidateVotes": 22322,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Brammer, Brady",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/S/22",
+      "name": "Heidi Balderree",
+      "chamber": "S",
+      "district": 22,
+      "termStart": "2025-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": "BALDEH",
+      "identityStatus": "verified continuing term crosswalk",
+      "electionEvidence": [
+        {
+          "source": "journal2025",
+          "pdfPage": 81
+        },
+        {
+          "source": "elected2024",
+          "locator": "State Senate 22; Elected"
+        }
+      ],
+      "historicalSeatOccupant": "Balderree, Heidi",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/S/23",
+      "name": "KEITH GROVER",
+      "chamber": "S",
+      "district": 23,
+      "termStart": "2027-01-01",
+      "termEnd": "2030-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "utah",
+          "pdfPage": 2,
+          "candidateVotes": 15174,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Grover, Keith",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/S/24",
+      "name": "Keven J. Stratton",
+      "chamber": "S",
+      "district": 24,
+      "termStart": "2025-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": "STRATKJ",
+      "identityStatus": "verified continuing term crosswalk",
+      "electionEvidence": [
+        {
+          "source": "journal2025",
+          "pdfPage": 81
+        },
+        {
+          "source": "elected2024",
+          "locator": "State Senate 24; Elected"
+        }
+      ],
+      "historicalSeatOccupant": "Stratton, Keven J.",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/S/25",
+      "name": "Michael K. McKell",
+      "chamber": "S",
+      "district": 25,
+      "termStart": "2025-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": "MCKELMK",
+      "identityStatus": "verified continuing term crosswalk",
+      "electionEvidence": [
+        {
+          "source": "journal2025",
+          "pdfPage": 81
+        },
+        {
+          "source": "elected2024",
+          "locator": "State Senate 25; Elected"
+        }
+      ],
+      "historicalSeatOccupant": "McKell, Michael K.",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/S/26",
+      "name": "David P. Hinkins",
+      "chamber": "S",
+      "district": 26,
+      "termStart": "2025-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": "HINKIDP",
+      "identityStatus": "verified continuing term crosswalk",
+      "electionEvidence": [
+        {
+          "source": "journal2025",
+          "pdfPage": 81
+        },
+        {
+          "source": "elected2024",
+          "locator": "State Senate 26; Elected"
+        }
+      ],
+      "historicalSeatOccupant": "Hinkins, David P.",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/S/27",
+      "name": "Derrin R. Owens",
+      "chamber": "S",
+      "district": 27,
+      "termStart": "2025-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": "OWENSD",
+      "identityStatus": "verified continuing term crosswalk",
+      "electionEvidence": [
+        {
+          "source": "journal2025",
+          "pdfPage": 81
+        },
+        {
+          "source": "elected2024",
+          "locator": "State Senate 27; Elected"
+        }
+      ],
+      "historicalSeatOccupant": "Owens, Derrin R.",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/S/28",
+      "name": "EVAN J VICKERS",
+      "chamber": "S",
+      "district": 28,
+      "termStart": "2027-01-01",
+      "termEnd": "2030-12-31",
+      "officialPersonId": null,
+      "identityStatus": "incoming person-ID association unavailable",
+      "electionEvidence": [
+        {
+          "source": "certification",
+          "pdfPage": 11
+        },
+        {
+          "source": "washington",
+          "pdfPage": 1,
+          "candidateVotes": 10983,
+          "scope": "county-only"
+        }
+      ],
+      "historicalSeatOccupant": "Vickers, Evan J.",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    },
+    {
+      "seatKey": "2027/S/29",
+      "name": "Don L. Ipson",
+      "chamber": "S",
+      "district": 29,
+      "termStart": "2025-01-01",
+      "termEnd": "2028-12-31",
+      "officialPersonId": "IPSONDL",
+      "identityStatus": "verified continuing term crosswalk",
+      "electionEvidence": [
+        {
+          "source": "journal2025",
+          "pdfPage": 81
+        },
+        {
+          "source": "elected2024",
+          "locator": "State Senate 29; Elected"
+        }
+      ],
+      "historicalSeatOccupant": "Ipson, Don L.",
+      "historicalReferenceIsPersonJoin": false,
+      "sponsorAssociationsImported": false
+    }
+  ],
+  "currentServiceObservations": [
+    {
+      "id": "BISHORW",
+      "formatName": "Rob Bishop",
+      "house": "H",
+      "district": "6",
+      "party": "R",
+      "serviceStart": "May 6, 2026",
+      "savedRequestTrackingIDs": [],
+      "incomingTermJoinApproved": false
+    },
+    {
+      "id": "FIEFID",
+      "formatName": "Doug Fiefia",
+      "house": "H",
+      "district": "48",
+      "party": "R",
+      "serviceStart": "January 1, 2025",
+      "savedRequestTrackingIDs": [],
+      "incomingTermJoinApproved": false
+    },
+    {
+      "id": "PACEG",
+      "formatName": "Grant Pace",
+      "house": "H",
+      "district": "60",
+      "party": "R",
+      "serviceStart": "May 6, 2026",
+      "savedRequestTrackingIDs": [
+        "IBWQDXLTYO"
+      ],
+      "incomingTermJoinApproved": false
+    },
+    {
+      "id": "LARSOJ",
+      "formatName": "Jackie Larson",
+      "house": "H",
+      "district": "64",
+      "party": "R",
+      "serviceStart": "May 6, 2026",
+      "savedRequestTrackingIDs": [],
+      "incomingTermJoinApproved": false
+    }
+  ],
+  "notes": [
+    "BISHORW, PACEG, LARSOJ, FIEFID remain current-service observations; no automatic incoming joins.",
+    "Bob J Stevenson and Jake Hunsaker retain election seat records without official person IDs.",
+    "Fiefia current H48 and incoming S18 are distinct dated memberships; no successor inheritance.",
+    "Appointment instruments and predecessor end dates unavailable; May 6 service starts remain supported.",
+    "All 104 existing historical catalog IDs retained separately. Withheld elected-term joins do not imply those individuals lack historical/current IDs."
+  ],
+  "historicalMemberships": [
+    {
+      "officialPersonId": "ABBOTN",
+      "name": "Abbott, Nelson T.",
+      "chamber": "H",
+      "district": 57,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "ACTONCK",
+      "name": "Acton, Cheryl K.",
+      "chamber": "H",
+      "district": 38,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "ADAMSJS",
+      "name": "Adams, J. Stuart",
+      "chamber": "S",
+      "district": 7,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "ALBRECR",
+      "name": "Albrecht, Carl R.",
+      "chamber": "H",
+      "district": 70,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "ARTHUJ",
+      "name": "Arthur, John",
+      "chamber": "H",
+      "district": 41,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "AUXIET",
+      "name": "Auxier, Tiara",
+      "chamber": "H",
+      "district": 4,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "BALDEH",
+      "name": "Balderree, Heidi",
+      "chamber": "S",
+      "district": 22,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "BALLAMG",
+      "name": "Ballard, Melissa G.",
+      "chamber": "H",
+      "district": 20,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "BARLOSE",
+      "name": "Barlow, Stewart E.",
+      "chamber": "H",
+      "district": 17,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "BLOUIN",
+      "name": "Blouin, Nate",
+      "chamber": "S",
+      "district": 13,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "BOLINB",
+      "name": "Bolinder, Bridger",
+      "chamber": "H",
+      "district": 29,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "BRAMMB",
+      "name": "Brammer, Brady",
+      "chamber": "S",
+      "district": 21,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "BROOKW",
+      "name": "Brooks, Walt",
+      "chamber": "H",
+      "district": 75,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "BURTOJS",
+      "name": "Burton, Jefferson S.",
+      "chamber": "H",
+      "district": 64,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "BUSSEM",
+      "name": "Buss, Emily",
+      "chamber": "S",
+      "district": 11,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "CHEVRK",
+      "name": "Chevrier, Kristen",
+      "chamber": "H",
+      "district": 54,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "CHEWSH",
+      "name": "Chew, Scott H.",
+      "chamber": "H",
+      "district": 68,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "CHRISKJ",
+      "name": "Christofferson, Kay J.",
+      "chamber": "H",
+      "district": 53,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "CLANCT",
+      "name": "Clancy, Tyler",
+      "chamber": "H",
+      "district": 60,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "CULLIKA",
+      "name": "Cullimore, Kirk A.",
+      "chamber": "S",
+      "district": 19,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "CUTLEP",
+      "name": "Cutler, Paul A.",
+      "chamber": "H",
+      "district": 18,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "DAILEJ",
+      "name": "Dailey-Provost, Jennifer",
+      "chamber": "H",
+      "district": 22,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "DEFAYA",
+      "name": "Defay, Ariel",
+      "chamber": "H",
+      "district": 15,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "DOMINR",
+      "name": "Dominguez, Rosalba",
+      "chamber": "H",
+      "district": 35,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "DUNNIJA",
+      "name": "Dunnigan, James A.",
+      "chamber": "H",
+      "district": 36,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "ELIASS",
+      "name": "Eliason, Steve",
+      "chamber": "H",
+      "district": 43,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "ELISOJ",
+      "name": "Elison, Joseph",
+      "chamber": "H",
+      "district": 72,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "ESCAML",
+      "name": "Escamilla, Luz",
+      "chamber": "S",
+      "district": 10,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "FIEFID",
+      "name": "Fiefia, Doug",
+      "chamber": "H",
+      "district": 48,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "FILLML",
+      "name": "Fillmore, Lincoln",
+      "chamber": "S",
+      "district": 17,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "FITISJ",
+      "name": "Fitisemanu, Jake",
+      "chamber": "H",
+      "district": 30,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "GRICIS",
+      "name": "Gricius, Stephanie",
+      "chamber": "H",
+      "district": 50,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "GROVEK",
+      "name": "Grover, Keith",
+      "chamber": "S",
+      "district": 23,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "GWYNNM",
+      "name": "Gwynn, Matthew H.",
+      "chamber": "H",
+      "district": 6,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "HALLK",
+      "name": "Hall, Katy",
+      "chamber": "H",
+      "district": 11,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "LHANSEN",
+      "name": "Hansen, Leah",
+      "chamber": "H",
+      "district": 51,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "HARPEWA",
+      "name": "Harper, Wayne A.",
+      "chamber": "S",
+      "district": 16,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "HAWKIJ",
+      "name": "Hawkins, Jon",
+      "chamber": "H",
+      "district": 55,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "HAYESS",
+      "name": "Hayes, Sahara",
+      "chamber": "H",
+      "district": 32,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "HINKIDP",
+      "name": "Hinkins, David P.",
+      "chamber": "S",
+      "district": 26,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "HOLLIS",
+      "name": "Hollins, Sandra",
+      "chamber": "H",
+      "district": 21,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "IPSONDL",
+      "name": "Ipson, Don L.",
+      "chamber": "S",
+      "district": 29,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "IVORYK",
+      "name": "Ivory, Ken",
+      "chamber": "H",
+      "district": 39,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "JACKC",
+      "name": "Jack, Colin W.",
+      "chamber": "H",
+      "district": 73,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "JOHNSJD",
+      "name": "Johnson, John D.",
+      "chamber": "S",
+      "district": 3,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "KOFORJ",
+      "name": "Koford, Jill",
+      "chamber": "H",
+      "district": 10,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "KOHLEM",
+      "name": "Kohler, Mike L.",
+      "chamber": "H",
+      "district": 59,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "KWANK",
+      "name": "Kwan, Karen",
+      "chamber": "S",
+      "district": 12,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "KYLEJB",
+      "name": "Kyle, Jason B.",
+      "chamber": "H",
+      "district": 8,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "LEETA",
+      "name": "Lee, Trevor",
+      "chamber": "H",
+      "district": 16,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "LISONK",
+      "name": "Lisonbee, Karianne",
+      "chamber": "H",
+      "district": 14,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "LOUBEA",
+      "name": "Loubet, Anthony E.",
+      "chamber": "H",
+      "district": 27,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "MACPHM",
+      "name": "MacPherson, Matt",
+      "chamber": "H",
+      "district": 26,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "MALOYC",
+      "name": "Maloy, A. Cory",
+      "chamber": "H",
+      "district": 52,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "MATTHA",
+      "name": "Matthews, Ashlee",
+      "chamber": "H",
+      "district": 37,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "MAUGAV",
+      "name": "Mauga, Verona",
+      "chamber": "H",
+      "district": 31,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "MCCAYD",
+      "name": "McCay, Daniel",
+      "chamber": "S",
+      "district": 18,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "MCKELMK",
+      "name": "McKell, Michael K.",
+      "chamber": "S",
+      "district": 25,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "MILLGR",
+      "name": "Miller, Grant Amjad",
+      "chamber": "H",
+      "district": 24,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "MILLET",
+      "name": "Miller, Tracy",
+      "chamber": "H",
+      "district": 45,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "MILLNA",
+      "name": "Millner, Ann",
+      "chamber": "S",
+      "district": 5,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "MONSOL",
+      "name": "Monson, Logan",
+      "chamber": "H",
+      "district": 69,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "MOSSCS",
+      "name": "Moss, Carol S.",
+      "chamber": "H",
+      "district": 34,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "MUSSECR",
+      "name": "Musselman, Calvin R.",
+      "chamber": "S",
+      "district": 4,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "NGUYEH",
+      "name": "Nguyen, Hoang",
+      "chamber": "H",
+      "district": 23,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "OKERLC",
+      "name": "Okerlund, Clinton",
+      "chamber": "H",
+      "district": 42,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "OWENSD",
+      "name": "Owens, Derrin R.",
+      "chamber": "S",
+      "district": 27,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "OWENSDO",
+      "name": "Owens, Doug",
+      "chamber": "H",
+      "district": 33,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "PECKNI",
+      "name": "Peck, Nicholeen P.",
+      "chamber": "H",
+      "district": 28,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "PETERM",
+      "name": "Petersen, Michael J.",
+      "chamber": "H",
+      "district": 2,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "PETERK",
+      "name": "Peterson, Karen M.",
+      "chamber": "H",
+      "district": 13,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "PETERT",
+      "name": "Peterson, Thomas W.",
+      "chamber": "H",
+      "district": 1,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "PETERVL",
+      "name": "Peterson, Val L.",
+      "chamber": "H",
+      "district": 56,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "PIERUC",
+      "name": "Pierucci, Candice B.",
+      "chamber": "H",
+      "district": 49,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "PITCHS",
+      "name": "Pitcher, Stephanie",
+      "chamber": "S",
+      "district": 14,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "PLUMBJ",
+      "name": "Plumb, Jen",
+      "chamber": "S",
+      "district": 9,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "RIEBEK",
+      "name": "Riebe, Kathleen A.",
+      "chamber": "S",
+      "district": 15,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "ROBERC",
+      "name": "Roberts, Calvin",
+      "chamber": "H",
+      "district": 46,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "ROMERAY",
+      "name": "Romero, Angela",
+      "chamber": "H",
+      "district": 25,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "SANDASD",
+      "name": "Sandall, Scott D.",
+      "chamber": "S",
+      "district": 1,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "SAWYEJ",
+      "name": "Sawyer, Jake",
+      "chamber": "H",
+      "district": 9,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "SCHULM",
+      "name": "Schultz, Mike",
+      "chamber": "H",
+      "district": 12,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "SHALLD",
+      "name": "Shallenberger, David",
+      "chamber": "H",
+      "district": 58,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "SHELLT",
+      "name": "Shelley, Troy",
+      "chamber": "H",
+      "district": 66,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "SHEPHL",
+      "name": "Shepherd, Lisa",
+      "chamber": "H",
+      "district": 61,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "SHIPPRP",
+      "name": "Shipp, Rex P.",
+      "chamber": "H",
+      "district": 71,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "SNIDEC",
+      "name": "Snider, Casey",
+      "chamber": "H",
+      "district": 5,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "STEVEJW",
+      "name": "Stevenson, Jerry W",
+      "chamber": "S",
+      "district": 6,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "STODDA",
+      "name": "Stoddard, Andrew",
+      "chamber": "H",
+      "district": 40,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "STRATKJ",
+      "name": "Stratton, Keven J.",
+      "chamber": "S",
+      "district": 24,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "STRONMA",
+      "name": "Strong, Mark A.",
+      "chamber": "H",
+      "district": 47,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "TEUSCJ",
+      "name": "Teuscher, Jordan D.",
+      "chamber": "H",
+      "district": 44,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "THOMJA",
+      "name": "Thompson, Jason E.",
+      "chamber": "H",
+      "district": 3,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "THURSNK",
+      "name": "Thurston, Norman K",
+      "chamber": "H",
+      "district": 62,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "VICKEEJ",
+      "name": "Vickers, Evan J.",
+      "chamber": "S",
+      "district": 28,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "WALTER",
+      "name": "Walter, R. Neil",
+      "chamber": "H",
+      "district": 74,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "WARDR",
+      "name": "Ward, Raymond P.",
+      "chamber": "H",
+      "district": 19,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "WATKICF",
+      "name": "Watkins, Christine F.",
+      "chamber": "H",
+      "district": 67,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "WEILET",
+      "name": "Weiler, Todd",
+      "chamber": "S",
+      "district": 8,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "WELTOD",
+      "name": "Welton, Doug",
+      "chamber": "H",
+      "district": 65,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "WHYTESL",
+      "name": "Whyte, Stephen L.",
+      "chamber": "H",
+      "district": 63,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "WILCORD",
+      "name": "Wilcox, Ryan D.",
+      "chamber": "H",
+      "district": 7,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "WILSOCH",
+      "name": "Wilson, Chris H.",
+      "chamber": "S",
+      "district": 2,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    },
+    {
+      "officialPersonId": "WINTER",
+      "name": "Winterton, Ronald M.",
+      "chamber": "S",
+      "district": 20,
+      "session": "2026GS",
+      "basis": "Existing historical catalog projection, built by unchanged catalog_model.py from pinned sources. Preserved association, not a new incoming identity verification."
+    }
+  ],
+  "currentMemberEvidence": "../SESSION_002_NOV28/current-members-excerpt.json",
+  "historicalRosterEvidence": {
+    "url": "https://le.utah.gov/asp/roster/roster.asp?year=2026",
+    "path": "data/catalog-raw/737ac5c975d2c578f9347a22a220c07dc5ad16d46458ccf4bad247ce6608ebb2.txt",
+    "sha256": "737ac5c975d2c578f9347a22a220c07dc5ad16d46458ccf4bad247ce6608ebb2",
+    "retrievedAt": "2026-10-21T04:04:42.412887+00:00"
+  },
+  "continuingTermEvidence": {
+    "file": "../SESSION_002_NOV28/journal2025.pdf",
+    "pdfPage": 81
+  }
+}

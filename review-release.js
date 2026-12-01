@@ -41,3 +41,6 @@ installReviewContent();
 
 import {installNews} from './review-news.js';
 installNews();
+
+import {installIncoming} from "./review-incoming.js";
+installIncoming();
