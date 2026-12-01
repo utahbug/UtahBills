@@ -178,6 +178,9 @@ Priority is a planning order, not a new defect-severity finding. Blocked tasks r
 
 ### LEG-003
 
+**November 30 Party production release:** Owner iPhone acceptance and Party-only production authorization recorded. Preparation stopped on a new guard's canonical-name formatting mismatch; source evidence still verifies 100 affiliations/four Unavailable. No valid candidate, mandatory release CI, deployment or production acceptance is claimed. Correct exact canonical name/chamber/district expectations, then rerun all package/compatibility/CI/approval/live gates using a fresh immutable output. Existing production and rollback preserved. [Release preparation and failure report](PARTY_PRODUCTION_RELEASE.md).
+
+
 **Compare verified 2027 sponsorship activity** — **Medium** · **In progress — Public Requests and basic optional columns implemented; broader comparison deferred**
 
 - **Phase 6F:** Owner explicitly advanced Public Requests independently of final 2027 roster verification. The directory now shows Name, Introduced bills and Public requests. Exact-ID, unique active-request counts link to the corresponding existing profile request list. Source-observed requests remain qualified; missing/unmatched sponsor IDs are explicitly accounted for. [Verification](PHASE6F_VERIFICATION.md). Remaining acceptance below is not closed.
