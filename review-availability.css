@@ -1,0 +1,2 @@
+.bill-state .review-availability{display:inline-flex;align-items:baseline;gap:4px;max-width:100%;margin:2px 0 2px 6px;font-size:.75rem;font-weight:400;line-height:1.4;color:var(--appearance-muted,#536573);vertical-align:baseline;overflow-wrap:anywhere}.review-availability>svg{width:12px;height:12px;flex-shrink:0;align-self:center}.review-availability>.sr-only{position:absolute;top:0;left:0}
+:root:not(.phone-navigation) .bill-state .review-availability{display:flex;contain:inline-size;margin-left:0}

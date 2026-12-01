@@ -1,0 +1,40 @@
+# UI-036 — Search-result content availability (Review prototype)
+
+November 30, 2026. Isolated branch `codex/review-content-availability`, based on Main. No roster or black-theme changes included. Rules and examples are reported before publication; the prototype is not yet hosted or owner accepted.
+
+## Exact classification rules, in precedence order
+
+1. **Bill text available:** A saved Introduced, PubSub, Amended or Enrolled XML document must match the exact session, measure, substitute and official document-group URL. The existing XML validator checks identity and substantive proposed sections; raw SHA-256 and source metadata are rechecked during the Review build. The browser must successfully retrieve the local saved XML and match its SHA-256. A formatted-reader claim additionally requires an exact source association in the validated example and successful hash verification of its local example JSON. The visible suffix is **in UtahBills** for those formatted readers, or **saved XML** otherwise. Neither means the latest version, a current external URL, enacted law or a new publication. Dates/version qualifications are available in the indicator's accessible text/title and the existing search Info panel.
+2. **Summary available:** If text accessibility is not established, use the exact verified official `generalProvisions` field, or verified `highlightedProvisions` when the general description is absent. Strip markup/whitespace; require at least four alphabetic words, reject an exact title match and placeholder values (`This bill:`, `This resolution:`, `none`, `n/a`, `not available`, `unavailable`, `tbd`). This is a conservative substantive-description rule; very short descriptions remain unverified. General-description wording must match the accepted catalog projection. A highlighted-only summary must also match the accessible detail projection, whose local file/hash is checked in the browser. AI-assisted summaries, editorial topics and news descriptions never qualify. The official metadata source must have a valid official URL, saved hash and retrieval date.
+3. **Request details only:** A known public-request record has no verified introduced-measure association. Exact official tracking-ID/session/bill matching is required before inheriting an introduced measure's classification. An asserted but unresolved association yields Text not verified. This label means only that the saved request lacks a verified introduced-text association; it does not establish that no draft exists elsewhere, privately or publicly. Published-draft proposals and amendment-only documents are not silently treated as introduced full text.
+4. **Text not verified:** Missing/incomplete records, missing/mismatched availability index or catalog hash, unverified sources, unsupported document types, failed/corrupt local files with no independently supported summary, and unresolved associations. Failed full-text access can fall back to an independently verified official summary. Official URL presence, number/title/version count, HEAD assumptions and generated explanations never establish full-text availability.
+
+External-only links are not promoted to “Bill text available”: this saved dataset supplies no sufficient verified external-only access evidence. The prototype performs **no external network probes**. An unavailable official website does not erase a verified locally accessible copy; conversely, a plausible official URL does not establish accessibility. The displayed qualifications distinguish preserved local XML from the formatted reader and from unverified external links.
+
+## Current saved-snapshot examples and coverage
+
+| Result | Saved example | Coverage |
+| --- | --- | --- |
+| Bill text available · in UtahBills | 2026 HB0011, HB0154, HB0155, SB0069 | 4 measures; exact formatted source associations |
+| Bill text available · saved XML | 2026 HB0117 | 1 measure; full source XML preserved, no formatted full-text reader |
+| Summary available | 2026 HB0001 (official public-education appropriations description) | 1,011 archive measures/resolutions without established accessible full text |
+| Request details only | 2027 Administrative Rules Amendments and other visible public requests | 291 records: 289 status-verified plus 2 separately qualified source observations; this indicator does not verify their statuses |
+| Text not verified | Missing/corrupt evidence and source-file failure fixtures | No normal saved record in this build; tested explicitly, not invented production data |
+
+There are still zero introduced 2027 measures in this accepted snapshot. Future 2027 behavior is tested with isolated browser fixtures. These figures describe this build, not live source totals. Tests derive record coverage from accepted catalog identities rather than freezing these counts, so later accepted acquisitions can add records/text without changing test expectations.
+
+## Snapshot and failure safeguards
+
+The Review packaging step generates `review-availability.json` from already validated local build/source files. It does not fetch, acquire, promote or modify source data. The index is bound to the exact SHA-256 of `catalog-ui.json`; an unavailable/mismatched catalog fails closed. Newly accepted verified text is reflected on the next complete build/reload. Before asynchronous verification completes the label is Text not verified. Requests/index/local document checks are same-origin, bounded by an eight-second timeout and cached for the page visit; failed checks retry on reload. No external checks or tracking endpoints are introduced.
+
+A stale snapshot or failed acquisition never manufactures verified text. Earlier verified copies may still qualify if their preserved bytes and access files validate; labels explicitly describe dated saved evidence, not the latest version or live coverage. Existing source-acquisition and publication safeguards are unchanged.
+
+## Presentation and verification
+
+One text-plus-decorative-icon indicator is placed next to the existing status. It wraps within the metadata area, preserves bookmark anchoring and does not influence desktop title-column sizing. No extra keyboard stop, new color-only meaning, new filter/sort input or changes to record identities/Copy/CSV. The existing Info disclosure explains qualifications for touch/keyboard users; accessible indicator text includes record-specific qualifications.
+
+Focused model and Chromium/WebKit checks passed for portrait/landscape, desktop and 320px, Light/Dark, enlarged text, all four states, formatted/XML distinction, local 404/503/corrupt files, catalog mismatch, future accepted-snapshot transitions, incomplete records, unknown/unresolved associations, no external probing, keyboard focus, axe WCAG 2.2 AA, search/sort and byte-equivalent Main/Review Copy/CSV after environment-URL normalization. Bookmark anchoring has an explicit assertion. Combined artifact checks passed: 9,345 shared Main files unchanged. Targeted normal-mode typography regression plus its long-title text/zoom cases passed with exact width assertions retained. The original record-content comparison excludes only the separately tested new indicator, preserving all original record text.
+
+Full mandatory remote CI remains a separate delivery gate. Physical iPhone/VoiceOver and owner editorial/visual acceptance remain outstanding. Hosted Review publication has not occurred. Main/Cloudflare promotion requires separate authorization; no production, data, DNS, indexing or analytics changes are included.
+
+Production remains runtime `41e6c63e8d2d328178aa50df645557be7e99add1`, deployment `e89d8426-df1e-422a-9ae7-890570279788`, approved package SHA-256 `a496d85fd5635a3bfa868ca9c8023123e77bb5ad54a551de5980a95db5a28bf4`. Rollback remains runtime `8af6ca7d990d0b6dec156561aa89ce0140a36e15`, deployment `9cd53e01-15f6-43b1-8185-b48f9522348a`, SHA-256 `285232f20c53011cc0255b50021300c091da28aec9db79641778c985cad5d504`. These are preserved receipts, not a new deployment or package verification.
