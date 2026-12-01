@@ -1,0 +1,15 @@
+import {classify,recordKey,safeAsset,unknown} from './review-availability-model.js';
+const icon='<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 3h8l4 4v14H6zM14 3v5h5M9 12h6M9 16h6"/></svg>';
+export function installAvailability(){
+ const main=document.querySelector('main');if(!main)return;
+ const style=document.createElement('link');style.rel='stylesheet';style.href='./review-availability.css';document.head.append(style);
+ const files=new Map(),seen=new WeakSet();
+ async function bytes(path){const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),8000);try{const r=await fetch('./'+path,{cache:'no-cache',credentials:'omit',signal:controller.signal});if(!r.ok)throw Error('Unavailable');return await r.arrayBuffer()}finally{clearTimeout(timer)}}
+ const digest=async b=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',b))].map(n=>n.toString(16).padStart(2,'0')).join('');
+ async function accessible(a){if(!safeAsset(a))return false;const key=a.path+'#'+a.sha256;if(!files.has(key))files.set(key,(async()=>{try{return await digest(await bytes(a.path))===a.sha256}catch{return false}})());return files.get(key)}
+ const index=(async()=>{try{const data=JSON.parse(new TextDecoder().decode(await bytes('review-availability.json')));if(data.schemaVersion!==1||!safeAsset(data.catalog)||!await accessible(data.catalog))return null;return data}catch{return null}})();
+ function paint(span,value){span.replaceChildren();span.insertAdjacentHTML('beforeend',icon);const text=document.createElement('span');text.textContent=value.label+(value.state==='text'?(value.mode==='reader'?' · in UtahBills':' · saved XML'):'');span.append(text);span.dataset.state=value.state;span.title=value.detail;const detail=document.createElement('span');detail.className='sr-only';detail.textContent='. '+value.detail;span.append(detail)}
+ async function add(row){seen.add(row);const span=document.createElement('span');span.className='review-availability';paint(span,unknown);const status=row.querySelector('.bill-state .tag');if(status)status.after(span);else row.querySelector('.bill-state')?.prepend(span);if(!span.isConnected)return;const key=recordKey(row.querySelector('h2 a')?.getAttribute('href'));const data=await index;const value=await classify(data,key,accessible);if(row.isConnected){paint(span,value);span.dataset.checked='true'}}
+ function scan(){for(const row of main.querySelectorAll('.bill-row'))if(!seen.has(row))void add(row);const info=main.querySelector('#count-info')?.parentElement;if(info&&!info.querySelector('.availability-note')){const p=document.createElement('p');p.className='availability-note';p.textContent='Content availability describes this saved snapshot, not live official links or the latest version. “In UtahBills” means a formatted official-text reader; “saved XML” is a preserved official source. Summary means official description, not AI explanation. Request details only does not establish that no draft exists elsewhere.';info.append(p)}}
+ new MutationObserver(scan).observe(main,{childList:true,subtree:true});scan();
+}
