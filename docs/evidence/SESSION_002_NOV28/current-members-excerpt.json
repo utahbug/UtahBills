@@ -1,0 +1,836 @@
+{
+  "checkedOn": "2026-11-28",
+  "rawSource": {
+    "url": "https://le.utah.gov/data/legislators.json",
+    "sha256": "d5a24c8646670b487ede51667e8c324cec89c33da68b4169f26fc01d470517c7",
+    "bytes": 260079,
+    "file": "current-members.json"
+  },
+  "purpose": "Current-serving observations only; not proof of incoming terms or historical affiliation. No automatic identity joins.",
+  "records": [
+    {
+      "id": "PETERT",
+      "formatName": "Thomas W. Peterson",
+      "house": "H",
+      "district": "1",
+      "party": "R",
+      "serviceStart": "September 21, 2022"
+    },
+    {
+      "id": "PETERM",
+      "formatName": "Michael J. Petersen",
+      "house": "H",
+      "district": "2",
+      "party": "R",
+      "serviceStart": "January 1, 2021"
+    },
+    {
+      "id": "THOMJA",
+      "formatName": "Jason E. Thompson",
+      "house": "H",
+      "district": "3",
+      "party": "R",
+      "serviceStart": "January 1, 2025"
+    },
+    {
+      "id": "AUXIET",
+      "formatName": "Tiara Auxier",
+      "house": "H",
+      "district": "4",
+      "party": "R",
+      "serviceStart": "January 1, 2025"
+    },
+    {
+      "id": "SNIDEC",
+      "formatName": "Casey Snider",
+      "house": "H",
+      "district": "5",
+      "party": "R",
+      "serviceStart": "Appointed October 15, 2018"
+    },
+    {
+      "id": "BISHORW",
+      "formatName": "Rob Bishop",
+      "house": "H",
+      "district": "6",
+      "party": "R",
+      "serviceStart": "May 6, 2026"
+    },
+    {
+      "id": "WILCORD",
+      "formatName": "Ryan D. Wilcox",
+      "house": "H",
+      "district": "7",
+      "party": "R",
+      "serviceStart": "Served 2008-2014, January 1, 2021"
+    },
+    {
+      "id": "KYLEJB",
+      "formatName": "Jason B. Kyle",
+      "house": "H",
+      "district": "8",
+      "party": "R",
+      "serviceStart": "January 1, 2023"
+    },
+    {
+      "id": "SAWYEJ",
+      "formatName": "Jake Sawyer",
+      "house": "H",
+      "district": "9",
+      "party": "R",
+      "serviceStart": "January 1, 2025"
+    },
+    {
+      "id": "KOFORJ",
+      "formatName": "Jill Koford",
+      "house": "H",
+      "district": "10",
+      "party": "R",
+      "serviceStart": "January 1, 2025"
+    },
+    {
+      "id": "HALLK",
+      "formatName": "Katy Hall",
+      "house": "H",
+      "district": "11",
+      "party": "R",
+      "serviceStart": "January 1, 2023"
+    },
+    {
+      "id": "SCHULM",
+      "formatName": "Mike Schultz",
+      "house": "H",
+      "district": "12",
+      "party": "R",
+      "serviceStart": "January 1, 2015"
+    },
+    {
+      "id": "PETERK",
+      "formatName": "Karen M. Peterson",
+      "house": "H",
+      "district": "13",
+      "party": "R",
+      "serviceStart": "January 5, 2022"
+    },
+    {
+      "id": "LISONK",
+      "formatName": "Karianne Lisonbee",
+      "house": "H",
+      "district": "14",
+      "party": "R",
+      "serviceStart": "January 1, 2017"
+    },
+    {
+      "id": "DEFAYA",
+      "formatName": "Ariel Defay",
+      "house": "H",
+      "district": "15",
+      "party": "R",
+      "serviceStart": "November 15, 2023"
+    },
+    {
+      "id": "BARLOSE",
+      "formatName": "Stewart E. Barlow",
+      "house": "H",
+      "district": "17",
+      "party": "R",
+      "serviceStart": "Appointed September 1, 2011"
+    },
+    {
+      "id": "CUTLEP",
+      "formatName": "Paul A. Cutler",
+      "house": "H",
+      "district": "18",
+      "party": "R",
+      "serviceStart": "January 1, 2023"
+    },
+    {
+      "id": "WARDR",
+      "formatName": "Raymond P. Ward",
+      "house": "H",
+      "district": "19",
+      "party": "R",
+      "serviceStart": "January 1, 2015"
+    },
+    {
+      "id": "BALLAMG",
+      "formatName": "Melissa G. Ballard",
+      "house": "H",
+      "district": "20",
+      "party": "R",
+      "serviceStart": "January 1, 2019"
+    },
+    {
+      "id": "HOLLIS",
+      "formatName": "Sandra Hollins",
+      "house": "H",
+      "district": "21",
+      "party": "D",
+      "serviceStart": "January 1, 2015"
+    },
+    {
+      "id": "DAILEJ",
+      "formatName": "Jennifer Dailey-Provost",
+      "house": "H",
+      "district": "22",
+      "party": "D",
+      "serviceStart": "January 1, 2019"
+    },
+    {
+      "id": "NGUYEH",
+      "formatName": "Hoang Nguyen",
+      "house": "H",
+      "district": "23",
+      "party": "D",
+      "serviceStart": "January 1, 2025"
+    },
+    {
+      "id": "MILLGR",
+      "formatName": "Grant Amjad Miller",
+      "house": "H",
+      "district": "24",
+      "party": "D",
+      "serviceStart": "January 1, 2025"
+    },
+    {
+      "id": "ROMERAY",
+      "formatName": "Angela Romero",
+      "house": "H",
+      "district": "25",
+      "party": "D",
+      "serviceStart": "January 1, 2013"
+    },
+    {
+      "id": "MACPHM",
+      "formatName": "Matt MacPherson",
+      "house": "H",
+      "district": "26",
+      "party": "R",
+      "serviceStart": "October 10, 2023"
+    },
+    {
+      "id": "LOUBEA",
+      "formatName": "Anthony E. Loubet",
+      "house": "H",
+      "district": "27",
+      "party": "R",
+      "serviceStart": "January 1, 2023"
+    },
+    {
+      "id": "PECKNI",
+      "formatName": "Nicholeen P. Peck",
+      "house": "H",
+      "district": "28",
+      "party": "R",
+      "serviceStart": "January 1, 2025"
+    },
+    {
+      "id": "BOLINB",
+      "formatName": "Bridger Bolinder",
+      "house": "H",
+      "district": "29",
+      "party": "R",
+      "serviceStart": "January 1, 2023"
+    },
+    {
+      "id": "FITISJ",
+      "formatName": "Jake Fitisemanu",
+      "house": "H",
+      "district": "30",
+      "party": "D",
+      "serviceStart": "January 1, 2025"
+    },
+    {
+      "id": "MAUGAV",
+      "formatName": "Verona Mauga",
+      "house": "H",
+      "district": "31",
+      "party": "D",
+      "serviceStart": "January 1, 2025"
+    },
+    {
+      "id": "HAYESS",
+      "formatName": "Sahara Hayes",
+      "house": "H",
+      "district": "32",
+      "party": "D",
+      "serviceStart": "January 1, 2023"
+    },
+    {
+      "id": "OWENSDO",
+      "formatName": "Doug Owens",
+      "house": "H",
+      "district": "33",
+      "party": "D",
+      "serviceStart": "January 1, 2021"
+    },
+    {
+      "id": "MOSSCS",
+      "formatName": "Carol S. Moss",
+      "house": "H",
+      "district": "34",
+      "party": "D",
+      "serviceStart": "January 1, 2001"
+    },
+    {
+      "id": "DOMINR",
+      "formatName": "Rosalba Dominguez",
+      "house": "H",
+      "district": "35",
+      "party": "D",
+      "serviceStart": "January 1, 2025"
+    },
+    {
+      "id": "DUNNIJA",
+      "formatName": "James A. Dunnigan",
+      "house": "H",
+      "district": "36",
+      "party": "R",
+      "serviceStart": "January 1, 2003"
+    },
+    {
+      "id": "MATTHA",
+      "formatName": "Ashlee Matthews",
+      "house": "H",
+      "district": "37",
+      "party": "D",
+      "serviceStart": "January 1, 2021"
+    },
+    {
+      "id": "ACTONCK",
+      "formatName": "Cheryl K. Acton",
+      "house": "H",
+      "district": "38",
+      "party": "R",
+      "serviceStart": "Appointed September 9, 2017"
+    },
+    {
+      "id": "IVORYK",
+      "formatName": "Ken Ivory",
+      "house": "H",
+      "district": "39",
+      "party": "R",
+      "serviceStart": "January 1, 2011"
+    },
+    {
+      "id": "STODDA",
+      "formatName": "Andrew Stoddard",
+      "house": "H",
+      "district": "40",
+      "party": "D",
+      "serviceStart": "January 1, 2019"
+    },
+    {
+      "id": "ARTHUJ",
+      "formatName": "John Arthur",
+      "house": "H",
+      "district": "41",
+      "party": "D",
+      "serviceStart": "December 9, 2025"
+    },
+    {
+      "id": "OKERLC",
+      "formatName": "Clinton Okerlund",
+      "house": "H",
+      "district": "42",
+      "party": "R",
+      "serviceStart": "January 1, 2025"
+    },
+    {
+      "id": "ELIASS",
+      "formatName": "Steve Eliason",
+      "house": "H",
+      "district": "43",
+      "party": "R",
+      "serviceStart": "January 1, 2011"
+    },
+    {
+      "id": "TEUSCJ",
+      "formatName": "Jordan D. Teuscher",
+      "house": "H",
+      "district": "44",
+      "party": "R",
+      "serviceStart": "January 1, 2021"
+    },
+    {
+      "id": "MILLET",
+      "formatName": "Tracy Miller",
+      "house": "H",
+      "district": "45",
+      "party": "R",
+      "serviceStart": "January 1, 2025"
+    },
+    {
+      "id": "ROBERC",
+      "formatName": "Calvin Roberts",
+      "house": "H",
+      "district": "46",
+      "party": "R",
+      "serviceStart": "January 1, 2025"
+    },
+    {
+      "id": "STRONMA",
+      "formatName": "Mark A. Strong",
+      "house": "H",
+      "district": "47",
+      "party": "R",
+      "serviceStart": "January 1, 2019"
+    },
+    {
+      "id": "FIEFID",
+      "formatName": "Doug Fiefia",
+      "house": "H",
+      "district": "48",
+      "party": "R",
+      "serviceStart": "January 1, 2025"
+    },
+    {
+      "id": "PIERUC",
+      "formatName": "Candice B. Pierucci",
+      "house": "H",
+      "district": "49",
+      "party": "R",
+      "serviceStart": "Appointed November 5, 2019"
+    },
+    {
+      "id": "GRICIS",
+      "formatName": "Stephanie Gricius",
+      "house": "H",
+      "district": "50",
+      "party": "R",
+      "serviceStart": "January 1, 2023"
+    },
+    {
+      "id": "LHANSEN",
+      "formatName": "Leah Hansen",
+      "house": "H",
+      "district": "51",
+      "party": "R",
+      "serviceStart": "July 29, 2025"
+    },
+    {
+      "id": "MALOYC",
+      "formatName": "A. Cory Maloy",
+      "house": "H",
+      "district": "52",
+      "party": "R",
+      "serviceStart": "January 1, 2017"
+    },
+    {
+      "id": "CHRISKJ",
+      "formatName": "Kay J. Christofferson",
+      "house": "H",
+      "district": "53",
+      "party": "R",
+      "serviceStart": "January 1, 2013"
+    },
+    {
+      "id": "CHEVRK",
+      "formatName": "Kristen Chevrier",
+      "house": "H",
+      "district": "54",
+      "party": "R",
+      "serviceStart": "January 1, 2025"
+    },
+    {
+      "id": "HAWKIJ",
+      "formatName": "Jon Hawkins",
+      "house": "H",
+      "district": "55",
+      "party": "R",
+      "serviceStart": "January 1, 2019"
+    },
+    {
+      "id": "PETERVL",
+      "formatName": "Val L. Peterson",
+      "house": "H",
+      "district": "56",
+      "party": "R",
+      "serviceStart": "January 1, 2011"
+    },
+    {
+      "id": "ABBOTN",
+      "formatName": "Nelson T. Abbott",
+      "house": "H",
+      "district": "57",
+      "party": "R",
+      "serviceStart": "January 1, 2021"
+    },
+    {
+      "id": "SHALLD",
+      "formatName": "David Shallenberger",
+      "house": "H",
+      "district": "58",
+      "party": "R",
+      "serviceStart": "January 1, 2025"
+    },
+    {
+      "id": "KOHLEM",
+      "formatName": "Mike L. Kohler",
+      "house": "H",
+      "district": "59",
+      "party": "R",
+      "serviceStart": "January 1, 2021"
+    },
+    {
+      "id": "PACEG",
+      "formatName": "Grant Pace",
+      "house": "H",
+      "district": "60",
+      "party": "R",
+      "serviceStart": "May 6, 2026"
+    },
+    {
+      "id": "SHEPHL",
+      "formatName": "Lisa Shepherd",
+      "house": "H",
+      "district": "61",
+      "party": "R",
+      "serviceStart": "January 1, 2025"
+    },
+    {
+      "id": "THURSNK",
+      "formatName": "Norman K Thurston",
+      "house": "H",
+      "district": "62",
+      "party": "R",
+      "serviceStart": "January 1, 2015"
+    },
+    {
+      "id": "WHYTESL",
+      "formatName": "Stephen L. Whyte",
+      "house": "H",
+      "district": "63",
+      "party": "R",
+      "serviceStart": "November 9, 2021 Appointed"
+    },
+    {
+      "id": "LARSOJ",
+      "formatName": "Jackie Larson",
+      "house": "H",
+      "district": "64",
+      "party": "R",
+      "serviceStart": "May 6, 2026"
+    },
+    {
+      "id": "WELTOD",
+      "formatName": "Doug Welton",
+      "house": "H",
+      "district": "65",
+      "party": "R",
+      "serviceStart": "January 1, 2021"
+    },
+    {
+      "id": "SHELLT",
+      "formatName": "Troy Shelley",
+      "house": "H",
+      "district": "66",
+      "party": "R",
+      "serviceStart": "January 1, 2025"
+    },
+    {
+      "id": "WATKICF",
+      "formatName": "Christine F. Watkins",
+      "house": "H",
+      "district": "67",
+      "party": "R",
+      "serviceStart": "January 1, 2017"
+    },
+    {
+      "id": "CHEWSH",
+      "formatName": "Scott H. Chew",
+      "house": "H",
+      "district": "68",
+      "party": "R",
+      "serviceStart": "January 1, 2015"
+    },
+    {
+      "id": "MONSOL",
+      "formatName": "Logan Monson",
+      "house": "H",
+      "district": "69",
+      "party": "R",
+      "serviceStart": "January 1, 2025"
+    },
+    {
+      "id": "ALBRECR",
+      "formatName": "Carl R. Albrecht",
+      "house": "H",
+      "district": "70",
+      "party": "R",
+      "serviceStart": "January 1, 2017"
+    },
+    {
+      "id": "SHIPPRP",
+      "formatName": "Rex P. Shipp",
+      "house": "H",
+      "district": "71",
+      "party": "R",
+      "serviceStart": "January 1, 2019"
+    },
+    {
+      "id": "ELISOJ",
+      "formatName": "Joseph Elison",
+      "house": "H",
+      "district": "72",
+      "party": "R",
+      "serviceStart": "January 1, 2023"
+    },
+    {
+      "id": "JACKC",
+      "formatName": "Colin W. Jack",
+      "house": "H",
+      "district": "73",
+      "party": "R",
+      "serviceStart": "July, 2022"
+    },
+    {
+      "id": "WALTER",
+      "formatName": "R. Neil Walter",
+      "house": "H",
+      "district": "74",
+      "party": "R",
+      "serviceStart": "January 1, 2023"
+    },
+    {
+      "id": "BROOKW",
+      "formatName": "Walt Brooks",
+      "house": "H",
+      "district": "75",
+      "party": "R",
+      "serviceStart": "Appointed September 21, 2016"
+    },
+    {
+      "id": "SANDASD",
+      "formatName": "Scott D. Sandall",
+      "house": "S",
+      "district": "1",
+      "party": "R",
+      "serviceStart": "2015-2018 Utah House of Representatives; 2019 Senate"
+    },
+    {
+      "id": "WILSOCH",
+      "formatName": "Chris H. Wilson",
+      "house": "S",
+      "district": "2",
+      "party": "R",
+      "serviceStart": "January 1, 2021"
+    },
+    {
+      "id": "JOHNSJD",
+      "formatName": "John D. Johnson",
+      "house": "S",
+      "district": "3",
+      "party": "R",
+      "serviceStart": "January 1, 2021"
+    },
+    {
+      "id": "MUSSECR",
+      "formatName": "Calvin R. Musselman",
+      "house": "S",
+      "district": "4",
+      "party": "R",
+      "serviceStart": "January 1, 2019"
+    },
+    {
+      "id": "MILLNA",
+      "formatName": "Ann Millner",
+      "house": "S",
+      "district": "5",
+      "party": "R",
+      "serviceStart": "January 2015-Present"
+    },
+    {
+      "id": "STEVEJW",
+      "formatName": "Jerry W Stevenson",
+      "house": "S",
+      "district": "6",
+      "party": "R",
+      "serviceStart": "Appointed January 25, 2010"
+    },
+    {
+      "id": "ADAMSJS",
+      "formatName": "J. Stuart Adams",
+      "house": "S",
+      "district": "7",
+      "party": "R",
+      "serviceStart": "2010 "
+    },
+    {
+      "id": "WEILET",
+      "formatName": "Todd Weiler",
+      "house": "S",
+      "district": "8",
+      "party": "R",
+      "serviceStart": "January 13, 2012"
+    },
+    {
+      "id": "PLUMBJ",
+      "formatName": "Jen Plumb",
+      "house": "S",
+      "district": "9",
+      "party": "D",
+      "serviceStart": "January 1, 2023"
+    },
+    {
+      "id": "ESCAML",
+      "formatName": "Luz Escamilla",
+      "house": "S",
+      "district": "10",
+      "party": "D",
+      "serviceStart": "January 1, 2009"
+    },
+    {
+      "id": "BUSSEM",
+      "formatName": "Emily Buss",
+      "house": "S",
+      "district": "11",
+      "party": "F",
+      "serviceStart": "December 17, 2025"
+    },
+    {
+      "id": "KWANK",
+      "formatName": "Karen Kwan",
+      "house": "S",
+      "district": "12",
+      "party": "D",
+      "serviceStart": "January 1, 2017"
+    },
+    {
+      "id": "BLOUIN",
+      "formatName": "Nate Blouin",
+      "house": "S",
+      "district": "13",
+      "party": "D",
+      "serviceStart": "January 1, 2023"
+    },
+    {
+      "id": "PITCHS",
+      "formatName": "Stephanie Pitcher",
+      "house": "S",
+      "district": "14",
+      "party": "D",
+      "serviceStart": "January 1, 2019"
+    },
+    {
+      "id": "RIEBEK",
+      "formatName": "Kathleen A. Riebe",
+      "house": "S",
+      "district": "15",
+      "party": "D",
+      "serviceStart": "January 1, 2019"
+    },
+    {
+      "id": "HARPEWA",
+      "formatName": "Wayne A. Harper",
+      "house": "S",
+      "district": "16",
+      "party": "R",
+      "serviceStart": "House of Representatives January 1, 1997 - December 31, 2012; Senate January 1, 2013"
+    },
+    {
+      "id": "FILLML",
+      "formatName": "Lincoln Fillmore",
+      "house": "S",
+      "district": "17",
+      "party": "R",
+      "serviceStart": "Appointed January 5, 2016"
+    },
+    {
+      "id": "MCCAYD",
+      "formatName": "Daniel McCay",
+      "house": "S",
+      "district": "18",
+      "party": "R",
+      "serviceStart": "Appointed to House on January 20, 2012; Elected to Senate January 1, 2019"
+    },
+    {
+      "id": "CULLIKA",
+      "formatName": "Kirk A. Cullimore",
+      "house": "S",
+      "district": "19",
+      "party": "R",
+      "serviceStart": "January 1, 2019"
+    },
+    {
+      "id": "WINTER",
+      "formatName": "Ronald M. Winterton",
+      "house": "S",
+      "district": "20",
+      "party": "R",
+      "serviceStart": "January 1, 2019"
+    },
+    {
+      "id": "BRAMMB",
+      "formatName": "Brady Brammer",
+      "house": "S",
+      "district": "21",
+      "party": "R",
+      "serviceStart": "January 1, 2019"
+    },
+    {
+      "id": "BALDEH",
+      "formatName": "Heidi Balderree",
+      "house": "S",
+      "district": "22",
+      "party": "R",
+      "serviceStart": "October 17, 2023"
+    },
+    {
+      "id": "GROVEK",
+      "formatName": "Keith Grover",
+      "house": "S",
+      "district": "23",
+      "party": "R",
+      "serviceStart": "January 1, 2007"
+    },
+    {
+      "id": "STRATKJ",
+      "formatName": "Keven J. Stratton",
+      "house": "S",
+      "district": "24",
+      "party": "R",
+      "serviceStart": "Appointed May 8, 2012"
+    },
+    {
+      "id": "MCKELMK",
+      "formatName": "Michael K. McKell",
+      "house": "S",
+      "district": "25",
+      "party": "R",
+      "serviceStart": "January 1, 2013"
+    },
+    {
+      "id": "HINKIDP",
+      "formatName": "David P. Hinkins",
+      "house": "S",
+      "district": "26",
+      "party": "R",
+      "serviceStart": "January 1, 2009"
+    },
+    {
+      "id": "OWENSD",
+      "formatName": "Derrin R. Owens",
+      "house": "S",
+      "district": "27",
+      "party": "R",
+      "serviceStart": "2015"
+    },
+    {
+      "id": "VICKEEJ",
+      "formatName": "Evan J. Vickers",
+      "house": "S",
+      "district": "28",
+      "party": "R",
+      "serviceStart": "Utah House of Representatives 2009-2012"
+    },
+    {
+      "id": "IPSONDL",
+      "formatName": "Don L. Ipson",
+      "house": "S",
+      "district": "29",
+      "party": "R",
+      "serviceStart": "January 1, 2009"
+    }
+  ]
+}

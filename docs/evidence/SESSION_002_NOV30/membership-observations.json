@@ -1,0 +1,53 @@
+{
+  "rawSource": {
+    "url": "https://le.utah.gov/data/legislators.json",
+    "file": "members.json",
+    "sha256": "d5a24c8646670b487ede51667e8c324cec89c33da68b4169f26fc01d470517c7",
+    "checkedOn": "2026-11-30"
+  },
+  "records": [
+    {
+      "id": "BISHORW",
+      "formatName": "Rob Bishop",
+      "house": "H",
+      "district": "6",
+      "party": "R",
+      "serviceStart": "May 6, 2026",
+      "savedRequestTrackingIDs": [],
+      "incomingTermJoinApproved": false
+    },
+    {
+      "id": "FIEFID",
+      "formatName": "Doug Fiefia",
+      "house": "H",
+      "district": "48",
+      "party": "R",
+      "serviceStart": "January 1, 2025",
+      "savedRequestTrackingIDs": [],
+      "incomingTermJoinApproved": false
+    },
+    {
+      "id": "PACEG",
+      "formatName": "Grant Pace",
+      "house": "H",
+      "district": "60",
+      "party": "R",
+      "serviceStart": "May 6, 2026",
+      "savedRequestTrackingIDs": [
+        "IBWQDXLTYO"
+      ],
+      "incomingTermJoinApproved": false
+    },
+    {
+      "id": "LARSOJ",
+      "formatName": "Jackie Larson",
+      "house": "H",
+      "district": "64",
+      "party": "R",
+      "serviceStart": "May 6, 2026",
+      "savedRequestTrackingIDs": [],
+      "incomingTermJoinApproved": false
+    }
+  ],
+  "note": "Current official membership observations. Service start is not necessarily appointment instrument date. Request links are exact saved sponsor-key observations only; not membership proof."
+}

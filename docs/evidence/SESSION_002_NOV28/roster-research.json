@@ -1,0 +1,4708 @@
+{
+  "schema": "research-only-session002-v1",
+  "checkedOn": "2026-11-28",
+  "notApplicationData": true,
+  "automaticPublication": false,
+  "historicalRosterSource": {
+    "url": "https://le.utah.gov/asp/roster/roster.asp?year=2026",
+    "path": "data/catalog-raw/737ac5c975d2c578f9347a22a220c07dc5ad16d46458ccf4bad247ce6608ebb2.txt",
+    "sha256": "737ac5c975d2c578f9347a22a220c07dc5ad16d46458ccf4bad247ce6608ebb2",
+    "retrievedAt": "2026-10-21T04:04:42.412887+00:00"
+  },
+  "sources": {
+    "certification": {
+      "url": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "finalUrl": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf",
+      "sha256": "d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71",
+      "bytes": 950908,
+      "file": "certification.pdf",
+      "checkedOn": "2026-11-28"
+    },
+    "roster2027": {
+      "url": "https://le.utah.gov/asp/roster/roster.asp?year=2027",
+      "finalUrl": "https://le.utah.gov/asp/roster/roster.asp?year=2027",
+      "sha256": "26d4399f85589fe055bdff8b90ed738143bea3d0c7edf4bd06820ca88e332397",
+      "bytes": 40157,
+      "file": "roster2027.html",
+      "checkedOn": "2026-11-28"
+    },
+    "journal2025": {
+      "url": "https://le.utah.gov/interim/2025/pdf/00003652.pdf",
+      "file": "journal2025.pdf",
+      "sha256": "18e8c722d595c3c104e09df75f2f6d32c01763899442f6dd9215d86c23a83a6b",
+      "bytes": 2781413,
+      "checkedOn": "2026-11-28"
+    },
+    "elected2024": {
+      "url": "https://vote.utah.gov/2024-candidate-filings/",
+      "file": "elected2024.html",
+      "sha256": "3784c97dab2fedefad3118bca4ef9a7dc96307f09b05a1feb4526b2cfe2e0c38",
+      "bytes": 97379,
+      "checkedOn": "2026-11-28"
+    },
+    "terms": {
+      "url": "https://le.utah.gov/xcode/ArticleVI/UC_AVI_1800010118000101.pdf",
+      "file": "terms.pdf",
+      "sha256": "b0ad885d47354ddc1b00a5046a77c21f9ad60e6434e7200f8b007db72386f1ed",
+      "bytes": 17682,
+      "checkedOn": "2026-11-28"
+    },
+    "cache": {
+      "url": "https://www.cachecounty.gov/assets/department/clerk/elections/results/2026/General/2026%20Summary%20Results.PDF",
+      "sha256": "fbe7f5df76f1536a2f6e62027e856a3afb1ec801243ab4c602e9f086155b0397",
+      "bytes": 52226,
+      "file": "cache.pdf",
+      "checkedOn": "2026-11-28"
+    },
+    "cache-cert": {
+      "url": "https://www.cachecounty.gov/assets/department/clerk/elections/results/2026/General/2026%20General%20Canvass%20Certification.pdf",
+      "sha256": "e006231f04c29bb4109d2eac9f5a6981c976fdf43f748006b2ef91e7b2e7edbb",
+      "bytes": 574055,
+      "file": "cache-cert.pdf",
+      "checkedOn": "2026-11-28"
+    },
+    "saltlake": {
+      "url": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/2026-elections/26g-canvass-documents.pdf",
+      "sha256": "eb6df36f5ee7cfb7d64f78c0a160bebbe3398af797e46872299a9fe3506d111a",
+      "bytes": 925436,
+      "file": "saltlake.pdf",
+      "checkedOn": "2026-11-28"
+    },
+    "washington": {
+      "url": "https://www.washco.utah.gov/wp-content/uploads/2026/11/02-SummaryResultsCANVASS_Redacted.pdf",
+      "file": "washington.pdf",
+      "sha256": "8d9353f6942d59d24e31a3b9502f9bc3f6d4da55950041fee67411fb1f3c3000",
+      "bytes": 104823,
+      "checkedOn": "2026-11-28"
+    },
+    "utah": {
+      "url": "https://vote.utahcounty.gov/api/media/file/Final%20Election%20Summary%2026G.pdf",
+      "file": "utah.pdf",
+      "sha256": "abd1934bd2d53e985f6f2db4286ec8c90d3e4357af3f7a5116604dc96a3ac446",
+      "bytes": 29324,
+      "checkedOn": "2026-11-28"
+    },
+    "utah-cert": {
+      "url": "https://vote.utahcounty.gov/api/media/file/Signed%20Canvassers%20Report-1.pdf",
+      "file": "utah-cert.pdf",
+      "sha256": "261b334d9100ed6e886e4b2dffaa1afdfe49d09403d3532877967bdaf9891ba1",
+      "bytes": 170665,
+      "checkedOn": "2026-11-28"
+    },
+    "weber": {
+      "url": "https://www.weberelections.gov/_files/ugd/92078f_5038314476eb46c586537c9604590b8b.pdf",
+      "file": "weber.pdf",
+      "sha256": "d924bb3a76eb92b99db198ce578b17896dcbfb91bc03d19476c5e08bca490945",
+      "bytes": 20179,
+      "checkedOn": "2026-11-28"
+    },
+    "tooele": {
+      "url": "https://tooeleco.gov/26G%20Official%20Full%20Election%20Summary%2011-16.pdf?t=202611181013420",
+      "file": "tooele.pdf",
+      "sha256": "470ab5cc1fe1df713d68c7f9c19d8df79baeeb67b3f096adcecbc788d8afba6d",
+      "bytes": 18317,
+      "checkedOn": "2026-11-28"
+    },
+    "davis-canvass": {
+      "url": "https://www.utah.gov/pmn/files/1519493.pdf",
+      "file": "davis-canvass.pdf",
+      "sha256": "540b537c05ae32a70f74fd7f71912501a468b2281bd85f13342dea7b115cf359",
+      "bytes": 17587674,
+      "checkedOn": "2026-11-28"
+    }
+  },
+  "summary": {
+    "seats": 104,
+    "house": 75,
+    "senate": 29,
+    "elected2026": 90,
+    "continuing2024Terms": 14,
+    "outcomeLevels": {
+      "state-certified-multicounty": 22,
+      "county-crosschecked-winner": 67,
+      "state-listed-county-winner; county-crosscheck-pending": 1,
+      "continuing-four-year-term": 14
+    },
+    "classifications": {
+      "returning name in same historical seat": 55,
+      "different from historical seat occupant; first-ever service not asserted": 34,
+      "continuing senator (2025-2028)": 14,
+      "chamber change from historical House 48": 1
+    },
+    "ballotAffiliationEvidence": 104,
+    "affiliationConflicts": [
+      "2027/H/03",
+      "2027/H/38"
+    ],
+    "importReady": 0
+  },
+  "records": [
+    {
+      "officialName": "THOMAS PETERSON",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 12
+        },
+        {
+          "source": "cache",
+          "pdfPage": 2,
+          "candidateVotes": 573,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "state-certified-multicounty",
+      "votes": 10153,
+      "seatKey": "2027/H/01",
+      "chamber": "H",
+      "district": 1,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Peterson, Thomas W.",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Peterson, Thomas W.",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Peterson, Thomas W.",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "MIKE PETERSEN",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "cache",
+          "pdfPage": 2,
+          "candidateVotes": 8704,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/02",
+      "chamber": "H",
+      "district": 2,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Petersen, Michael J.",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Petersen, Michael J.",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Petersen, Michael J.",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "PATRICK BELMONT",
+      "ballotAffiliation": "Unaffiliated",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "cache",
+          "pdfPage": 2,
+          "candidateVotes": 6595,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/03",
+      "chamber": "H",
+      "district": 3,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "different from historical seat occupant; first-ever service not asserted",
+      "historical2026SeatOccupant": "Thompson, Jason E.",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Belmont, Patrick",
+          "party": "Democrat",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Belmont, Patrick",
+      "affiliationConflict": true,
+      "limitations": [
+        "Certified election affiliation is Unaffiliated. The year=2027 roster says Democrat; that label does not establish party registration or caucus membership. Neither caucus affiliation nor a subsequent party change is verified.",
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "ZANE WOOLSTENHULME",
+      "ballotAffiliation": "Democratic",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 12
+        }
+      ],
+      "outcomeLevel": "state-certified-multicounty",
+      "votes": 10006,
+      "seatKey": "2027/H/04",
+      "chamber": "H",
+      "district": 4,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "different from historical seat occupant; first-ever service not asserted",
+      "historical2026SeatOccupant": "Auxier, Tiara",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Woolstenhulme, Zane",
+          "party": "Democrat",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Woolstenhulme, Zane",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "CASEY SNIDER",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "cache",
+          "pdfPage": 2,
+          "candidateVotes": 10296,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/05",
+      "chamber": "H",
+      "district": 5,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Snider, Casey",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Snider, Casey",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Snider, Casey",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "ROB BISHOP",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 12
+        },
+        {
+          "source": "weber",
+          "pdfPage": 1,
+          "candidateVotes": 5715,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "state-certified-multicounty",
+      "votes": 9818,
+      "seatKey": "2027/H/06",
+      "chamber": "H",
+      "district": 6,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "different from historical seat occupant; first-ever service not asserted",
+      "historical2026SeatOccupant": "Gwynn, Matthew H.",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Bishop, Rob",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Bishop, Rob",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "RYAN D. WILCOX",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "weber",
+          "pdfPage": 2,
+          "candidateVotes": 6484,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/07",
+      "chamber": "H",
+      "district": 7,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Wilcox, Ryan D.",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Wilcox, Ryan D.",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Wilcox, Ryan D.",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "KIM JAMES",
+      "ballotAffiliation": "Democratic",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 13
+        },
+        {
+          "source": "weber",
+          "pdfPage": 2,
+          "candidateVotes": 7258,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "state-certified-multicounty",
+      "votes": 7430,
+      "seatKey": "2027/H/08",
+      "chamber": "H",
+      "district": 8,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "different from historical seat occupant; first-ever service not asserted",
+      "historical2026SeatOccupant": "Kyle, Jason B.",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "James, Kim",
+          "party": "Democrat",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "James, Kim",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "ANGELA CHOBERKA",
+      "ballotAffiliation": "Democratic",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "weber",
+          "pdfPage": 2,
+          "candidateVotes": 6113,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/09",
+      "chamber": "H",
+      "district": 9,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "different from historical seat occupant; first-ever service not asserted",
+      "historical2026SeatOccupant": "Sawyer, Jake",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Choberka, Angela",
+          "party": "Democrat",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Choberka, Angela",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "ROSEMARY T LESSER",
+      "ballotAffiliation": "Democratic",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "weber",
+          "pdfPage": 2,
+          "candidateVotes": 7149,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/10",
+      "chamber": "H",
+      "district": 10,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "different from historical seat occupant; first-ever service not asserted",
+      "historical2026SeatOccupant": "Koford, Jill",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Lesser, Rosemary",
+          "party": "Democrat",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Lesser, Rosemary",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "KATY HALL",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 13
+        },
+        {
+          "source": "weber",
+          "pdfPage": 2,
+          "candidateVotes": 3842,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "state-certified-multicounty",
+      "votes": 5970,
+      "seatKey": "2027/H/11",
+      "chamber": "H",
+      "district": 11,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Hall, Katy",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Hall, Katy",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Hall, Katy",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "MIKE SCHULTZ",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 13
+        },
+        {
+          "source": "weber",
+          "pdfPage": 3,
+          "candidateVotes": 6541,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "state-certified-multicounty",
+      "votes": 7595,
+      "seatKey": "2027/H/12",
+      "chamber": "H",
+      "district": 12,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Schultz, Mike",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Schultz, Mike",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Schultz, Mike",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "ERIK R. CRAYTHORNE",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "davis-canvass",
+          "pdfPage": 13,
+          "candidateVotes": 6428,
+          "scope": "county-only",
+          "method": "visual transcription of official scanned summary; names, party, and all opponent totals checked"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/13",
+      "chamber": "H",
+      "district": 13,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "different from historical seat occupant; first-ever service not asserted",
+      "historical2026SeatOccupant": "Peterson, Karen M.",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Craythorne, Erik R.",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Craythorne, Erik R.",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "JOHN TAYLOR",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "davis-canvass",
+          "pdfPage": 13,
+          "candidateVotes": 6368,
+          "scope": "county-only",
+          "method": "visual transcription of official scanned summary; names, party, and all opponent totals checked"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/14",
+      "chamber": "H",
+      "district": 14,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "different from historical seat occupant; first-ever service not asserted",
+      "historical2026SeatOccupant": "Lisonbee, Karianne",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Taylor, John",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Taylor, John",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "ARIEL DEFAY",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "davis-canvass",
+          "pdfPage": 13,
+          "candidateVotes": 8611,
+          "scope": "county-only",
+          "method": "visual transcription of official scanned summary; names, party, and all opponent totals checked"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/15",
+      "chamber": "H",
+      "district": 15,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Defay, Ariel",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Defay, Ariel",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Defay, Ariel",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "BOB J STEVENSON",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "davis-canvass",
+          "pdfPage": 14,
+          "candidateVotes": 6673,
+          "scope": "county-only",
+          "method": "visual transcription of official scanned summary; names, party, and all opponent totals checked"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/16",
+      "chamber": "H",
+      "district": 16,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "different from historical seat occupant; first-ever service not asserted",
+      "historical2026SeatOccupant": "Lee, Trevor",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Stevenson, Bob J.",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Stevenson, Bob J.",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "LILI BITNER",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "davis-canvass",
+          "pdfPage": 14,
+          "candidateVotes": 8835,
+          "scope": "county-only",
+          "method": "visual transcription of official scanned summary; names, party, and all opponent totals checked"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/17",
+      "chamber": "H",
+      "district": 17,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "different from historical seat occupant; first-ever service not asserted",
+      "historical2026SeatOccupant": "Barlow, Stewart E.",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Bitner, Lili",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Bitner, Lili",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "PAUL CUTLER",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "davis-canvass",
+          "pdfPage": 14,
+          "candidateVotes": 9214,
+          "scope": "county-only",
+          "method": "visual transcription of official scanned summary; names, party, and all opponent totals checked"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/18",
+      "chamber": "H",
+      "district": 18,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Cutler, Paul A.",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Cutler, Paul A.",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Cutler, Paul A.",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "RAYMOND P. WARD",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "davis-canvass",
+          "pdfPage": 14,
+          "candidateVotes": 11056,
+          "scope": "county-only",
+          "method": "visual transcription of official scanned summary; names, party, and all opponent totals checked"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/19",
+      "chamber": "H",
+      "district": 19,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Ward, Raymond P.",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Ward, Raymond P.",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Ward, Raymond P.",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "PHIL GRAVES",
+      "ballotAffiliation": "Democratic",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "davis-canvass",
+          "pdfPage": 14,
+          "candidateVotes": 6713,
+          "scope": "county-only",
+          "method": "visual transcription of official scanned summary; names, party, and all opponent totals checked"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/20",
+      "chamber": "H",
+      "district": 20,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "different from historical seat occupant; first-ever service not asserted",
+      "historical2026SeatOccupant": "Ballard, Melissa G.",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Graves, Phil",
+          "party": "Democrat",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Graves, Phil",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "STEPHEN OTTERSTROM",
+      "ballotAffiliation": "Democratic",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 4,
+          "candidateVotes": 8926,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/21",
+      "chamber": "H",
+      "district": 21,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "different from historical seat occupant; first-ever service not asserted",
+      "historical2026SeatOccupant": "Hollins, Sandra",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Otterstrom, Stephen",
+          "party": "Democrat",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Otterstrom, Stephen",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "JEN DAILEY-PROVOST",
+      "ballotAffiliation": "Democratic",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 4,
+          "candidateVotes": 14154,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/22",
+      "chamber": "H",
+      "district": 22,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Dailey-Provost, Jennifer",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Dailey-Provost, Jennifer",
+          "party": "Democrat",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Dailey-Provost, Jennifer",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "HOANG NGUYEN",
+      "ballotAffiliation": "Democratic",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 14
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 4,
+          "candidateVotes": 16478,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "state-certified-multicounty",
+      "votes": 17251,
+      "seatKey": "2027/H/23",
+      "chamber": "H",
+      "district": 23,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Nguyen, Hoang",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Nguyen, Hoang",
+          "party": "Democrat",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Nguyen, Hoang",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "GRANT AMJAD MILLER",
+      "ballotAffiliation": "Democratic",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 4,
+          "candidateVotes": 14611,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/24",
+      "chamber": "H",
+      "district": 24,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Miller, Grant Amjad",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Miller, Grant Amjad",
+          "party": "Democrat",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Miller, Grant Amjad",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "ANGELA ROMERO",
+      "ballotAffiliation": "Democratic",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 5,
+          "candidateVotes": 5875,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/25",
+      "chamber": "H",
+      "district": 25,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Romero, Angela",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Romero, Angela",
+          "party": "Democrat",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Romero, Angela",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "MICHAEL E FINCH",
+      "ballotAffiliation": "Democratic",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 5,
+          "candidateVotes": 7115,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/26",
+      "chamber": "H",
+      "district": 26,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "different from historical seat occupant; first-ever service not asserted",
+      "historical2026SeatOccupant": "MacPherson, Matt",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Finch, Michael E.",
+          "party": "Democrat",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Finch, Michael E.",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "LIZ OATES",
+      "ballotAffiliation": "Democratic",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 5,
+          "candidateVotes": 7209,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/27",
+      "chamber": "H",
+      "district": 27,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "different from historical seat occupant; first-ever service not asserted",
+      "historical2026SeatOccupant": "Loubet, Anthony E.",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Oates, Liz",
+          "party": "Democrat",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Oates, Liz",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "NICHOLEEN PECK",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "tooele",
+          "pdfPage": 2,
+          "candidateVotes": 6178,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/28",
+      "chamber": "H",
+      "district": 28,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Peck, Nicholeen P.",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Peck, Nicholeen P.",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Peck, Nicholeen P.",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "SHELDON BIRCH",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 14
+        },
+        {
+          "source": "tooele",
+          "pdfPage": 3,
+          "candidateVotes": 5926,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "state-certified-multicounty",
+      "votes": 9176,
+      "seatKey": "2027/H/29",
+      "chamber": "H",
+      "district": 29,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "different from historical seat occupant; first-ever service not asserted",
+      "historical2026SeatOccupant": "Bolinder, Bridger",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Birch, Sheldon",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Birch, Sheldon",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "JAKE FITISEMANU",
+      "ballotAffiliation": "Democratic",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 5,
+          "candidateVotes": 7260,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/30",
+      "chamber": "H",
+      "district": 30,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Fitisemanu, Jake",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Fitisemanu, Jake",
+          "party": "Democrat",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Fitisemanu, Jake",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "VERONA MAUGA",
+      "ballotAffiliation": "Democratic",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 5,
+          "candidateVotes": 6859,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/31",
+      "chamber": "H",
+      "district": 31,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Mauga, Verona",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Mauga, Verona",
+          "party": "Democrat",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Mauga, Verona",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "SAHARA HAYES",
+      "ballotAffiliation": "Democratic",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 6,
+          "candidateVotes": 11433,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/32",
+      "chamber": "H",
+      "district": 32,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Hayes, Sahara",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Hayes, Sahara",
+          "party": "Democrat",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Hayes, Sahara",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "DOUG OWENS",
+      "ballotAffiliation": "Democratic",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 6,
+          "candidateVotes": 15587,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/33",
+      "chamber": "H",
+      "district": 33,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Owens, Doug",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Owens, Doug",
+          "party": "Democrat",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Owens, Doug",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "JULIE JACKSON",
+      "ballotAffiliation": "Democratic",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 6,
+          "candidateVotes": 12710,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/34",
+      "chamber": "H",
+      "district": 34,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "different from historical seat occupant; first-ever service not asserted",
+      "historical2026SeatOccupant": "Moss, Carol S.",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Jackson, Julie",
+          "party": "Democrat",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Jackson, Julie",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "ROSALBA DOMINGUEZ",
+      "ballotAffiliation": "Democratic",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 6,
+          "candidateVotes": 9252,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/35",
+      "chamber": "H",
+      "district": 35,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Dominguez, Rosalba",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Dominguez, Rosalba",
+          "party": "Democrat",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Dominguez, Rosalba",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "BLAKE TOWNSEND",
+      "ballotAffiliation": "Democratic",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 6,
+          "candidateVotes": 7702,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/36",
+      "chamber": "H",
+      "district": 36,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "different from historical seat occupant; first-ever service not asserted",
+      "historical2026SeatOccupant": "Dunnigan, James A.",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Townsend, Blake",
+          "party": "Democrat",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Townsend, Blake",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "ASHLEE MATTHEWS",
+      "ballotAffiliation": "Democratic",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 7,
+          "candidateVotes": 6355,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/37",
+      "chamber": "H",
+      "district": 37,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Matthews, Ashlee",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Matthews, Ashlee",
+          "party": "Democrat",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Matthews, Ashlee",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "SERGIO SOTELO",
+      "ballotAffiliation": "Unaffiliated",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 7,
+          "candidateVotes": 6272,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/38",
+      "chamber": "H",
+      "district": 38,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "different from historical seat occupant; first-ever service not asserted",
+      "historical2026SeatOccupant": "Acton, Cheryl K.",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Sotelo, Sergio",
+          "party": "Democrat",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Sotelo, Sergio",
+      "affiliationConflict": true,
+      "limitations": [
+        "Certified election affiliation is Unaffiliated. The year=2027 roster says Democrat; that label does not establish party registration or caucus membership. Neither caucus affiliation nor a subsequent party change is verified.",
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "DREW HOWELLS",
+      "ballotAffiliation": "Democratic",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 7,
+          "candidateVotes": 7283,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/39",
+      "chamber": "H",
+      "district": 39,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "different from historical seat occupant; first-ever service not asserted",
+      "historical2026SeatOccupant": "Ivory, Ken",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Howells, Drew",
+          "party": "Democrat",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Howells, Drew",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "ANDREW STODDARD",
+      "ballotAffiliation": "Democratic",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 7,
+          "candidateVotes": 9454,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/40",
+      "chamber": "H",
+      "district": 40,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Stoddard, Andrew",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Stoddard, Andrew",
+          "party": "Democrat",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Stoddard, Andrew",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "JOHN ARTHUR",
+      "ballotAffiliation": "Democratic",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 7,
+          "candidateVotes": 13092,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/41",
+      "chamber": "H",
+      "district": 41,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Arthur, John",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Arthur, John",
+          "party": "Democrat",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Arthur, John",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "IVA WILLIAMS",
+      "ballotAffiliation": "Democratic",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 8,
+          "candidateVotes": 10832,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/42",
+      "chamber": "H",
+      "district": 42,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "different from historical seat occupant; first-ever service not asserted",
+      "historical2026SeatOccupant": "Okerlund, Clinton",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Williams, Iva",
+          "party": "Democrat",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Williams, Iva",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "OFA MATAGI",
+      "ballotAffiliation": "Democratic",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 8,
+          "candidateVotes": 8458,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/43",
+      "chamber": "H",
+      "district": 43,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "different from historical seat occupant; first-ever service not asserted",
+      "historical2026SeatOccupant": "Eliason, Steve",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Matagi, Ofa",
+          "party": "Democrat",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Matagi, Ofa",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "JESS BIRTCHER",
+      "ballotAffiliation": "Democratic",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 8,
+          "candidateVotes": 8636,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/44",
+      "chamber": "H",
+      "district": 44,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "different from historical seat occupant; first-ever service not asserted",
+      "historical2026SeatOccupant": "Teuscher, Jordan D.",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Birtcher, Jess",
+          "party": "Democrat",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Birtcher, Jess",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "TRACY MILLER",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 8,
+          "candidateVotes": 8333,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/45",
+      "chamber": "H",
+      "district": 45,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Miller, Tracy",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Miller, Tracy",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Miller, Tracy",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "CAL ROBERTS",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 8,
+          "candidateVotes": 8229,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/46",
+      "chamber": "H",
+      "district": 46,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Roberts, Calvin",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Roberts, Calvin",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Roberts, Calvin",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "MARK A. STRONG",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 9,
+          "candidateVotes": 10035,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/47",
+      "chamber": "H",
+      "district": 47,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Strong, Mark A.",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Strong, Mark A.",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Strong, Mark A.",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "JAKE HUNSAKER",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 9,
+          "candidateVotes": 7492,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/48",
+      "chamber": "H",
+      "district": 48,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "different from historical seat occupant; first-ever service not asserted",
+      "historical2026SeatOccupant": "Fiefia, Doug",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Fiefia, Doug",
+          "party": "Republican",
+          "links": []
+        },
+        {
+          "name": "Hunsaker, Jake",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Hunsaker, Jake",
+      "affiliationConflict": false,
+      "limitations": [
+        "Official year=2027 response has duplicate occupants; certified winner is Jake Hunsaker, not Doug Fiefia.",
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "CANDICE B. PIERUCCI",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 9,
+          "candidateVotes": 7708,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/49",
+      "chamber": "H",
+      "district": 49,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Pierucci, Candice B.",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Pierucci, Candice B.",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Pierucci, Candice B.",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "STEPHANIE GRICIUS",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "utah",
+          "pdfPage": 3,
+          "candidateVotes": 7961,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/50",
+      "chamber": "H",
+      "district": 50,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Gricius, Stephanie",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Gricius, Stephanie",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Gricius, Stephanie",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "LEAH HANSEN",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "utah",
+          "pdfPage": 3,
+          "candidateVotes": 8590,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/51",
+      "chamber": "H",
+      "district": 51,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Hansen, Leah",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Hansen, Leah",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Hansen, Leah",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "CORY MALOY",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "utah",
+          "pdfPage": 3,
+          "candidateVotes": 7324,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/52",
+      "chamber": "H",
+      "district": 52,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Maloy, A. Cory",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Maloy, A. Cory",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Maloy, A. Cory",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "KAY J. CHRISTOFFERSON",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "utah",
+          "pdfPage": 3,
+          "candidateVotes": 7562,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/53",
+      "chamber": "H",
+      "district": 53,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Christofferson, Kay J.",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Christofferson, Kay J.",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Christofferson, Kay J.",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "KRISTEN S. CHEVRIER",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "utah",
+          "pdfPage": 4,
+          "candidateVotes": 10777,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/54",
+      "chamber": "H",
+      "district": 54,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Chevrier, Kristen",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Chevrier, Kristen",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Chevrier, Kristen",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "JON HAWKINS",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "utah",
+          "pdfPage": 4,
+          "candidateVotes": 8665,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/55",
+      "chamber": "H",
+      "district": 55,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Hawkins, Jon",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Hawkins, Jon",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Hawkins, Jon",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "VAL L. PETERSON",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "utah",
+          "pdfPage": 4,
+          "candidateVotes": 5722,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/56",
+      "chamber": "H",
+      "district": 56,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Peterson, Val L.",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Peterson, Val L.",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Peterson, Val L.",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "NELSON ABBOTT",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "utah",
+          "pdfPage": 4,
+          "candidateVotes": 7486,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/57",
+      "chamber": "H",
+      "district": 57,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Abbott, Nelson T.",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Abbott, Nelson T.",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Abbott, Nelson T.",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "DAVID SHALLENBERGER",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "utah",
+          "pdfPage": 5,
+          "candidateVotes": 9865,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/58",
+      "chamber": "H",
+      "district": 58,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Shallenberger, David",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Shallenberger, David",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Shallenberger, David",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "CELESTE T. JOHNSON",
+      "ballotAffiliation": "Democratic",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 15
+        }
+      ],
+      "outcomeLevel": "state-certified-multicounty",
+      "votes": 9799,
+      "seatKey": "2027/H/59",
+      "chamber": "H",
+      "district": 59,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "different from historical seat occupant; first-ever service not asserted",
+      "historical2026SeatOccupant": "Kohler, Mike L.",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Johnson, Celeste T.",
+          "party": "Democrat",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Johnson, Celeste T.",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "GRANT PACE",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "utah",
+          "pdfPage": 5,
+          "candidateVotes": 3178,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/60",
+      "chamber": "H",
+      "district": 60,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "different from historical seat occupant; first-ever service not asserted",
+      "historical2026SeatOccupant": "Clancy, Tyler",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Pace, Grant",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Pace, Grant",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "LISA SHEPHERD",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "utah",
+          "pdfPage": 5,
+          "candidateVotes": 4878,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/61",
+      "chamber": "H",
+      "district": 61,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Shepherd, Lisa",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Shepherd, Lisa",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Shepherd, Lisa",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "DAVID CHAPPELL",
+      "ballotAffiliation": "Democratic",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "utah",
+          "pdfPage": 5,
+          "candidateVotes": 5279,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/62",
+      "chamber": "H",
+      "district": 62,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "different from historical seat occupant; first-ever service not asserted",
+      "historical2026SeatOccupant": "Thurston, Norman K",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Chappell, David",
+          "party": "Democrat",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Chappell, David",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "STEPHEN L. WHYTE",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 30
+        },
+        {
+          "source": "utah",
+          "pdfPage": 6,
+          "candidateVotes": 10427,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/63",
+      "chamber": "H",
+      "district": 63,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Whyte, Stephen L.",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Whyte, Stephen L.",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Whyte, Stephen L.",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "JACKIE LARSON",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 31
+        },
+        {
+          "source": "utah",
+          "pdfPage": 6,
+          "candidateVotes": 8402,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/64",
+      "chamber": "H",
+      "district": 64,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "different from historical seat occupant; first-ever service not asserted",
+      "historical2026SeatOccupant": "Burton, Jefferson S.",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Larson, Jackie",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Larson, Jackie",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "DOUG WELTON",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 31
+        },
+        {
+          "source": "utah",
+          "pdfPage": 6,
+          "candidateVotes": 10768,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/65",
+      "chamber": "H",
+      "district": 65,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Welton, Doug",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Welton, Doug",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Welton, Doug",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "TROY SHELLEY",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 15
+        },
+        {
+          "source": "utah",
+          "pdfPage": 6,
+          "candidateVotes": 335,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "state-certified-multicounty",
+      "votes": 9102,
+      "seatKey": "2027/H/66",
+      "chamber": "H",
+      "district": 66,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Shelley, Troy",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Shelley, Troy",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Shelley, Troy",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "JR BIRD",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 15
+        }
+      ],
+      "outcomeLevel": "state-certified-multicounty",
+      "votes": 9297,
+      "seatKey": "2027/H/67",
+      "chamber": "H",
+      "district": 67,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "different from historical seat occupant; first-ever service not asserted",
+      "historical2026SeatOccupant": "Watkins, Christine F.",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Bird, JR",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Bird, JR",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "SCOTT H CHEW",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 16
+        }
+      ],
+      "outcomeLevel": "state-certified-multicounty",
+      "votes": 9413,
+      "seatKey": "2027/H/68",
+      "chamber": "H",
+      "district": 68,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Chew, Scott H.",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Chew, Scott H.",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Chew, Scott H.",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "LOGAN J. MONSON",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 16
+        }
+      ],
+      "outcomeLevel": "state-certified-multicounty",
+      "votes": 9790,
+      "seatKey": "2027/H/69",
+      "chamber": "H",
+      "district": 69,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Monson, Logan",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Monson, Logan",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Monson, Logan",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "CARL R. ALBRECHT",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 17
+        }
+      ],
+      "outcomeLevel": "state-certified-multicounty",
+      "votes": 11331,
+      "seatKey": "2027/H/70",
+      "chamber": "H",
+      "district": 70,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Albrecht, Carl R.",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Albrecht, Carl R.",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Albrecht, Carl R.",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "REX P SHIPP",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 31
+        }
+      ],
+      "outcomeLevel": "state-listed-county-winner; county-crosscheck-pending",
+      "seatKey": "2027/H/71",
+      "chamber": "H",
+      "district": 71,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Shipp, Rex P.",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Shipp, Rex P.",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Shipp, Rex P.",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "JOSEPH ELISON",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 31
+        },
+        {
+          "source": "washington",
+          "pdfPage": 1,
+          "candidateVotes": 12678,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/72",
+      "chamber": "H",
+      "district": 72,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Elison, Joseph",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Elison, Joseph",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Elison, Joseph",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "COLIN W. JACK",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 31
+        },
+        {
+          "source": "washington",
+          "pdfPage": 2,
+          "candidateVotes": 9888,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/73",
+      "chamber": "H",
+      "district": 73,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Jack, Colin W.",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Jack, Colin W.",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Jack, Colin W.",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "R. NEIL WALTER",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 31
+        },
+        {
+          "source": "washington",
+          "pdfPage": 2,
+          "candidateVotes": 12000,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/74",
+      "chamber": "H",
+      "district": 74,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Walter, R. Neil",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Walter, R. Neil",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Walter, R. Neil",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "WALT BROOKS",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 31
+        },
+        {
+          "source": "washington",
+          "pdfPage": 2,
+          "candidateVotes": 9307,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/H/75",
+      "chamber": "H",
+      "district": 75,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Brooks, Walt",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Brooks, Walt",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Brooks, Walt",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "SCOTT SANDALL",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 8
+        },
+        {
+          "source": "cache",
+          "pdfPage": 1,
+          "candidateVotes": 5743,
+          "scope": "county-only"
+        },
+        {
+          "source": "tooele",
+          "pdfPage": 2,
+          "candidateVotes": 5328,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "state-certified-multicounty",
+      "votes": 24524,
+      "seatKey": "2027/S/01",
+      "chamber": "S",
+      "district": 1,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2030-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Sandall, Scott D.",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Sandall, Scott D.",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Sandall, Scott D.",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "Chris H. Wilson",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "journal2025",
+          "pdfPage": 81
+        },
+        {
+          "source": "elected2024",
+          "locator": "State Senate 2; Elected"
+        }
+      ],
+      "outcomeLevel": "continuing-four-year-term",
+      "seatKey": "2027/S/02",
+      "chamber": "S",
+      "district": 2,
+      "electionYear": 2024,
+      "termStart": "2025-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "journal2025 p81",
+      "status": "continuing senator",
+      "classification": "continuing senator (2025-2028)",
+      "historical2026SeatOccupant": "Wilson, Chris H.",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Wilson, Chris H.",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Wilson, Chris H.",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "John D. Johnson",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "journal2025",
+          "pdfPage": 81
+        },
+        {
+          "source": "elected2024",
+          "locator": "State Senate 3; Elected"
+        }
+      ],
+      "outcomeLevel": "continuing-four-year-term",
+      "seatKey": "2027/S/03",
+      "chamber": "S",
+      "district": 3,
+      "electionYear": 2024,
+      "termStart": "2025-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "journal2025 p81",
+      "status": "continuing senator",
+      "classification": "continuing senator (2025-2028)",
+      "historical2026SeatOccupant": "Johnson, John D.",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Johnson, John D.",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Johnson, John D.",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "Calvin R. Musselman",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "journal2025",
+          "pdfPage": 81
+        },
+        {
+          "source": "elected2024",
+          "locator": "State Senate 4; Elected"
+        }
+      ],
+      "outcomeLevel": "continuing-four-year-term",
+      "seatKey": "2027/S/04",
+      "chamber": "S",
+      "district": 4,
+      "electionYear": 2024,
+      "termStart": "2025-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "journal2025 p81",
+      "status": "continuing senator",
+      "classification": "continuing senator (2025-2028)",
+      "historical2026SeatOccupant": "Musselman, Calvin R.",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Musselman, Calvin R.",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Musselman, Calvin R.",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "\"CJ\" CHRISTINA HERNANDEZ",
+      "ballotAffiliation": "Democratic",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 8
+        },
+        {
+          "source": "weber",
+          "pdfPage": 1,
+          "candidateVotes": 13818,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "state-certified-multicounty",
+      "votes": 17466,
+      "seatKey": "2027/S/05",
+      "chamber": "S",
+      "district": 5,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2030-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "different from historical seat occupant; first-ever service not asserted",
+      "historical2026SeatOccupant": "Millner, Ann",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Hernandez, Christina",
+          "party": "Democrat",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Hernandez, Christina",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "TAMI TRAN",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "davis-canvass",
+          "pdfPage": 12,
+          "candidateVotes": 18430,
+          "scope": "county-only",
+          "method": "visual transcription of official scanned summary; names, party, and all opponent totals checked"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/S/06",
+      "chamber": "S",
+      "district": 6,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2030-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "different from historical seat occupant; first-ever service not asserted",
+      "historical2026SeatOccupant": "Stevenson, Jerry W",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Tran, Tami",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Tran, Tami",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "STEPHANIE HOLLIST",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 9
+        }
+      ],
+      "outcomeLevel": "state-certified-multicounty",
+      "votes": 22765,
+      "seatKey": "2027/S/07",
+      "chamber": "S",
+      "district": 7,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2030-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "different from historical seat occupant; first-ever service not asserted",
+      "historical2026SeatOccupant": "Adams, J. Stuart",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Hollist, Stephanie",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Hollist, Stephanie",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "Todd D. Weiler",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "journal2025",
+          "pdfPage": 81
+        },
+        {
+          "source": "elected2024",
+          "locator": "State Senate 8; Elected"
+        }
+      ],
+      "outcomeLevel": "continuing-four-year-term",
+      "seatKey": "2027/S/08",
+      "chamber": "S",
+      "district": 8,
+      "electionYear": 2024,
+      "termStart": "2025-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "journal2025 p81",
+      "status": "continuing senator",
+      "classification": "continuing senator (2025-2028)",
+      "historical2026SeatOccupant": "Weiler, Todd",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Weiler, Todd",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Weiler, Todd",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "JEN PLUMB",
+      "ballotAffiliation": "Democratic",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 2,
+          "candidateVotes": 34404,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/S/09",
+      "chamber": "S",
+      "district": 9,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2030-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Plumb, Jen",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Plumb, Jen",
+          "party": "Democrat",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Plumb, Jen",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "Luz Escamilla",
+      "ballotAffiliation": "Democratic",
+      "evidence": [
+        {
+          "source": "journal2025",
+          "pdfPage": 81
+        },
+        {
+          "source": "elected2024",
+          "locator": "State Senate 10; Elected"
+        }
+      ],
+      "outcomeLevel": "continuing-four-year-term",
+      "seatKey": "2027/S/10",
+      "chamber": "S",
+      "district": 10,
+      "electionYear": 2024,
+      "termStart": "2025-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "journal2025 p81",
+      "status": "continuing senator",
+      "classification": "continuing senator (2025-2028)",
+      "historical2026SeatOccupant": "Escamilla, Luz",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Escamilla, Luz",
+          "party": "Democrat",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Escamilla, Luz",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "BROOKS BENSON",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 9
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 3,
+          "candidateVotes": 4987,
+          "scope": "county-only"
+        },
+        {
+          "source": "utah",
+          "pdfPage": 1,
+          "candidateVotes": 4861,
+          "scope": "county-only"
+        },
+        {
+          "source": "tooele",
+          "pdfPage": 2,
+          "candidateVotes": 6510,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "state-certified-multicounty",
+      "votes": 16358,
+      "seatKey": "2027/S/11",
+      "chamber": "S",
+      "district": 11,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2030-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "different from historical seat occupant; first-ever service not asserted",
+      "historical2026SeatOccupant": "Buss, Emily",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Benson, Brooks",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Benson, Brooks",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "KAREN KWAN",
+      "ballotAffiliation": "Democratic",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 3,
+          "candidateVotes": 17592,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/S/12",
+      "chamber": "S",
+      "district": 12,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2030-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Kwan, Karen",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Kwan, Karen",
+          "party": "Democrat",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Kwan, Karen",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "SILVIA CATTEN",
+      "ballotAffiliation": "Democratic",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 3,
+          "candidateVotes": 26396,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/S/13",
+      "chamber": "S",
+      "district": 13,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2030-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "different from historical seat occupant; first-ever service not asserted",
+      "historical2026SeatOccupant": "Blouin, Nate",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Catten, Silvia",
+          "party": "Democrat",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Catten, Silvia",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "STEPHANIE PITCHER",
+      "ballotAffiliation": "Democratic",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 3,
+          "candidateVotes": 39351,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/S/14",
+      "chamber": "S",
+      "district": 14,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2030-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Pitcher, Stephanie",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Pitcher, Stephanie",
+          "party": "Democrat",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Pitcher, Stephanie",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "Kathleen A. Riebe",
+      "ballotAffiliation": "Democratic",
+      "evidence": [
+        {
+          "source": "journal2025",
+          "pdfPage": 81
+        },
+        {
+          "source": "elected2024",
+          "locator": "State Senate 15; Elected"
+        }
+      ],
+      "outcomeLevel": "continuing-four-year-term",
+      "seatKey": "2027/S/15",
+      "chamber": "S",
+      "district": 15,
+      "electionYear": 2024,
+      "termStart": "2025-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "journal2025 p81",
+      "status": "continuing senator",
+      "classification": "continuing senator (2025-2028)",
+      "historical2026SeatOccupant": "Riebe, Kathleen A.",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Riebe, Kathleen A.",
+          "party": "Democrat",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Riebe, Kathleen A.",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "Wayne A. Harper",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "journal2025",
+          "pdfPage": 81
+        },
+        {
+          "source": "elected2024",
+          "locator": "State Senate 16; Elected"
+        }
+      ],
+      "outcomeLevel": "continuing-four-year-term",
+      "seatKey": "2027/S/16",
+      "chamber": "S",
+      "district": 16,
+      "electionYear": 2024,
+      "termStart": "2025-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "journal2025 p81",
+      "status": "continuing senator",
+      "classification": "continuing senator (2025-2028)",
+      "historical2026SeatOccupant": "Harper, Wayne A.",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Harper, Wayne A.",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Harper, Wayne A.",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "Lincoln Fillmore",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "journal2025",
+          "pdfPage": 81
+        },
+        {
+          "source": "elected2024",
+          "locator": "State Senate 17; Elected"
+        }
+      ],
+      "outcomeLevel": "continuing-four-year-term",
+      "seatKey": "2027/S/17",
+      "chamber": "S",
+      "district": 17,
+      "electionYear": 2024,
+      "termStart": "2025-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "journal2025 p81",
+      "status": "continuing senator",
+      "classification": "continuing senator (2025-2028)",
+      "historical2026SeatOccupant": "Fillmore, Lincoln",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Fillmore, Lincoln",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Fillmore, Lincoln",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "DOUG FIEFIA",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 10
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 3,
+          "candidateVotes": 19397,
+          "scope": "county-only"
+        },
+        {
+          "source": "utah",
+          "pdfPage": 2,
+          "candidateVotes": 1088,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "state-certified-multicounty",
+      "votes": 20485,
+      "seatKey": "2027/S/18",
+      "chamber": "S",
+      "district": 18,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2030-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "chamber change from historical House 48",
+      "historical2026SeatOccupant": "McCay, Daniel",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Fiefia, Doug",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Fiefia, Doug",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "SHANA ANDERSON",
+      "ballotAffiliation": "Democratic",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 10
+        },
+        {
+          "source": "saltlake",
+          "pdfPage": 4,
+          "candidateVotes": 23149,
+          "scope": "county-only"
+        },
+        {
+          "source": "utah",
+          "pdfPage": 2,
+          "candidateVotes": 1710,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "state-certified-multicounty",
+      "votes": 24859,
+      "seatKey": "2027/S/19",
+      "chamber": "S",
+      "district": 19,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2030-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "different from historical seat occupant; first-ever service not asserted",
+      "historical2026SeatOccupant": "Cullimore, Kirk A.",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Anderson, Shana",
+          "party": "Democrat",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Anderson, Shana",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "RONALD M WINTERTON",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 10
+        }
+      ],
+      "outcomeLevel": "state-certified-multicounty",
+      "votes": 22931,
+      "seatKey": "2027/S/20",
+      "chamber": "S",
+      "district": 20,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2030-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Winterton, Ronald M.",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Winterton, Ronald M.",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Winterton, Ronald M.",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "BRADY BRAMMER",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "utah",
+          "pdfPage": 2,
+          "candidateVotes": 22322,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/S/21",
+      "chamber": "S",
+      "district": 21,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2030-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Brammer, Brady",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Brammer, Brady",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Brammer, Brady",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "Heidi Balderree",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "journal2025",
+          "pdfPage": 81
+        },
+        {
+          "source": "elected2024",
+          "locator": "State Senate 22; Elected"
+        }
+      ],
+      "outcomeLevel": "continuing-four-year-term",
+      "seatKey": "2027/S/22",
+      "chamber": "S",
+      "district": 22,
+      "electionYear": 2024,
+      "termStart": "2025-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "journal2025 p81",
+      "status": "continuing senator",
+      "classification": "continuing senator (2025-2028)",
+      "historical2026SeatOccupant": "Balderree, Heidi",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Balderree, Heidi",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Balderree, Heidi",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "KEITH GROVER",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 29
+        },
+        {
+          "source": "utah",
+          "pdfPage": 2,
+          "candidateVotes": 15174,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "county-crosschecked-winner",
+      "seatKey": "2027/S/23",
+      "chamber": "S",
+      "district": 23,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2030-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Grover, Keith",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Grover, Keith",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Grover, Keith",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "Keven J. Stratton",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "journal2025",
+          "pdfPage": 81
+        },
+        {
+          "source": "elected2024",
+          "locator": "State Senate 24; Elected"
+        }
+      ],
+      "outcomeLevel": "continuing-four-year-term",
+      "seatKey": "2027/S/24",
+      "chamber": "S",
+      "district": 24,
+      "electionYear": 2024,
+      "termStart": "2025-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "journal2025 p81",
+      "status": "continuing senator",
+      "classification": "continuing senator (2025-2028)",
+      "historical2026SeatOccupant": "Stratton, Keven J.",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Stratton, Keven J.",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Stratton, Keven J.",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "Michael K. McKell",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "journal2025",
+          "pdfPage": 81
+        },
+        {
+          "source": "elected2024",
+          "locator": "State Senate 25; Elected"
+        }
+      ],
+      "outcomeLevel": "continuing-four-year-term",
+      "seatKey": "2027/S/25",
+      "chamber": "S",
+      "district": 25,
+      "electionYear": 2024,
+      "termStart": "2025-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "journal2025 p81",
+      "status": "continuing senator",
+      "classification": "continuing senator (2025-2028)",
+      "historical2026SeatOccupant": "McKell, Michael K.",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "McKell, Michael K.",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "McKell, Michael K.",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "David P. Hinkins",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "journal2025",
+          "pdfPage": 81
+        },
+        {
+          "source": "elected2024",
+          "locator": "State Senate 26; Elected"
+        }
+      ],
+      "outcomeLevel": "continuing-four-year-term",
+      "seatKey": "2027/S/26",
+      "chamber": "S",
+      "district": 26,
+      "electionYear": 2024,
+      "termStart": "2025-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "journal2025 p81",
+      "status": "continuing senator",
+      "classification": "continuing senator (2025-2028)",
+      "historical2026SeatOccupant": "Hinkins, David P.",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Hinkins, David P.",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Hinkins, David P.",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "Derrin R. Owens",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "journal2025",
+          "pdfPage": 81
+        },
+        {
+          "source": "elected2024",
+          "locator": "State Senate 27; Elected"
+        }
+      ],
+      "outcomeLevel": "continuing-four-year-term",
+      "seatKey": "2027/S/27",
+      "chamber": "S",
+      "district": 27,
+      "electionYear": 2024,
+      "termStart": "2025-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "journal2025 p81",
+      "status": "continuing senator",
+      "classification": "continuing senator (2025-2028)",
+      "historical2026SeatOccupant": "Owens, Derrin R.",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Owens, Derrin R.",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Owens, Derrin R.",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "EVAN J VICKERS",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "certification",
+          "pdfPage": 11
+        },
+        {
+          "source": "washington",
+          "pdfPage": 1,
+          "candidateVotes": 10983,
+          "scope": "county-only"
+        }
+      ],
+      "outcomeLevel": "state-certified-multicounty",
+      "votes": 27707,
+      "seatKey": "2027/S/28",
+      "chamber": "S",
+      "district": 28,
+      "electionYear": 2026,
+      "termStart": "2027-01-01",
+      "termEnd": "2030-12-31",
+      "termEvidence": "terms Article VI sections 3 and 4",
+      "status": "elected for term beginning 2027-01-01; current service is a separate fact",
+      "classification": "returning name in same historical seat",
+      "historical2026SeatOccupant": "Vickers, Evan J.",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Vickers, Evan J.",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Vickers, Evan J.",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    },
+    {
+      "officialName": "Don L. Ipson",
+      "ballotAffiliation": "Republican",
+      "evidence": [
+        {
+          "source": "journal2025",
+          "pdfPage": 81
+        },
+        {
+          "source": "elected2024",
+          "locator": "State Senate 29; Elected"
+        }
+      ],
+      "outcomeLevel": "continuing-four-year-term",
+      "seatKey": "2027/S/29",
+      "chamber": "S",
+      "district": 29,
+      "electionYear": 2024,
+      "termStart": "2025-01-01",
+      "termEnd": "2028-12-31",
+      "termEvidence": "journal2025 p81",
+      "status": "continuing senator",
+      "classification": "continuing senator (2025-2028)",
+      "historical2026SeatOccupant": "Ipson, Don L.",
+      "historicalReferenceIsIdentityJoin": false,
+      "rosterObservations": [
+        {
+          "name": "Ipson, Don L.",
+          "party": "Republican",
+          "links": []
+        }
+      ],
+      "rosterNameCandidate": "Ipson, Don L.",
+      "affiliationConflict": false,
+      "limitations": [
+        "No verified incoming stable-member/sponsor identity join; not approved for application import."
+      ],
+      "incomingMemberId": null,
+      "publishable": false,
+      "caucusAffiliation": null,
+      "caucusStatus": "not verified; never inferred from ballot affiliation or roster party label"
+    }
+  ],
+  "ownerClarification": {
+    "date": "2026-11-28",
+    "note": "Owner reports Belmont and Sotelo are unaffiliated and have not decided which caucus, if any, to join. Recorded as owner context, not substituted for authoritative evidence."
+  }
+}
