@@ -1,4 +1,4 @@
-/* November 13 Review experiment. Shared typography, density and dark palette remain intact. */
+/* November 13 Review experiment. Shared typography and density remain intact; later Review palette overrides follow. */
 :root:not([data-theme="dark"]){--appearance-page:#f5f5f7;--line:#d8dce2}
 #review-settings-trigger{position:absolute;right:4px;top:50%;transform:translateY(-50%);width:44px;height:44px;min-width:44px;padding:10px;border:0;background:transparent;color:var(--appearance-link,#155c79)}
 header .header-inner:has(#review-settings-trigger){padding-right:72px}
@@ -11,7 +11,7 @@ header:has(#review-settings-trigger) #appearance-trigger{left:auto;right:92px}
 #review-settings .review-menu-item{position:relative;display:flex;align-items:center;width:100%;min-height:44px;margin:0;padding:4px 8px 4px 36px;border:0;border-radius:3px;background:transparent;text-align:left;overflow-wrap:anywhere}
 #review-settings .review-menu-icon{position:absolute;left:8px;top:50%;transform:translateY(-50%);display:flex;align-items:center;justify-content:center;width:20px;height:20px;color:var(--appearance-muted,#536573)}
 #review-settings .review-menu-icon svg{width:20px;height:20px}
-/* Neutral blank calendar cells; dark palette remains unchanged. */
+/* Neutral blank calendar cells in Light mode. */
 
 :root.phone-navigation:not([data-theme="dark"]) main .month-grid .calendar-blank{background:#f5f5f7}
 @media(max-width:700px){header .header-inner:has(#review-settings-trigger){padding-right:16px;padding-bottom:60px}#review-settings-trigger{top:auto;bottom:8px;transform:none}header:has(#review-settings-trigger) .header-contact{right:48px}header:has(#review-settings-trigger) #appearance-trigger{right:92px}.phone-navigation #review-settings-trigger{top:50%;bottom:auto;transform:translateY(-50%)}}
@@ -128,3 +128,26 @@ main{padding-top:10px}
 /* Keep narrow desktop Review header padding stable when the shared observer
    toggles navigation-wrapped; changing its measured height feeds back in WebKit. */
 @media(max-width:700px){:root:not(.phone-navigation) header .header-inner:has(#review-settings-trigger){padding-top:8px!important}}
+
+/* REVIEW BLACK THEME START — colors only; never included in Main. */
+:root[data-theme="dark"]{
+ background:#000000;
+ --appearance-page:#000000;
+ --appearance-surface:#141414;
+ --appearance-subtle:#1e1e1e;
+ --appearance-hover:#292929;
+ --appearance-line:#737373;
+ --appearance-control-border:#999999;
+ --appearance-on-strong:#000000;
+ --appearance-paper:#1b1b1b;
+ --appearance-paper-hover:#292929;
+ --appearance-paper-year:#303030;
+ --appearance-paper-border:#888888;
+}
+/* Keep established blue active-state backgrounds as well as semantic colors. */
+:root[data-theme="dark"]:not(.phone-navigation) header nav[aria-label="Main navigation"] a[aria-current]::before,
+:root[data-theme="dark"] .review-selected-range,
+:root[data-theme="dark"] a[href]:active,
+:root[data-theme="dark"] button.text-control:active{background-color:#2c4052}
+:root[data-theme="dark"] dialog::backdrop{background:#0008}
+/* REVIEW BLACK THEME END */

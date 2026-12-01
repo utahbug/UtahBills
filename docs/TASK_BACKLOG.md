@@ -1028,3 +1028,11 @@ LEG-003 Party extension is now authorized and implemented in Review source only,
 - **Dependencies:** Owner access to Web Analytics dashboard/rules; current Pages integration; a separately approved tracking/configuration/release scope; physical PC/iPhone verification. Existing RUM management API access is denied, so account totals/rules remain owner checks.
 - **Acceptance:** Record injection mechanism, hostname/referral/bot/device limitations and controlled hash-route evidence. Any future implementation must disable all automatic injection before relying on an application-owned opt-out; validate zero opted-out submissions before load, single opted-in beacon, local preference persistence/blocked storage, static pages and real PC/iPhone. Exclude routine test submissions at browser-network level, preserve source/indexing/rollback, avoid identifiers/fingerprinting/cookies/new services and document recurring costs and limitations. No claim of retroactive person identification or complete bot removal.
 - **Evidence:** [Read-only audit and specific proposal](CLOUDFLARE_ANALYTICS_AUDIT.md). No production tracking or Cloudflare settings changed. Separate owner authorization required before implementation.
+
+### UI-035
+
+- **Title:** True-black Review dark theme.
+- **Status:** In progress — Review-only implementation and focused automated/visual checks passed locally; full remote CI and hosted publication pending; owner acceptance pending.
+- **Dependencies:** Existing semantic appearance variables, combined Main/Review packaging and required full CI. Independent of SESSION-002.
+- **Acceptance:** Exact black page/root background; neutral charcoal surfaces across Bills, Recent, Calendar, Legislators and dialogs; preserve blue links/active states/bookmarks/focus and Light mode; no geometry or typography changes. Chromium/WebKit portrait, landscape, desktop, enlarged text and WCAG 2.2 AA checks; Main artifact unchanged. Hosted Review and physical iPhone/VoiceOver acceptance separate from local automation. Main/production promotion requires owner approval.
+- **Evidence:** [Implementation and release boundaries](REVIEW_BLACK_THEME.md). No data, acquisition, indexing, DNS or analytics changes.

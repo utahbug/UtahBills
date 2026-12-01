@@ -9,7 +9,7 @@ for(const engine of [chromium,webkit]){const b=await engine.launch();try{
  await p.goto(base+'review/#'+route);await p.locator(ready).first().waitFor();if(route==='activity')await p.locator('#activity-period').selectOption('thirty');if(route==='calendar')await p.locator('#calendar-toggle').click();
  assert.equal((await p.locator('header nav a[href="#activity"]').innerText()).trim(),'Recent');
  const compact=await p.locator('html').evaluate(e=>e.classList.contains('phone-navigation'));
- assert.equal(await p.locator('html').evaluate(e=>getComputedStyle(e).backgroundColor),theme==='dark'?'rgb(24, 33, 43)':'rgb(245, 245, 247)');
+ assert.equal(await p.locator('html').evaluate(e=>getComputedStyle(e).backgroundColor),theme==='dark'?'rgb(0, 0, 0)':'rgb(245, 245, 247)');
  const accent=await p.locator('header').evaluate(e=>({image:getComputedStyle(e).backgroundImage,size:getComputedStyle(e).backgroundSize}));if(theme==='light'){assert.match(accent.image,/linear-gradient/);assert.equal(accent.size,'100% 2px')}else assert.equal(accent.image,'none');
  if(theme==='light')assert.equal(await p.locator(surface).first().evaluate(e=>getComputedStyle(e).backgroundColor),'rgb(255, 255, 255)');
  assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1),false);
