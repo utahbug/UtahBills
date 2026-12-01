@@ -178,6 +178,8 @@ Priority is a planning order, not a new defect-severity finding. Blocked tasks r
 
 ### LEG-003
 
+**December 1 Party navigation correction — STOPPED on WebKit zoom:** Candidate b5ef1ee / SHA-256 a0a448c8acb82d46fd7021f81b4f2a140fe564ef058c189b2f1d46fe25af141b passed package/indexing checks and all eight Chromium viewport/theme cases, including the original 320x720 obstruction. WebKit 390x844 Light at 2x CSS zoom failed the new primary-navigation overlap assertion. No assertion weakened; later checks, full release CI, approval and upload were not completed. Production and rollback remain unchanged. [Exact evidence and pending gates](PARTY_PRODUCTION_RELEASE.md).
+
 **December 1 Party production status — Blocked:** Name-format guard repaired without fuzzy joins; five focused regression methods pass with 100 affiliations/four Unavailable unchanged. Fresh immutable candidate passed checksum/change-inventory/indexing checks. Required Chromium narrow-screen Columns-menu accessibility failed (target-size: partially obscured Bills/Legislators navigation). Stopped before full release CI, approval or upload. Correct that isolated blocker and rerun all gates; original production authorization and iPhone acceptance remain recorded. [Evidence](PARTY_PRODUCTION_RELEASE.md).
 
 

@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-01",
+  "status": "blocked-webkit-zoom-not-approved-not-deployed",
+  "candidateCommit": "b5ef1ee29540154d0bf8bc3315eb7772c23c39ba",
+  "candidateContentSha256": "a0a448c8acb82d46fd7021f81b4f2a140fe564ef058c189b2f1d46fe25af141b",
+  "chromiumViewportThemeCasesPassed": 8,
+  "original320ObstructionCorrected": true,
+  "verifiedAffiliations": 100,
+  "unavailable": 4,
+  "failure": {
+    "diagnosticMenuY": [
+      -403.75,
+      -5.25
+    ],
+    "mode": "2x CSS zoom",
+    "theme": "light",
+    "width": 390,
+    "assertion": "Columns must not obscure any primary navigation target",
+    "engine": "webkit",
+    "targets": [
+      "#bills",
+      "#activity",
+      "#calendar",
+      "#legislators"
+    ],
+    "height": 844,
+    "diagnosticNavigationY": [
+      -60.5,
+      9.5
+    ]
+  },
+  "packageVerification": "passed",
+  "indexingAudit": "passed",
+  "fullBrowserMatrix": "failed",
+  "mandatoryReleaseCI": "not initiated",
+  "approved": false,
+  "uploaded": false,
+  "productionDeployment": "e89d8426-df1e-422a-9ae7-890570279788",
+  "rollbackDeployment": "9cd53e01-15f6-43b1-8185-b48f9522348a",
+  "productionPackageReverified": true,
+  "rollbackPackageReverified": true,
+  "productionContentSha256": "a496d85fd5635a3bfa868ca9c8023123e77bb5ad54a551de5980a95db5a28bf4",
+  "rollbackContentSha256": "285232f20c53011cc0255b50021300c091da28aec9db79641778c985cad5d504",
+  "liveRuntime": "41e6c63e8d2d328178aa50df645557be7e99add1"
+}
