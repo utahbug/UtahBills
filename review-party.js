@@ -17,10 +17,18 @@ export function installParty(){
   const left=v?.offsetLeft||0,top=v?.offsetTop||0,width=v?.width||innerWidth,height=v?.height||innerHeight;
   const scale=Math.max(parseFloat(getComputedStyle(document.documentElement).zoom)||1,r.width/trigger.offsetWidth||1);
   panel.style.maxWidth=(width-16)/scale+'px';panel.style.minWidth=Math.min(200,(width-16)/scale)+'px';
-  const header=Math.max(top,document.querySelector('header').getBoundingClientRect().bottom);
-  panel.style.maxHeight=Math.max(44,(height-(header-top)-24)/scale)+'px';
+  // Fixed phone navigation can sit outside the header's own rectangle.
+  // Reserve its visible area at either edge; scroll the menu internally instead.
+  const header=document.querySelector('header').getBoundingClientRect();
+  let usableTop=Math.max(top+8,header.bottom+8),usableBottom=top+height-8;
+  const navigation=document.querySelector('header nav[aria-label="Main navigation"]')?.getBoundingClientRect();
+  if(navigation&&navigation.bottom>top&&navigation.top<top+height){
+   if(navigation.top>=top+height/2)usableBottom=Math.min(usableBottom,navigation.top-8);
+   else usableTop=Math.max(usableTop,navigation.bottom+8);
+  }
+  panel.style.maxHeight=Math.max(0,(usableBottom-usableTop)/scale)+'px';
   const box=panel.getBoundingClientRect(),below=r.bottom+4,above=r.top-box.height-4;
-  const y=below+box.height<=top+height-8?below:above>=header+8?above:Math.max(header+8,top+height-box.height-8);
+  const y=below+box.height<=usableBottom?Math.max(usableTop,below):above>=usableTop?Math.min(above,usableBottom-box.height):Math.max(usableTop,usableBottom-box.height);
   panel.style.setProperty('left',Math.max(left+8,Math.min(r.right-box.width,left+width-box.width-8))/scale+'px','important');
   panel.style.setProperty('top',y/scale+'px','important');
  }

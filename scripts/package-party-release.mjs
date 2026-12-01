@@ -11,8 +11,8 @@ const commit=git('rev-parse','HEAD'),original=await verifyRelease(base);
 if(original.commit!=='41e6c63e8d2d328178aa50df645557be7e99add1'||original.contentSha256!=='a496d85fd5635a3bfa868ca9c8023123e77bb5ad54a551de5980a95db5a28bf4'||original.approved!==true)throw Error('Wrong approved production baseline');
 const source=path.resolve(base),target=path.resolve(output);if(target===source||target.startsWith(source+path.sep))throw Error('Separate new package required');
 const party=(await readFile('review-party.js','utf8')).replaceAll('\r\n','\n'),css=(await readFile('review-release.css','utf8')).split(/\r?\n/).filter(s=>/^\.review-party|^@container directory.*review-party/.test(s)).join('\n')+'\n';
-// Pin the tested implementation; only its relative JSON asset path is adapted.
-if(digest(party)!=='f0c9cec063fc7c0bc19bfc3eb6d899f617518b8e53357c977d95380a73783d40'||digest(css)!=='a346dbabbba4064b8683c9536ac9bda942e101a688e3714490dacf0f6476f16b')throw Error('Party source changed; review required');
+// Pin the Party implementation with the authorized navigation-clearance correction; only its JSON path is adapted.
+if(digest(party)!=='42a7e1e63a9cb1b8945e76c9df4a26cdaea09f33cfb5e76ab3256d036446cd6d'||digest(css)!=='a346dbabbba4064b8683c9536ac9bda942e101a688e3714490dacf0f6476f16b')throw Error('Party source changed; review required');
 if(party.split('./review-party.json').length!==2)throw Error('Unexpected evidence loader');
 const bundle=await build({stdin:{contents:party.replace('./review-party.json','./party-2026.json')+'\ninstallParty();',resolveDir:process.cwd(),sourcefile:'party-2026.js'},bundle:true,format:'esm',write:false,minify:true});
 await mkdir(target);await cp(path.join(source,'site'),path.join(target,'site'),{recursive:true});
