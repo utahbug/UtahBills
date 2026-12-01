@@ -1,0 +1,14 @@
+#review-incoming{width:calc(100% - 24px);max-width:860px;max-height:calc(100dvh - 24px);overflow:auto;margin:auto;padding:16px;border:1px solid var(--line);border-radius:6px;color:var(--appearance-text,#233547);background:var(--appearance-surface,#fff);overflow-wrap:anywhere}
+#review-incoming::backdrop{background:#0008}
+#review-incoming .incoming-heading{display:flex;gap:12px;align-items:center;justify-content:space-between}
+#review-incoming h2{margin:0;font-size:1.2rem}#review-incoming h3{margin:0;font-size:1rem}
+#review-incoming .incoming-close{flex-shrink:0}
+#review-incoming .incoming-controls{display:flex;gap:12px;flex-wrap:wrap;align-items:start}
+#review-incoming .incoming-controls>label{display:grid;gap:4px;flex:1 1 10rem;min-width:0}
+#review-incoming input[type=search],#review-incoming select{max-width:100%;min-width:0;width:100%;font:inherit;min-height:44px}
+#review-incoming details{flex:1 1 10rem}#review-incoming summary{min-height:44px;padding:10px 4px;cursor:pointer}
+#review-incoming details label{display:flex;gap:8px;align-items:center;min-height:44px}
+#review-incoming .incoming-list{list-style:none;padding:0;margin:12px 0}
+#review-incoming li{border-top:1px solid var(--line);padding:8px 0}
+#review-incoming li p{margin:4px 0}#review-incoming li a{display:block;min-height:44px;padding:10px 0}
+.incoming-trigger{margin:8px 0;min-height:44px;max-width:100%;white-space:normal}
