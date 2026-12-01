@@ -4,6 +4,7 @@ import {readFile,mkdir} from 'node:fs/promises';
 import {execFileSync} from 'node:child_process';
 import {affiliation} from '../review-party.js';
 execFileSync(process.env.PYTHON||(process.platform==='win32'?'python':'python3'),['tests/review-party-data.py'],{stdio:'inherit'});
+execFileSync(process.env.PYTHON||(process.platform==='win32'?'python':'python3'),['tests/production-party-data.py'],{stdio:'inherit'});
 const base=process.env.UTAHBILLS_BASE_URL||'http://127.0.0.1:4173/UtahBills/';
 const evidence=JSON.parse(await readFile('dist/review/review-party.json','utf8')),axe=await readFile('node_modules/axe-core/axe.min.js','utf8');
 const [id,record]=Object.entries(evidence.records)[0];
