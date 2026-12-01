@@ -1,2 +1,3 @@
 # Preserve byte-exact downloaded HTML evidence, including upstream whitespace.
 *.html -text -diff
+*.json -text

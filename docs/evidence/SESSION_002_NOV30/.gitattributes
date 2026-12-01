@@ -1,2 +1,3 @@
 *.html -text -diff
 *.txt -text
+*.json -text
