@@ -1,0 +1,15 @@
+{
+  "commit": "b08563e68fdfe93d5f1cd74b209c0abad0336b27",
+  "contentSha256": "421ac503523e58e389225efbee974733dc5e86e3fdc18f7a0fd8af61ea59f590",
+  "approved": true,
+  "eligibleURLs": 283,
+  "verifiedRequests": 282,
+  "sourceObservedExcluded": [
+    "requests/2027/YPQWEJNNQR/index.html"
+  ],
+  "introduced": 0,
+  "calendarEvents": 97,
+  "requestsCheckedAt": "2026-11-08T22:36:06.519370+00:00",
+  "calendarCheckedAt": "2026-11-08T22:36:05.440534+00:00",
+  "live": false
+}

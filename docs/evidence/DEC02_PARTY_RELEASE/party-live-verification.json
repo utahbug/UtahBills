@@ -1,0 +1,43 @@
+{
+  "commit": "b08563e68fdfe93d5f1cd74b209c0abad0336b27",
+  "contentSha256": "421ac503523e58e389225efbee974733dc5e86e3fdc18f7a0fd8af61ea59f590",
+  "results": [
+    {
+      "engine": "chromium",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "passed": true
+    },
+    {
+      "engine": "chromium",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "passed": true
+    },
+    {
+      "engine": "webkit",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "passed": true
+    },
+    {
+      "engine": "webkit",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "passed": true
+    }
+  ],
+  "verifiedAffiliations": 100,
+  "unavailable": 4,
+  "assetHashes": "passed",
+  "githubSharedAssetsUnchanged": true,
+  "analyticsBlockedInDisposableTestContexts": true
+}
