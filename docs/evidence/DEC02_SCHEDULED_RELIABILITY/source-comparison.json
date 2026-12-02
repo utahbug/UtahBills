@@ -1,0 +1,115 @@
+{
+  "run": 46866270362,
+  "event": "schedule",
+  "sources": {
+    "requests": {
+      "url": "https://le.utah.gov/data/2027GS/filelist.json",
+      "path": "data/catalog-raw/597d245df759e00ee7fb875411fdbc8ad55e17a9cbabf0fc5b2945f8c780eba8.json",
+      "sha256": "597d245df759e00ee7fb875411fdbc8ad55e17a9cbabf0fc5b2945f8c780eba8",
+      "retrievedAt": "2026-12-02T10:57:18.233662+00:00"
+    },
+    "statuses": {
+      "url": "https://le.utah.gov/bills/billSearch.jsp?sess=2027GS&disp=all&sub=all",
+      "path": "data/catalog-raw/0f653be5861da1f8640ea368d47ad0c8f74df2b0c7517fc7497719d8096fe055.txt",
+      "sha256": "0f653be5861da1f8640ea368d47ad0c8f74df2b0c7517fc7497719d8096fe055",
+      "retrievedAt": "2026-12-02T10:57:18.806898+00:00"
+    },
+    "index": {
+      "url": "https://le.utah.gov/data/2027GS/billlist.json",
+      "path": "data/catalog-raw/4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "retrievedAt": "2026-12-02T10:57:17.902893+00:00"
+    }
+  },
+  "records": [
+    {
+      "trackingID": "OGMUTSKTAJ",
+      "request": {
+        "trackingID": "OGMUTSKTAJ",
+        "shortTitle": "Property Management Amendments",
+        "sponsor": "FILLML"
+      },
+      "status": {
+        "trackingID": "OGMUTSKTAJ",
+        "shortTitle": "Property Management Amendments",
+        "officialStatus": "In Process",
+        "officialNumber": "Not Numbered",
+        "anchor": "trkOGMUTSKTAJ"
+      },
+      "titlesAgree": true
+    },
+    {
+      "trackingID": "YKJMYBKKRR",
+      "request": {
+        "trackingID": "YKJMYBKKRR",
+        "shortTitle": "Guest Worker and Sponsored Resident Amendments",
+        "sponsor": "SHEPHL"
+      },
+      "status": {
+        "trackingID": "YKJMYBKKRR",
+        "shortTitle": "Guest Worker and Sponsored Resident Amendments",
+        "officialStatus": "In Process",
+        "officialNumber": "Not Numbered",
+        "anchor": "trkYKJMYBKKRR"
+      },
+      "titlesAgree": true
+    },
+    {
+      "trackingID": "KBFOJTQTGE",
+      "request": {
+        "trackingID": "KBFOJTQTGE",
+        "shortTitle": "First Responder Mental Health Adjustments",
+        "sponsor": "WILCORD"
+      },
+      "status": {
+        "trackingID": "KBFOJTQTGE",
+        "shortTitle": "First Responder Mental Health Adjustments",
+        "officialStatus": "In Process",
+        "officialNumber": "Not Numbered",
+        "anchor": "trkKBFOJTQTGE"
+      },
+      "titlesAgree": true
+    },
+    {
+      "trackingID": "SJKUSJKOGY",
+      "request": {
+        "trackingID": "SJKUSJKOGY",
+        "shortTitle": "State Veterans Nursing Home Capacity Amendments",
+        "sponsor": "PETERVL"
+      },
+      "status": {
+        "trackingID": "SJKUSJKOGY",
+        "shortTitle": "State Veterans Nursing Home Capacity Amendments",
+        "officialStatus": "In Process",
+        "officialNumber": "Not Numbered",
+        "anchor": "trkSJKUSJKOGY"
+      },
+      "titlesAgree": true
+    }
+  ],
+  "catalogReport": {
+    "attemptedAt": "2026-12-02T10:57:17.585535+00:00",
+    "status": "success",
+    "reconciliation": {
+      "status": "success",
+      "officialTotal": 316,
+      "verifiedTotal": 316,
+      "withheld": []
+    },
+    "introduced2027": 0,
+    "publicRequests": 316,
+    "requestStatusesVerified": 316,
+    "linkedRequests": 0,
+    "finishedAt": "2026-12-02T10:57:21.060448+00:00"
+  },
+  "observations": {
+    "attemptedAt": "2026-12-02T10:57:21.120412+00:00",
+    "status": "success",
+    "officialTotal": 316,
+    "matchedStatuses": 316,
+    "missingIDs": [],
+    "scope": "Source observations only; not full catalog reconciliation",
+    "finishedAt": "2026-12-02T10:57:40.280485+00:00"
+  },
+  "calendarLog": "Calendar: 104 official events; 8 complete months checked\n"
+}

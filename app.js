@@ -1,3 +1,4 @@
+import {decodeCatalog} from './catalog-transport.js';
 import './phone-navigation.js';
 import {installOwnershipSignature,ownershipSettings} from './ownership.js';
 import {historicalTitles} from './historical-titles.js';
@@ -169,14 +170,14 @@ function installCatalog(next){
 }
 async function recoverRequest(id){
  const target=location.hash;$('#main').innerHTML='<h1>Checking saved request…</h1><p role="status">Refreshing the published catalog.</p>';
- try{const response=await fetch('./data/catalog-ui.json',{cache:'no-store'});if(!response.ok)throw Error('Catalog unavailable');const next=await response.json();if(location.hash!==target)return;installCatalog(next);const found=requests.find(r=>r.trackingID===id);
+ try{const response=await fetch('./data/catalog-index.json',{cache:'no-store'});if(!response.ok)throw Error('Catalog unavailable');const next=decodeCatalog(await response.json());if(location.hash!==target)return;installCatalog(next);const found=requests.find(r=>r.trackingID===id);
  if(found)requestDetail($('#main'),found,catalog);else $('#main').innerHTML='<h1>Request unavailable in the latest saved catalog</h1><p><a href="#requests">Browse public requests</a> · <a href="https://le.utah.gov/bills/billSearch.jsp?sess=2027GS&amp;disp=all&amp;sub=all">Official request listing</a></p>';
  }catch{if(location.hash!==target)return;$('#main').innerHTML='<h1>Unable to refresh saved request</h1><p role="alert">The catalog could not be refreshed. The request may still be available.</p><button type="button" id="retry-request">Retry</button> <a href="#activity">Return to Recent Activity</a>';$('#retry-request').onclick=()=>recoverRequest(id)}
 }
 addEventListener('utahbills-review-ready',()=>{if($('#results'))results()});
 installReviewBills();
 installOwnershipSignature();
-try{const [r,c]=await Promise.all([fetch('./data/examples-ui.json'),fetch('./data/catalog-ui.json',{cache:'no-cache'})]);if(!r.ok||!c.ok)throw Error('Data unavailable');examples=await r.json();installCatalog(await c.json());filters.session=catalog.measures.some(b=>b.sessionID==='2027GS')?'2027':'2027-requests';
+try{const [r,c]=await Promise.all([fetch('./data/examples-ui.json'),fetch('./data/catalog-index.json',{cache:'no-cache'})]);if(!r.ok||!c.ok)throw Error('Data unavailable');examples=await r.json();installCatalog(decodeCatalog(await c.json()));filters.session=catalog.measures.some(b=>b.sessionID==='2027GS')?'2027':'2027-requests';
  route(false);window.addEventListener('hashchange',()=>route())
 }catch(e){$('#main').innerHTML='<h1>Unable to load the saved records</h1><p>Please reload the page, or <a href="https://le.utah.gov/">use the official Legislature website</a>.</p>';console.error(e)}
 

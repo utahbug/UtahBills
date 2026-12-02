@@ -1,3 +1,4 @@
+import {encodeCatalog} from '../../catalog-transport.js';
 // Browser-only projections. Never written to data/ or used by the build.
 export function sessionFixture(saved, count=0, requestCount=240) {
  const data=structuredClone(saved), template=data.measures.find(b=>b.sessionID==='2026GS'&&!b.detailed);
@@ -22,7 +23,7 @@ export function sessionFixture(saved, count=0, requestCount=240) {
  return data;
 }
 export async function interceptSession(page,data) {
- await page.route('**/data/catalog-ui.json',r=>r.fulfill({json:data}));
+ await page.route('**/data/catalog-index.json',r=>r.fulfill({json:encodeCatalog(data)}));
  await page.route('**/data/measures/2027GS/*.json',r=>{
   const number=new URL(r.request().url()).pathname.split('/').at(-1).replace('.json','');
   const bill=data.measures.find(b=>b.sessionID==='2027GS'&&b.billNumber===number);
