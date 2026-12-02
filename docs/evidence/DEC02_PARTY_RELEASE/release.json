@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-02",
+  "status": "approved-deployed-live-verified",
+  "scope": "Optional Party (2026), its verified menu positioning corrections, and expressly authorized deferred/coalesced production tagline ResizeObserver only",
+  "runtime": "b08563e68fdfe93d5f1cd74b209c0abad0336b27",
+  "deployment": "2bb3f495-485a-4f9f-93e7-bdcd9ef2d715",
+  "productionOrigin": "https://legislation.utahbug.com/",
+  "project": "utahbills",
+  "branch": "main",
+  "package": "release-candidates/approved-party-header-b08563e-dec02",
+  "contentSha256": "421ac503523e58e389225efbee974733dc5e86e3fdc18f7a0fd8af61ea59f590",
+  "candidateContentSha256": "f26ec7285f89a1b54d4b0453c39318017d0bb7265e76ad4878cd9ff7a8b0ff4c",
+  "ciRun": 46916978788,
+  "ciUrl": "https://github.com/utahbug/UtahBills/actions/runs/46916978788",
+  "ciBuild": "success",
+  "ciDeploy": "success",
+  "pr": 46,
+  "changed": [
+    "assets/accepted-ui.js",
+    "index.html",
+    "release.json"
+  ],
+  "added": [
+    "assets/party-2026.css",
+    "assets/party-2026.js",
+    "assets/party-2026.json"
+  ],
+  "unchangedBaselineFiles": 9622,
+  "verifiedAffiliations": 100,
+  "unavailableAffiliations": 4,
+  "defaultEnabled": false,
+  "strictPartyCasesPassed": 16,
+  "supplementaryInteractionCasesPassed": 48,
+  "acceptedInterfaceViewportCasesPassed": 10,
+  "liveBrowserCasesPassed": 4,
+  "productionSnapshot": {
+    "requestCheckedAt": "2026-11-08T22:36:06.519370+00:00",
+    "calendarCheckedAt": "2026-11-08T22:36:05.440534+00:00",
+    "verifiedRequests": 282,
+    "qualifiedRequests": [
+      "YPQWEJNNQR"
+    ],
+    "introduced2027": 0,
+    "calendarEvents": 97,
+    "indexedURLs": 283
+  },
+  "immediateRollback": {
+    "runtime": "41e6c63e8d2d328178aa50df645557be7e99add1",
+    "deployment": "e89d8426-df1e-422a-9ae7-890570279788",
+    "package": "release-candidates/approved-ui-public-41e6c63e8d2d328178aa50df645557be7e99add1",
+    "sha256": "a496d85fd5635a3bfa868ca9c8023123e77bb5ad54a551de5980a95db5a28bf4",
+    "reverified": true
+  },
+  "olderRollback": {
+    "runtime": "8af6ca7d990d0b6dec156561aa89ce0140a36e15",
+    "deployment": "9cd53e01-15f6-43b1-8185-b48f9522348a",
+    "sha256": "285232f20c53011cc0255b50021300c091da28aec9db79641778c985cad5d504",
+    "reverified": true
+  },
+  "excluded": [
+    "new source data",
+    "2027 incoming roster",
+    "NEWS-002",
+    "black dark theme",
+    "text-availability indicators",
+    "experimental typography"
+  ],
+  "dnsAnalyticsIndexingConfigurationChanged": false,
+  "physicalAcceptance": "Owner previously accepted Party on iPhone; new desktop-emulated tests do not establish physical Safari/VoiceOver or native clipboard acceptance."
+}

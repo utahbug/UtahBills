@@ -1,0 +1,82 @@
+[
+  {
+    "browser": "chromium",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "passed": true
+  },
+  {
+    "browser": "chromium",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "passed": true
+  },
+  {
+    "browser": "chromium",
+    "viewport": {
+      "width": 820,
+      "height": 1180
+    },
+    "passed": true
+  },
+  {
+    "browser": "chromium",
+    "viewport": {
+      "width": 1180,
+      "height": 820
+    },
+    "passed": true
+  },
+  {
+    "browser": "chromium",
+    "viewport": {
+      "width": 1280,
+      "height": 900
+    },
+    "passed": true
+  },
+  {
+    "browser": "webkit",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "passed": true
+  },
+  {
+    "browser": "webkit",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "passed": true
+  },
+  {
+    "browser": "webkit",
+    "viewport": {
+      "width": 820,
+      "height": 1180
+    },
+    "passed": true
+  },
+  {
+    "browser": "webkit",
+    "viewport": {
+      "width": 1180,
+      "height": 820
+    },
+    "passed": true
+  },
+  {
+    "browser": "webkit",
+    "viewport": {
+      "width": 1280,
+      "height": 900
+    },
+    "passed": true
+  }
+]

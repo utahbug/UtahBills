@@ -1,0 +1,15 @@
+{
+  "all283PackagedURLsAudited": true,
+  "liveSample": [
+    "https://legislation.utahbug.com/",
+    "https://legislation.utahbug.com/requests/2027/AABKLYMHCO/",
+    "https://legislation.utahbug.com/requests/2027/YXMYVEPEMN/"
+  ],
+  "userAgents": [
+    "ordinary",
+    "Googlebot",
+    "bingbot"
+  ],
+  "qualifiedRecordNoindex": true,
+  "actualSearchEngineInclusionNotClaimed": true
+}
