@@ -1,0 +1,46 @@
+{
+  "budgets": {
+    "raw": 2300000,
+    "gzip": 250000
+  },
+  "current": {
+    "catalogBytes": 819299,
+    "raw": 1094821,
+    "gzip": 213944
+  },
+  "growth": [
+    {
+      "requests": 289,
+      "catalogBytes": 819299,
+      "raw": 1094821,
+      "gzip": 213944
+    },
+    {
+      "requests": 316,
+      "catalogBytes": 837185,
+      "raw": 1112707,
+      "gzip": 214974
+    },
+    {
+      "requests": 566,
+      "catalogBytes": 1002273,
+      "raw": 1277795,
+      "gzip": 226530
+    },
+    {
+      "requests": 1000,
+      "catalogBytes": 1288147,
+      "raw": 1563669,
+      "gzip": 245835
+    }
+  ],
+  "replay": {
+    "qualification": "Offline replay of captured December 2 source bytes; failed full build artifact was not retained. Retains saved supplemental history.",
+    "requests": 316,
+    "unpackedCatalogBytes": 2142925,
+    "originalInitialBytes": 2417334,
+    "catalogBytes": 846110,
+    "raw": 1121632,
+    "gzip": 216670
+  }
+}

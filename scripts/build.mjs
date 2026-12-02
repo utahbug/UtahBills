@@ -1,3 +1,5 @@
+import {encodeCatalog,decodeCatalog} from '../catalog-transport.js';
+import assert from 'node:assert/strict';
 import {execFileSync} from 'node:child_process';
 import './validate.mjs';
 import {build,transform} from 'esbuild';
@@ -25,6 +27,9 @@ execFileSync(process.env.PYTHON||(process.platform==='win32'?'python':'python3')
 execFileSync(process.env.PYTHON||(process.platform==='win32'?'python':'python3'),['scripts/foundation_model.py','--build','--report'],{stdio:'inherit'});
 execFileSync(process.env.PYTHON||(process.platform==='win32'?'python':'python3'),['scripts/activity_model.py'],{stdio:'inherit'});
 execFileSync(process.env.PYTHON||(process.platform==='win32'?'python':'python3'),['scripts/version_model.py'],{stdio:'inherit'});
+const catalog=JSON.parse(await readFile('dist/data/catalog-ui.json','utf8')),wire=encodeCatalog(catalog);
+assert.deepEqual(decodeCatalog(wire),catalog,'Catalog transport must preserve every field');
+await writeFile('dist/data/catalog-index.json',JSON.stringify(wire));
 await cp('assets','dist/assets',{recursive:true});
 await copyFile('node_modules/lucide/LICENSE','dist/LUCIDE-LICENSE.txt');
 console.log('Built static site in dist; all assets use relative URLs.');

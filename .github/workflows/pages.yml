@@ -2,6 +2,8 @@ name: Deploy UtahBills to GitHub Pages
 on:
   push:
     branches: [main]
+  pull_request:
+    branches: [main]
   schedule:
     - cron: '17 12 * * *'
   workflow_dispatch:
@@ -15,7 +17,7 @@ permissions:
   pages: write
   id-token: write
 concurrency:
-  group: pages
+  group: ${{ github.event_name == 'pull_request' && format('pages-pr-{0}', github.event.pull_request.number) || 'pages' }}
   cancel-in-progress: false
 jobs:
   build:
@@ -29,6 +31,8 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -63,12 +67,16 @@ jobs:
         if: (github.event_name == 'schedule' || inputs.refresh_data == true) && steps.catalog_refresh.outcome == 'success'
         continue-on-error: true
         run: python3 scripts/refresh_archive.py
+      - name: Retain unpublished acquired snapshot evidence
+        if: always() && (github.event_name == 'schedule' || inputs.refresh_data == true)
+        run: python3 scripts/snapshot_evidence.py
       - name: Preserve refresh attempt reports
         if: always() && (github.event_name == 'schedule' || inputs.refresh_data == true)
         uses: actions/upload-artifact@v4
         with:
           name: refresh-attempt-${{ github.run_id }}
           path: |
+            test-results/acquired-snapshot/
             test-results/text-refresh.json
             test-results/catalog-refresh.json
             test-results/catalog-sources.json
@@ -108,6 +116,7 @@ jobs:
         run: python3 tests/calendar_data.py
       - name: Verify bill catalog provenance and associations
         run: |
+          python3 tests/snapshot_reliability.py
           python3 tests/catalog_data.py
           python3 tests/public_search_index.py
           python3 tests/historical_titles.py
@@ -129,7 +138,7 @@ jobs:
           node tests/review-typography.mjs
           npm test
       - name: Preserve tested snapshots
-        if: github.event_name == 'schedule' || inputs.refresh_data == true
+        if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || inputs.refresh_data == true)
         env:
           TEXT_RESULT: ${{ steps.text_refresh.outcome }}
           CATALOG_RESULT: ${{ steps.catalog_refresh.outcome }}
@@ -153,16 +162,19 @@ jobs:
           fi
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh guarded legislative snapshots and source observations'
-            git push origin HEAD:main
+            python3 scripts/push_snapshots.py
             echo "Snapshot preservation: committed $(git rev-parse HEAD) after required checks." >> "$GITHUB_STEP_SUMMARY"
           else
             echo 'Snapshot preservation: no changed accepted files.' >> "$GITHUB_STEP_SUMMARY"
           fi
       - uses: actions/configure-pages@v5
+        if: github.ref == 'refs/heads/main'
       - uses: actions/upload-pages-artifact@v3
+        if: github.ref == 'refs/heads/main'
         with:
           path: dist
   deploy:
+    if: github.ref == 'refs/heads/main'
     needs: build
     runs-on: ubuntu-latest
     environment:
