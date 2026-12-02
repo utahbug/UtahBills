@@ -1,0 +1,17 @@
+{
+  "diagnosticOnly": true,
+  "results": [
+    {
+      "name": "baseline",
+      "traced": true,
+      "errors": [],
+      "trace": []
+    },
+    {
+      "name": "candidate",
+      "traced": true,
+      "errors": [],
+      "trace": []
+    }
+  ]
+}

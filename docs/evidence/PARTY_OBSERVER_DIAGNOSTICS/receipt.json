@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-01",
+  "diagnosticOnly": true,
+  "releaseApproved": false,
+  "applicationChanged": false,
+  "originalAssertionsChanged": false,
+  "baselineCommit": "41e6c63e8d2d328178aa50df645557be7e99add1",
+  "baselineSha256": "a496d85fd5635a3bfa868ca9c8023123e77bb5ad54a551de5980a95db5a28bf4",
+  "candidateCommit": "6e32beefcd07b3f1f2b4341790b37bbf42047f41",
+  "candidateSha256": "01865de27f238fdba2cb10dc67feaefcb05897aa7f9aec5ba0021766fcc99929",
+  "baselineCandidateAndRollbackReverified": true,
+  "cause": {
+    "source": "production-ui/content.js:39",
+    "observedElement": ".header-inner",
+    "callback": "measure / accepted-ui.js minified l",
+    "mutation": "adds review-hide-tagline synchronously inside ResizeObserver callback",
+    "beforeHeight": 77,
+    "afterHeight": 57,
+    "width": 640,
+    "trigger": "WebKit 1280x900 at 2x CSS zoom",
+    "baselineAlsoFails": true,
+    "untracedControlsFail": true,
+    "browserOnlyDeferredCallbackExperiment": "no error in baseline or candidate; not a production fix"
+  },
+  "fullOriginalDiagnosticCases": 16,
+  "originalAssertionFailures": [
+    "WebKit 1280x900 Light zero-page-errors",
+    "WebKit 1280x900 Dark zero-page-errors"
+  ],
+  "additionalInteractionCasesPassed": 48,
+  "remainingBlocker": "Separate authorization needed for shared approved production tagline observer scheduling fix; full release gates then required.",
+  "newCandidateCreated": false,
+  "ciStarted": false,
+  "cloudflareUploaded": false,
+  "productionDeployment": "e89d8426-df1e-422a-9ae7-890570279788",
+  "rollbackDeployment": "9cd53e01-15f6-43b1-8185-b48f9522348a",
+  "rollbackSha256": "285232f20c53011cc0255b50021300c091da28aec9db79641778c985cad5d504"
+}
