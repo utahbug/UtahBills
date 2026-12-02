@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-01",
+  "status": "blocked-accessibility-not-approved-not-deployed",
+  "candidateCommit": "7d907843b6fa576de16d9c5d17e88b8cc2f4be22",
+  "candidateContentSha256": "397853f4d7cea051ae601d0eb9f70a574280ccc87b1bfaeeb4114de1a2ecd4af",
+  "guardTests": {"methods": 5, "result": "passed", "verifiedAffiliations": 100, "unavailable": 4},
+  "package": {"verification": "passed", "indexingAudit": "passed", "changed": ["index.html", "release.json"], "added": ["assets/party-2026.js", "assets/party-2026.css", "assets/party-2026.json"], "unchangedBaselineFiles": 9623},
+  "failure": {"engine": "chromium", "viewport": {"width": 320, "height": 720}, "theme": "light", "state": "Columns menu open after text/zoom checks reset", "rule": "target-size", "criterion": "WCAG 2.2 AA", "targets": ["nav[aria-label=Main navigation] > a[href$='#bills']", "a[href$='#legislators']"], "reportedClickableSpace": "77.3px by 17px; partially obscured; safe clickable diameter 0px"},
+  "browserMatrix": "Stopped at failing narrow-screen case. Earlier Chromium 390x844, 844x390 and 1280x900 Light/Dark cases passed; WebKit and later export/failure cases were not reached.",
+  "mandatoryReleaseCI": "not started after required candidate safeguard failed",
+  "approvedCandidateCreated": false,
+  "cloudflareUploaded": false,
+  "production": {"commit": "41e6c63e8d2d328178aa50df645557be7e99add1", "deployment": "e89d8426-df1e-422a-9ae7-890570279788", "contentSha256": "a496d85fd5635a3bfa868ca9c8023123e77bb5ad54a551de5980a95db5a28bf4", "packageReverified": true, "liveMetadataHasParty": false},
+  "rollback": {"commit": "8af6ca7d990d0b6dec156561aa89ce0140a36e15", "deployment": "9cd53e01-15f6-43b1-8185-b48f9522348a", "contentSha256": "285232f20c53011cc0255b50021300c091da28aec9db79641778c985cad5d504", "packageReverified": true}
+}

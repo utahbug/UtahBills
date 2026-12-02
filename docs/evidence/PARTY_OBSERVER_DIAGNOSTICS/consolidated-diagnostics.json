@@ -1,0 +1,1172 @@
+{
+  "diagnosticOnly": true,
+  "releaseApproved": false,
+  "checks": [
+    {
+      "engine": "chromium",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "diagnosticCompleted": true
+    },
+    {
+      "engine": "chromium",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "diagnosticCompleted": true
+    },
+    {
+      "engine": "chromium",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "theme": "light",
+      "diagnosticCompleted": true
+    },
+    {
+      "engine": "chromium",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "theme": "dark",
+      "diagnosticCompleted": true
+    },
+    {
+      "engine": "chromium",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "theme": "light",
+      "diagnosticCompleted": true
+    },
+    {
+      "engine": "chromium",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "theme": "dark",
+      "diagnosticCompleted": true
+    },
+    {
+      "engine": "chromium",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "theme": "light",
+      "diagnosticCompleted": true
+    },
+    {
+      "engine": "chromium",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "theme": "dark",
+      "diagnosticCompleted": true
+    },
+    {
+      "engine": "webkit",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "diagnosticCompleted": true
+    },
+    {
+      "engine": "webkit",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "diagnosticCompleted": true
+    },
+    {
+      "engine": "webkit",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "theme": "light",
+      "diagnosticCompleted": true
+    },
+    {
+      "engine": "webkit",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "theme": "dark",
+      "diagnosticCompleted": true
+    },
+    {
+      "engine": "webkit",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "theme": "light",
+      "diagnosticCompleted": true
+    },
+    {
+      "engine": "webkit",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "theme": "dark",
+      "diagnosticCompleted": true
+    },
+    {
+      "engine": "webkit",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "theme": "light",
+      "diagnosticCompleted": true
+    },
+    {
+      "engine": "webkit",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "theme": "dark",
+      "diagnosticCompleted": true
+    }
+  ],
+  "failures": [
+    {
+      "case": {
+        "engine": "webkit",
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "theme": "light",
+        "mode": "post-zoom-interactions"
+      },
+      "assertion": "deepEqual",
+      "message": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ [\n+   'ResizeObserver loop completed with undelivered notifications.'\n+ ]\n- []\n",
+      "stack": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ [\n+   'ResizeObserver loop completed with undelivered notifications.'\n+ ]\n- []\n\n    at Proxy.<anonymous> (file:///C:/Users/kenro/Documents/UtahBills/tests/.party-diagnostic-generated.mjs:4:143)\n    at file:///C:/Users/kenro/Documents/UtahBills/tests/.party-diagnostic-generated.mjs:33:117"
+    },
+    {
+      "case": {
+        "engine": "webkit",
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "theme": "dark",
+        "mode": "post-zoom-interactions"
+      },
+      "assertion": "deepEqual",
+      "message": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ [\n+   'ResizeObserver loop completed with undelivered notifications.'\n+ ]\n- []\n",
+      "stack": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ [\n+   'ResizeObserver loop completed with undelivered notifications.'\n+ ]\n- []\n\n    at Proxy.<anonymous> (file:///C:/Users/kenro/Documents/UtahBills/tests/.party-diagnostic-generated.mjs:4:143)\n    at file:///C:/Users/kenro/Documents/UtahBills/tests/.party-diagnostic-generated.mjs:33:117"
+    }
+  ],
+  "observerEvidence": [
+    {
+      "case": {
+        "engine": "webkit",
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "theme": "light",
+        "mode": "zoom"
+      },
+      "message": "ResizeObserver loop completed with undelivered notifications.",
+      "url": "#legislators",
+      "trace": [
+        {
+          "id": 1,
+          "source": "function b(){d.style.setProperty(\"--review-banner-height\",n.offsetHeight+\"px\")}",
+          "stack": "@web-inspector://bootstrap.js:23:126\nU@http://127.0.0.1:4173/UtahBills/assets/accepted-ui.js:8:4788\nmodule code@http://127.0.0.1:4173/UtahBills/assets/accepted-ui.js:8:8846",
+          "before": [
+            {
+              "tag": "DIV",
+              "id": "",
+              "class": "header-inner",
+              "rect": {
+                "x": 50,
+                "y": 0,
+                "width": 1180,
+                "height": 57,
+                "top": 0,
+                "right": 1230,
+                "bottom": 57,
+                "left": 50
+              },
+              "style": null,
+              "stickyHeight": "58px",
+              "scrollY": 0,
+              "zoom": ""
+            }
+          ],
+          "after": [
+            {
+              "tag": "DIV",
+              "id": "",
+              "class": "header-inner",
+              "rect": {
+                "x": 50,
+                "y": 0,
+                "width": 1180,
+                "height": 57,
+                "top": 0,
+                "right": 1230,
+                "bottom": 57,
+                "left": 50
+              },
+              "style": null,
+              "stickyHeight": "58px",
+              "scrollY": 0,
+              "zoom": ""
+            }
+          ],
+          "time": 48
+        },
+        {
+          "id": 2,
+          "source": "function l(){let t=getComputedStyle(f),s=getComputedStyle(n);w.font=s.font;let b=w.measureText(n.textContent).width,g=[...o.querySelectorAll(\"a\")],u=getComputedStyle(o),r=(parseFloat(u.columnGap)||0)*3;for(let m of g){let x=getComputedStyle(m);w.font=x.font,r+=Math.max(72,w.measureText(m.textContent).width+23+parseFloat(x.paddingLeft)+parseFloat(x.paddingRight))}let S=f.clientWidth-parseFloat(t.paddingLeft)-parseFloat(t.paddingRight);f.classList.toggle(\"review-hide-tagline\",document.documentElement.classList.contains(\"phone-navigation\")||c.getBoundingClientRect().width+r+b+3*(parseFloat(t.columnGap)||16)>S)}",
+          "stack": "@web-inspector://bootstrap.js:23:126\nR@http://127.0.0.1:4173/UtahBills/assets/accepted-ui.js:8:1722\nmodule code@http://127.0.0.1:4173/UtahBills/assets/accepted-ui.js:8:8853",
+          "before": [
+            {
+              "tag": "DIV",
+              "id": "",
+              "class": "header-inner",
+              "rect": {
+                "x": 50,
+                "y": 0,
+                "width": 1180,
+                "height": 57,
+                "top": 0,
+                "right": 1230,
+                "bottom": 57,
+                "left": 50
+              },
+              "style": null,
+              "stickyHeight": "58px",
+              "scrollY": 0,
+              "zoom": ""
+            }
+          ],
+          "after": [
+            {
+              "tag": "DIV",
+              "id": "",
+              "class": "header-inner",
+              "rect": {
+                "x": 50,
+                "y": 0,
+                "width": 1180,
+                "height": 57,
+                "top": 0,
+                "right": 1230,
+                "bottom": 57,
+                "left": 50
+              },
+              "style": null,
+              "stickyHeight": "58px",
+              "scrollY": 0,
+              "zoom": ""
+            }
+          ],
+          "time": 49
+        },
+        {
+          "id": 3,
+          "source": "()=>{sa||(sa=!0,requestAnimationFrame(()=>{sa=!1,Se()}))}",
+          "stack": "@web-inspector://bootstrap.js:23:126\nmodule code@http://127.0.0.1:4173/UtahBills/app.js:6:1892",
+          "before": [
+            {
+              "tag": "NAV",
+              "id": "",
+              "class": "",
+              "rect": {
+                "x": 224.34375,
+                "y": 9,
+                "width": 355.1875,
+                "height": 44,
+                "top": 9,
+                "right": 579.53125,
+                "bottom": 53,
+                "left": 224.34375
+              },
+              "style": null,
+              "stickyHeight": "58px",
+              "scrollY": 0,
+              "zoom": ""
+            }
+          ],
+          "after": [
+            {
+              "tag": "NAV",
+              "id": "",
+              "class": "",
+              "rect": {
+                "x": 224.34375,
+                "y": 9,
+                "width": 355.1875,
+                "height": 44,
+                "top": 9,
+                "right": 579.53125,
+                "bottom": 53,
+                "left": 224.34375
+              },
+              "style": null,
+              "stickyHeight": "58px",
+              "scrollY": 0,
+              "zoom": ""
+            }
+          ],
+          "time": 49
+        },
+        {
+          "id": 4,
+          "source": "()=>{e.classList.add(\"sticky-navigation\");let l=e.getBoundingClientRect(),n=e.querySelector(\"nav\").getBoundingClientRect(),d=e.querySelector(\".brand\").getBoundingClientRect(),f=l.height/e.offsetHeight||1,h=matchMedia(\"(max-width:700px)\").matches&&n.top>=d.bottom-1;e.classList.toggle(\"navigation-wrapped\",h),e.style.setProperty(\"--brand-collapse\",h?Math.floor((n.top-l.top)/f)+\"px\":\"0px\"),a.style.setProperty(\"--sticky-height\",Math.max(0,e.getBoundingClientRect().bottom/f)+\"px\")}",
+          "stack": "@web-inspector://bootstrap.js:23:126\nmo@http://127.0.0.1:4173/UtahBills/app.js:16:2136\nmodule code@http://127.0.0.1:4173/UtahBills/app.js:28:19998",
+          "before": [
+            {
+              "tag": "HEADER",
+              "id": "",
+              "class": "sticky-navigation",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 1280,
+                "height": 58,
+                "top": 0,
+                "right": 1280,
+                "bottom": 58,
+                "left": 0
+              },
+              "style": "--brand-collapse: 0px;",
+              "stickyHeight": "58px",
+              "scrollY": 0,
+              "zoom": ""
+            }
+          ],
+          "after": [
+            {
+              "tag": "HEADER",
+              "id": "",
+              "class": "sticky-navigation",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 1280,
+                "height": 58,
+                "top": 0,
+                "right": 1280,
+                "bottom": 58,
+                "left": 0
+              },
+              "style": "--brand-collapse: 0px;",
+              "stickyHeight": "58px",
+              "scrollY": 0,
+              "zoom": ""
+            }
+          ],
+          "time": 49
+        },
+        {
+          "id": 1,
+          "source": "function b(){d.style.setProperty(\"--review-banner-height\",n.offsetHeight+\"px\")}",
+          "stack": "@web-inspector://bootstrap.js:23:126\nU@http://127.0.0.1:4173/UtahBills/assets/accepted-ui.js:8:4788\nmodule code@http://127.0.0.1:4173/UtahBills/assets/accepted-ui.js:8:8846",
+          "before": [
+            {
+              "tag": "DIV",
+              "id": "",
+              "class": "header-inner",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 640,
+                "height": 77,
+                "top": 0,
+                "right": 640,
+                "bottom": 77,
+                "left": 0
+              },
+              "style": null,
+              "stickyHeight": "58px",
+              "scrollY": 0,
+              "zoom": "2"
+            }
+          ],
+          "after": [
+            {
+              "tag": "DIV",
+              "id": "",
+              "class": "header-inner",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 640,
+                "height": 77,
+                "top": 0,
+                "right": 640,
+                "bottom": 77,
+                "left": 0
+              },
+              "style": null,
+              "stickyHeight": "58px",
+              "scrollY": 0,
+              "zoom": "2"
+            }
+          ],
+          "time": 1054
+        },
+        {
+          "id": 2,
+          "source": "function l(){let t=getComputedStyle(f),s=getComputedStyle(n);w.font=s.font;let b=w.measureText(n.textContent).width,g=[...o.querySelectorAll(\"a\")],u=getComputedStyle(o),r=(parseFloat(u.columnGap)||0)*3;for(let m of g){let x=getComputedStyle(m);w.font=x.font,r+=Math.max(72,w.measureText(m.textContent).width+23+parseFloat(x.paddingLeft)+parseFloat(x.paddingRight))}let S=f.clientWidth-parseFloat(t.paddingLeft)-parseFloat(t.paddingRight);f.classList.toggle(\"review-hide-tagline\",document.documentElement.classList.contains(\"phone-navigation\")||c.getBoundingClientRect().width+r+b+3*(parseFloat(t.columnGap)||16)>S)}",
+          "stack": "@web-inspector://bootstrap.js:23:126\nR@http://127.0.0.1:4173/UtahBills/assets/accepted-ui.js:8:1722\nmodule code@http://127.0.0.1:4173/UtahBills/assets/accepted-ui.js:8:8853",
+          "before": [
+            {
+              "tag": "DIV",
+              "id": "",
+              "class": "header-inner",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 640,
+                "height": 77,
+                "top": 0,
+                "right": 640,
+                "bottom": 77,
+                "left": 0
+              },
+              "style": null,
+              "stickyHeight": "58px",
+              "scrollY": 0,
+              "zoom": "2"
+            }
+          ],
+          "after": [
+            {
+              "tag": "DIV",
+              "id": "",
+              "class": "header-inner review-hide-tagline",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 640,
+                "height": 57,
+                "top": 0,
+                "right": 640,
+                "bottom": 57,
+                "left": 0
+              },
+              "style": null,
+              "stickyHeight": "58px",
+              "scrollY": 0,
+              "zoom": "2"
+            }
+          ],
+          "time": 1054
+        },
+        {
+          "id": 3,
+          "source": "()=>{sa||(sa=!0,requestAnimationFrame(()=>{sa=!1,Se()}))}",
+          "stack": "@web-inspector://bootstrap.js:23:126\nmodule code@http://127.0.0.1:4173/UtahBills/app.js:6:1892",
+          "before": [
+            {
+              "tag": "NAV",
+              "id": "",
+              "class": "",
+              "rect": {
+                "x": 203.34375,
+                "y": 9,
+                "width": 355.1640625,
+                "height": 44,
+                "top": 9,
+                "right": 558.5078125,
+                "bottom": 53,
+                "left": 203.34375
+              },
+              "style": null,
+              "stickyHeight": "58px",
+              "scrollY": 0,
+              "zoom": "2"
+            }
+          ],
+          "after": [
+            {
+              "tag": "NAV",
+              "id": "",
+              "class": "",
+              "rect": {
+                "x": 203.34375,
+                "y": 9,
+                "width": 355.1640625,
+                "height": 44,
+                "top": 9,
+                "right": 558.5078125,
+                "bottom": 53,
+                "left": 203.34375
+              },
+              "style": null,
+              "stickyHeight": "58px",
+              "scrollY": 0,
+              "zoom": "2"
+            }
+          ],
+          "time": 1054
+        },
+        {
+          "id": 4,
+          "source": "()=>{e.classList.add(\"sticky-navigation\");let l=e.getBoundingClientRect(),n=e.querySelector(\"nav\").getBoundingClientRect(),d=e.querySelector(\".brand\").getBoundingClientRect(),f=l.height/e.offsetHeight||1,h=matchMedia(\"(max-width:700px)\").matches&&n.top>=d.bottom-1;e.classList.toggle(\"navigation-wrapped\",h),e.style.setProperty(\"--brand-collapse\",h?Math.floor((n.top-l.top)/f)+\"px\":\"0px\"),a.style.setProperty(\"--sticky-height\",Math.max(0,e.getBoundingClientRect().bottom/f)+\"px\")}",
+          "stack": "@web-inspector://bootstrap.js:23:126\nmo@http://127.0.0.1:4173/UtahBills/app.js:16:2136\nmodule code@http://127.0.0.1:4173/UtahBills/app.js:28:19998",
+          "before": [
+            {
+              "tag": "HEADER",
+              "id": "",
+              "class": "sticky-navigation",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 640,
+                "height": 58,
+                "top": 0,
+                "right": 640,
+                "bottom": 58,
+                "left": 0
+              },
+              "style": "--brand-collapse: 0px;",
+              "stickyHeight": "58px",
+              "scrollY": 0,
+              "zoom": "2"
+            }
+          ],
+          "after": [
+            {
+              "tag": "HEADER",
+              "id": "",
+              "class": "sticky-navigation",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 640,
+                "height": 58,
+                "top": 0,
+                "right": 640,
+                "bottom": 58,
+                "left": 0
+              },
+              "style": "--brand-collapse: 0px;",
+              "stickyHeight": "58px",
+              "scrollY": 0,
+              "zoom": "2"
+            }
+          ],
+          "time": 1055
+        },
+        {
+          "id": 1,
+          "source": "function b(){d.style.setProperty(\"--review-banner-height\",n.offsetHeight+\"px\")}",
+          "stack": "@web-inspector://bootstrap.js:23:126\nU@http://127.0.0.1:4173/UtahBills/assets/accepted-ui.js:8:4788\nmodule code@http://127.0.0.1:4173/UtahBills/assets/accepted-ui.js:8:8846",
+          "before": [
+            {
+              "tag": "DIV",
+              "id": "",
+              "class": "header-inner review-hide-tagline",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 640,
+                "height": 57,
+                "top": 0,
+                "right": 640,
+                "bottom": 57,
+                "left": 0
+              },
+              "style": null,
+              "stickyHeight": "58px",
+              "scrollY": 0,
+              "zoom": "2"
+            }
+          ],
+          "after": [
+            {
+              "tag": "DIV",
+              "id": "",
+              "class": "header-inner review-hide-tagline",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 640,
+                "height": 57,
+                "top": 0,
+                "right": 640,
+                "bottom": 57,
+                "left": 0
+              },
+              "style": null,
+              "stickyHeight": "58px",
+              "scrollY": 0,
+              "zoom": "2"
+            }
+          ],
+          "time": 1063
+        },
+        {
+          "id": 2,
+          "source": "function l(){let t=getComputedStyle(f),s=getComputedStyle(n);w.font=s.font;let b=w.measureText(n.textContent).width,g=[...o.querySelectorAll(\"a\")],u=getComputedStyle(o),r=(parseFloat(u.columnGap)||0)*3;for(let m of g){let x=getComputedStyle(m);w.font=x.font,r+=Math.max(72,w.measureText(m.textContent).width+23+parseFloat(x.paddingLeft)+parseFloat(x.paddingRight))}let S=f.clientWidth-parseFloat(t.paddingLeft)-parseFloat(t.paddingRight);f.classList.toggle(\"review-hide-tagline\",document.documentElement.classList.contains(\"phone-navigation\")||c.getBoundingClientRect().width+r+b+3*(parseFloat(t.columnGap)||16)>S)}",
+          "stack": "@web-inspector://bootstrap.js:23:126\nR@http://127.0.0.1:4173/UtahBills/assets/accepted-ui.js:8:1722\nmodule code@http://127.0.0.1:4173/UtahBills/assets/accepted-ui.js:8:8853",
+          "before": [
+            {
+              "tag": "DIV",
+              "id": "",
+              "class": "header-inner review-hide-tagline",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 640,
+                "height": 57,
+                "top": 0,
+                "right": 640,
+                "bottom": 57,
+                "left": 0
+              },
+              "style": null,
+              "stickyHeight": "58px",
+              "scrollY": 0,
+              "zoom": "2"
+            }
+          ],
+          "after": [
+            {
+              "tag": "DIV",
+              "id": "",
+              "class": "header-inner review-hide-tagline",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 640,
+                "height": 57,
+                "top": 0,
+                "right": 640,
+                "bottom": 57,
+                "left": 0
+              },
+              "style": null,
+              "stickyHeight": "58px",
+              "scrollY": 0,
+              "zoom": "2"
+            }
+          ],
+          "time": 1063
+        }
+      ]
+    },
+    {
+      "case": {
+        "engine": "webkit",
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "theme": "dark",
+        "mode": "zoom"
+      },
+      "message": "ResizeObserver loop completed with undelivered notifications.",
+      "url": "#legislators",
+      "trace": [
+        {
+          "id": 1,
+          "source": "function b(){d.style.setProperty(\"--review-banner-height\",n.offsetHeight+\"px\")}",
+          "stack": "@web-inspector://bootstrap.js:23:126\nU@http://127.0.0.1:4173/UtahBills/assets/accepted-ui.js:8:4788\nmodule code@http://127.0.0.1:4173/UtahBills/assets/accepted-ui.js:8:8846",
+          "before": [
+            {
+              "tag": "DIV",
+              "id": "",
+              "class": "header-inner",
+              "rect": {
+                "x": 50,
+                "y": 0,
+                "width": 1180,
+                "height": 57,
+                "top": 0,
+                "right": 1230,
+                "bottom": 57,
+                "left": 50
+              },
+              "style": null,
+              "stickyHeight": "58px",
+              "scrollY": 0,
+              "zoom": ""
+            }
+          ],
+          "after": [
+            {
+              "tag": "DIV",
+              "id": "",
+              "class": "header-inner",
+              "rect": {
+                "x": 50,
+                "y": 0,
+                "width": 1180,
+                "height": 57,
+                "top": 0,
+                "right": 1230,
+                "bottom": 57,
+                "left": 50
+              },
+              "style": null,
+              "stickyHeight": "58px",
+              "scrollY": 0,
+              "zoom": ""
+            }
+          ],
+          "time": 104.00000000000001
+        },
+        {
+          "id": 2,
+          "source": "function l(){let t=getComputedStyle(f),s=getComputedStyle(n);w.font=s.font;let b=w.measureText(n.textContent).width,g=[...o.querySelectorAll(\"a\")],u=getComputedStyle(o),r=(parseFloat(u.columnGap)||0)*3;for(let m of g){let x=getComputedStyle(m);w.font=x.font,r+=Math.max(72,w.measureText(m.textContent).width+23+parseFloat(x.paddingLeft)+parseFloat(x.paddingRight))}let S=f.clientWidth-parseFloat(t.paddingLeft)-parseFloat(t.paddingRight);f.classList.toggle(\"review-hide-tagline\",document.documentElement.classList.contains(\"phone-navigation\")||c.getBoundingClientRect().width+r+b+3*(parseFloat(t.columnGap)||16)>S)}",
+          "stack": "@web-inspector://bootstrap.js:23:126\nR@http://127.0.0.1:4173/UtahBills/assets/accepted-ui.js:8:1722\nmodule code@http://127.0.0.1:4173/UtahBills/assets/accepted-ui.js:8:8853",
+          "before": [
+            {
+              "tag": "DIV",
+              "id": "",
+              "class": "header-inner",
+              "rect": {
+                "x": 50,
+                "y": 0,
+                "width": 1180,
+                "height": 57,
+                "top": 0,
+                "right": 1230,
+                "bottom": 57,
+                "left": 50
+              },
+              "style": null,
+              "stickyHeight": "58px",
+              "scrollY": 0,
+              "zoom": ""
+            }
+          ],
+          "after": [
+            {
+              "tag": "DIV",
+              "id": "",
+              "class": "header-inner",
+              "rect": {
+                "x": 50,
+                "y": 0,
+                "width": 1180,
+                "height": 57,
+                "top": 0,
+                "right": 1230,
+                "bottom": 57,
+                "left": 50
+              },
+              "style": null,
+              "stickyHeight": "58px",
+              "scrollY": 0,
+              "zoom": ""
+            }
+          ],
+          "time": 104.00000000000001
+        },
+        {
+          "id": 3,
+          "source": "()=>{sa||(sa=!0,requestAnimationFrame(()=>{sa=!1,Se()}))}",
+          "stack": "@web-inspector://bootstrap.js:23:126\nmodule code@http://127.0.0.1:4173/UtahBills/app.js:6:1892",
+          "before": [
+            {
+              "tag": "NAV",
+              "id": "",
+              "class": "",
+              "rect": {
+                "x": 253.34375,
+                "y": 9,
+                "width": 355.1875,
+                "height": 44,
+                "top": 9,
+                "right": 608.53125,
+                "bottom": 53,
+                "left": 253.34375
+              },
+              "style": null,
+              "stickyHeight": "58px",
+              "scrollY": 0,
+              "zoom": ""
+            }
+          ],
+          "after": [
+            {
+              "tag": "NAV",
+              "id": "",
+              "class": "",
+              "rect": {
+                "x": 253.34375,
+                "y": 9,
+                "width": 355.1875,
+                "height": 44,
+                "top": 9,
+                "right": 608.53125,
+                "bottom": 53,
+                "left": 253.34375
+              },
+              "style": null,
+              "stickyHeight": "58px",
+              "scrollY": 0,
+              "zoom": ""
+            }
+          ],
+          "time": 104.00000000000001
+        },
+        {
+          "id": 4,
+          "source": "()=>{e.classList.add(\"sticky-navigation\");let l=e.getBoundingClientRect(),n=e.querySelector(\"nav\").getBoundingClientRect(),d=e.querySelector(\".brand\").getBoundingClientRect(),f=l.height/e.offsetHeight||1,h=matchMedia(\"(max-width:700px)\").matches&&n.top>=d.bottom-1;e.classList.toggle(\"navigation-wrapped\",h),e.style.setProperty(\"--brand-collapse\",h?Math.floor((n.top-l.top)/f)+\"px\":\"0px\"),a.style.setProperty(\"--sticky-height\",Math.max(0,e.getBoundingClientRect().bottom/f)+\"px\")}",
+          "stack": "@web-inspector://bootstrap.js:23:126\nmo@http://127.0.0.1:4173/UtahBills/app.js:16:2136\nmodule code@http://127.0.0.1:4173/UtahBills/app.js:28:19998",
+          "before": [
+            {
+              "tag": "HEADER",
+              "id": "",
+              "class": "sticky-navigation",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 1280,
+                "height": 58,
+                "top": 0,
+                "right": 1280,
+                "bottom": 58,
+                "left": 0
+              },
+              "style": "--brand-collapse: 0px;",
+              "stickyHeight": "58px",
+              "scrollY": 0,
+              "zoom": ""
+            }
+          ],
+          "after": [
+            {
+              "tag": "HEADER",
+              "id": "",
+              "class": "sticky-navigation",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 1280,
+                "height": 58,
+                "top": 0,
+                "right": 1280,
+                "bottom": 58,
+                "left": 0
+              },
+              "style": "--brand-collapse: 0px;",
+              "stickyHeight": "58px",
+              "scrollY": 0,
+              "zoom": ""
+            }
+          ],
+          "time": 104.00000000000001
+        },
+        {
+          "id": 1,
+          "source": "function b(){d.style.setProperty(\"--review-banner-height\",n.offsetHeight+\"px\")}",
+          "stack": "@web-inspector://bootstrap.js:23:126\nU@http://127.0.0.1:4173/UtahBills/assets/accepted-ui.js:8:4788\nmodule code@http://127.0.0.1:4173/UtahBills/assets/accepted-ui.js:8:8846",
+          "before": [
+            {
+              "tag": "DIV",
+              "id": "",
+              "class": "header-inner",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 640,
+                "height": 77,
+                "top": 0,
+                "right": 640,
+                "bottom": 77,
+                "left": 0
+              },
+              "style": null,
+              "stickyHeight": "58px",
+              "scrollY": 0,
+              "zoom": "2"
+            }
+          ],
+          "after": [
+            {
+              "tag": "DIV",
+              "id": "",
+              "class": "header-inner",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 640,
+                "height": 77,
+                "top": 0,
+                "right": 640,
+                "bottom": 77,
+                "left": 0
+              },
+              "style": null,
+              "stickyHeight": "58px",
+              "scrollY": 0,
+              "zoom": "2"
+            }
+          ],
+          "time": 1027
+        },
+        {
+          "id": 2,
+          "source": "function l(){let t=getComputedStyle(f),s=getComputedStyle(n);w.font=s.font;let b=w.measureText(n.textContent).width,g=[...o.querySelectorAll(\"a\")],u=getComputedStyle(o),r=(parseFloat(u.columnGap)||0)*3;for(let m of g){let x=getComputedStyle(m);w.font=x.font,r+=Math.max(72,w.measureText(m.textContent).width+23+parseFloat(x.paddingLeft)+parseFloat(x.paddingRight))}let S=f.clientWidth-parseFloat(t.paddingLeft)-parseFloat(t.paddingRight);f.classList.toggle(\"review-hide-tagline\",document.documentElement.classList.contains(\"phone-navigation\")||c.getBoundingClientRect().width+r+b+3*(parseFloat(t.columnGap)||16)>S)}",
+          "stack": "@web-inspector://bootstrap.js:23:126\nR@http://127.0.0.1:4173/UtahBills/assets/accepted-ui.js:8:1722\nmodule code@http://127.0.0.1:4173/UtahBills/assets/accepted-ui.js:8:8853",
+          "before": [
+            {
+              "tag": "DIV",
+              "id": "",
+              "class": "header-inner",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 640,
+                "height": 77,
+                "top": 0,
+                "right": 640,
+                "bottom": 77,
+                "left": 0
+              },
+              "style": null,
+              "stickyHeight": "58px",
+              "scrollY": 0,
+              "zoom": "2"
+            }
+          ],
+          "after": [
+            {
+              "tag": "DIV",
+              "id": "",
+              "class": "header-inner review-hide-tagline",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 640,
+                "height": 57,
+                "top": 0,
+                "right": 640,
+                "bottom": 57,
+                "left": 0
+              },
+              "style": null,
+              "stickyHeight": "58px",
+              "scrollY": 0,
+              "zoom": "2"
+            }
+          ],
+          "time": 1028
+        },
+        {
+          "id": 3,
+          "source": "()=>{sa||(sa=!0,requestAnimationFrame(()=>{sa=!1,Se()}))}",
+          "stack": "@web-inspector://bootstrap.js:23:126\nmodule code@http://127.0.0.1:4173/UtahBills/app.js:6:1892",
+          "before": [
+            {
+              "tag": "NAV",
+              "id": "",
+              "class": "",
+              "rect": {
+                "x": 203.34375,
+                "y": 9,
+                "width": 355.1640625,
+                "height": 44,
+                "top": 9,
+                "right": 558.5078125,
+                "bottom": 53,
+                "left": 203.34375
+              },
+              "style": null,
+              "stickyHeight": "58px",
+              "scrollY": 0,
+              "zoom": "2"
+            }
+          ],
+          "after": [
+            {
+              "tag": "NAV",
+              "id": "",
+              "class": "",
+              "rect": {
+                "x": 203.34375,
+                "y": 9,
+                "width": 355.1640625,
+                "height": 44,
+                "top": 9,
+                "right": 558.5078125,
+                "bottom": 53,
+                "left": 203.34375
+              },
+              "style": null,
+              "stickyHeight": "58px",
+              "scrollY": 0,
+              "zoom": "2"
+            }
+          ],
+          "time": 1028
+        },
+        {
+          "id": 4,
+          "source": "()=>{e.classList.add(\"sticky-navigation\");let l=e.getBoundingClientRect(),n=e.querySelector(\"nav\").getBoundingClientRect(),d=e.querySelector(\".brand\").getBoundingClientRect(),f=l.height/e.offsetHeight||1,h=matchMedia(\"(max-width:700px)\").matches&&n.top>=d.bottom-1;e.classList.toggle(\"navigation-wrapped\",h),e.style.setProperty(\"--brand-collapse\",h?Math.floor((n.top-l.top)/f)+\"px\":\"0px\"),a.style.setProperty(\"--sticky-height\",Math.max(0,e.getBoundingClientRect().bottom/f)+\"px\")}",
+          "stack": "@web-inspector://bootstrap.js:23:126\nmo@http://127.0.0.1:4173/UtahBills/app.js:16:2136\nmodule code@http://127.0.0.1:4173/UtahBills/app.js:28:19998",
+          "before": [
+            {
+              "tag": "HEADER",
+              "id": "",
+              "class": "sticky-navigation",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 640,
+                "height": 58,
+                "top": 0,
+                "right": 640,
+                "bottom": 58,
+                "left": 0
+              },
+              "style": "--brand-collapse: 0px;",
+              "stickyHeight": "58px",
+              "scrollY": 0,
+              "zoom": "2"
+            }
+          ],
+          "after": [
+            {
+              "tag": "HEADER",
+              "id": "",
+              "class": "sticky-navigation",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 640,
+                "height": 58,
+                "top": 0,
+                "right": 640,
+                "bottom": 58,
+                "left": 0
+              },
+              "style": "--brand-collapse: 0px;",
+              "stickyHeight": "58px",
+              "scrollY": 0,
+              "zoom": "2"
+            }
+          ],
+          "time": 1028
+        },
+        {
+          "id": 1,
+          "source": "function b(){d.style.setProperty(\"--review-banner-height\",n.offsetHeight+\"px\")}",
+          "stack": "@web-inspector://bootstrap.js:23:126\nU@http://127.0.0.1:4173/UtahBills/assets/accepted-ui.js:8:4788\nmodule code@http://127.0.0.1:4173/UtahBills/assets/accepted-ui.js:8:8846",
+          "before": [
+            {
+              "tag": "DIV",
+              "id": "",
+              "class": "header-inner review-hide-tagline",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 640,
+                "height": 57,
+                "top": 0,
+                "right": 640,
+                "bottom": 57,
+                "left": 0
+              },
+              "style": null,
+              "stickyHeight": "58px",
+              "scrollY": 0,
+              "zoom": "2"
+            }
+          ],
+          "after": [
+            {
+              "tag": "DIV",
+              "id": "",
+              "class": "header-inner review-hide-tagline",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 640,
+                "height": 57,
+                "top": 0,
+                "right": 640,
+                "bottom": 57,
+                "left": 0
+              },
+              "style": null,
+              "stickyHeight": "58px",
+              "scrollY": 0,
+              "zoom": "2"
+            }
+          ],
+          "time": 1036
+        },
+        {
+          "id": 2,
+          "source": "function l(){let t=getComputedStyle(f),s=getComputedStyle(n);w.font=s.font;let b=w.measureText(n.textContent).width,g=[...o.querySelectorAll(\"a\")],u=getComputedStyle(o),r=(parseFloat(u.columnGap)||0)*3;for(let m of g){let x=getComputedStyle(m);w.font=x.font,r+=Math.max(72,w.measureText(m.textContent).width+23+parseFloat(x.paddingLeft)+parseFloat(x.paddingRight))}let S=f.clientWidth-parseFloat(t.paddingLeft)-parseFloat(t.paddingRight);f.classList.toggle(\"review-hide-tagline\",document.documentElement.classList.contains(\"phone-navigation\")||c.getBoundingClientRect().width+r+b+3*(parseFloat(t.columnGap)||16)>S)}",
+          "stack": "@web-inspector://bootstrap.js:23:126\nR@http://127.0.0.1:4173/UtahBills/assets/accepted-ui.js:8:1722\nmodule code@http://127.0.0.1:4173/UtahBills/assets/accepted-ui.js:8:8853",
+          "before": [
+            {
+              "tag": "DIV",
+              "id": "",
+              "class": "header-inner review-hide-tagline",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 640,
+                "height": 57,
+                "top": 0,
+                "right": 640,
+                "bottom": 57,
+                "left": 0
+              },
+              "style": null,
+              "stickyHeight": "58px",
+              "scrollY": 0,
+              "zoom": "2"
+            }
+          ],
+          "after": [
+            {
+              "tag": "DIV",
+              "id": "",
+              "class": "header-inner review-hide-tagline",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 640,
+                "height": 57,
+                "top": 0,
+                "right": 640,
+                "bottom": 57,
+                "left": 0
+              },
+              "style": null,
+              "stickyHeight": "58px",
+              "scrollY": 0,
+              "zoom": "2"
+            }
+          ],
+          "time": 1037
+        }
+      ]
+    }
+  ]
+}

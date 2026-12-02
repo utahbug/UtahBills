@@ -15,12 +15,16 @@
     "content.js": {
       "source": "review-content.js",
       "sourceSha256": "5fe564776fef3759371415cd2f4ab663d1448c493a4b96d3391ebf66034b0180",
-      "promotedSha256": "5fe564776fef3759371415cd2f4ab663d1448c493a4b96d3391ebf66034b0180"
+      "promotedSha256": "87bf5135b71732683908874c3db64d2f1695134d766d5e5bcc308a92c777876e"
     },
     "toolbar-position.js": {
       "source": "review-toolbar-position.js",
       "sourceSha256": "a5b931ad4c3b40ce28efcc9eea674a64c362819f4c3ce6c7ba851a3bff5443f0",
       "promotedSha256": "a5b931ad4c3b40ce28efcc9eea674a64c362819f4c3ce6c7ba851a3bff5443f0"
     }
+  },
+  "observerCorrection": {
+    "authorization": "Owner authorized deferred/coalesced production tagline observer; December 2, 2026.",
+    "previousSourceSha256": "5fe564776fef3759371415cd2f4ab663d1448c493a4b96d3391ebf66034b0180"
   }
 }

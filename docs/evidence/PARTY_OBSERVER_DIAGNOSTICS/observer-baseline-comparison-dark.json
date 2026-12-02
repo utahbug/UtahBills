@@ -1,0 +1,49 @@
+{
+  "diagnosticOnly": true,
+  "results": [
+    {
+      "name": "baseline",
+      "traced": false,
+      "errors": [
+        {
+          "stage": "zoom",
+          "message": "ResizeObserver loop completed with undelivered notifications."
+        }
+      ],
+      "trace": []
+    },
+    {
+      "name": "baseline",
+      "traced": true,
+      "errors": [
+        {
+          "stage": "zoom",
+          "message": "ResizeObserver loop completed with undelivered notifications."
+        }
+      ],
+      "trace": []
+    },
+    {
+      "name": "candidate",
+      "traced": false,
+      "errors": [
+        {
+          "stage": "zoom",
+          "message": "ResizeObserver loop completed with undelivered notifications."
+        }
+      ],
+      "trace": []
+    },
+    {
+      "name": "candidate",
+      "traced": true,
+      "errors": [
+        {
+          "stage": "zoom",
+          "message": "ResizeObserver loop completed with undelivered notifications."
+        }
+      ],
+      "trace": []
+    }
+  ]
+}

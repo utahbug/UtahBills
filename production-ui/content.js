@@ -36,5 +36,5 @@ export function installReviewContent(){
   const available=header.clientWidth-parseFloat(hs.paddingLeft)-parseFloat(hs.paddingRight);
   header.classList.toggle('review-hide-tagline',document.documentElement.classList.contains('phone-navigation')||brand.getBoundingClientRect().width+navWidth+tagWidth+3*(parseFloat(hs.columnGap)||16)>available);
  }
- new ResizeObserver(measure).observe(header);addEventListener('resize',measure);document.fonts.ready.then(measure);measure();
+ let measureQueued=false;new ResizeObserver(()=>{if(!measureQueued){measureQueued=true;requestAnimationFrame(()=>{measureQueued=false;measure()})}}).observe(header);addEventListener('resize',measure);document.fonts.ready.then(measure);measure();
 }

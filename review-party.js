@@ -13,14 +13,29 @@ export function installParty(){
  function placePanel(){
   const menu=main.querySelector('.directory-columns-menu'),panel=menu?.querySelector('.floating-panel');
   if(!panel?.matches(':popover-open'))return;
-  const trigger=menu.querySelector('summary'),r=trigger.getBoundingClientRect(),v=window.visualViewport;
+  const trigger=menu.querySelector('summary'),raw=trigger.getBoundingClientRect(),v=window.visualViewport;
+  const cssZoom=parseFloat(getComputedStyle(document.documentElement).zoom)||1;
+  const rectScale=raw.width/trigger.offsetWidth||1;
+  // Some engines report unzoomed document coordinates minus the rendered scroll.
+  // Normalize every DOM rectangle to rendered viewport CSS pixels before comparing.
+  const correction=cssZoom/rectScale;
+  const measure=element=>{const b=element.getBoundingClientRect();return {left:(b.left+scrollX)*correction-scrollX,right:(b.right+scrollX)*correction-scrollX,top:(b.top+scrollY)*correction-scrollY,bottom:(b.bottom+scrollY)*correction-scrollY,width:b.width*correction,height:b.height*correction}};
+  const r=measure(trigger);
   const left=v?.offsetLeft||0,top=v?.offsetTop||0,width=v?.width||innerWidth,height=v?.height||innerHeight;
-  const scale=Math.max(parseFloat(getComputedStyle(document.documentElement).zoom)||1,r.width/trigger.offsetWidth||1);
+  const scale=Math.max(cssZoom,rectScale);
   panel.style.maxWidth=(width-16)/scale+'px';panel.style.minWidth=Math.min(200,(width-16)/scale)+'px';
-  const header=Math.max(top,document.querySelector('header').getBoundingClientRect().bottom);
-  panel.style.maxHeight=Math.max(44,(height-(header-top)-24)/scale)+'px';
-  const box=panel.getBoundingClientRect(),below=r.bottom+4,above=r.top-box.height-4;
-  const y=below+box.height<=top+height-8?below:above>=header+8?above:Math.max(header+8,top+height-box.height-8);
+  // Fixed phone navigation can sit outside the header's own rectangle.
+  // Reserve its visible area at either edge; scroll the menu internally instead.
+  const header=measure(document.querySelector('header'));
+  let usableTop=Math.max(top+8,header.bottom+8),usableBottom=top+height-8;
+  const navigation=measure(document.querySelector('header nav[aria-label="Main navigation"]'));
+  if(navigation&&navigation.bottom>top&&navigation.top<top+height){
+   if(navigation.top>=top+height/2)usableBottom=Math.min(usableBottom,navigation.top-8);
+   else usableTop=Math.max(usableTop,navigation.bottom+8);
+  }
+  panel.style.maxHeight=Math.max(0,(usableBottom-usableTop)/scale)+'px';
+  const box=measure(panel),below=r.bottom+4,above=r.top-box.height-4;
+  const y=below+box.height<=usableBottom?Math.max(usableTop,below):above>=usableTop?Math.min(above,usableBottom-box.height):Math.max(usableTop,usableBottom-box.height);
   panel.style.setProperty('left',Math.max(left+8,Math.min(r.right-box.width,left+width-box.width-8))/scale+'px','important');
   panel.style.setProperty('top',y/scale+'px','important');
  }
