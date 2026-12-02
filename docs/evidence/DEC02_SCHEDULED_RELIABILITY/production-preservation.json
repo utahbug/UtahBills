@@ -1,0 +1,18 @@
+[
+  {
+    "package": "release-candidates/approved-party-header-b08563e-dec02",
+    "commit": "b08563e68fdfe93d5f1cd74b209c0abad0336b27",
+    "files": 9628,
+    "verified": true,
+    "manifestSha256": "76ba2b4d192fad37f4a5c91a83adb46fcfade0d6e4dbe081af0131f049833630",
+    "contentSha256": "421ac503523e58e389225efbee974733dc5e86e3fdc18f7a0fd8af61ea59f590"
+  },
+  {
+    "package": "release-candidates/approved-ui-public-41e6c63e8d2d328178aa50df645557be7e99add1",
+    "commit": "41e6c63e8d2d328178aa50df645557be7e99add1",
+    "files": 9625,
+    "verified": true,
+    "manifestSha256": "09ad79ccd826e6d2409ab66be4e8a7a510a15a990cd82f3918b525facda8bcf8",
+    "contentSha256": "a496d85fd5635a3bfa868ca9c8023123e77bb5ad54a551de5980a95db5a28bf4"
+  }
+]
