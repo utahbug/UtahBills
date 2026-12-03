@@ -1,0 +1,4 @@
+# Preserve captured official response bytes and their SHA-256 evidence.
+*.json -text -whitespace
+*.html -text -whitespace
+*.txt -text -whitespace

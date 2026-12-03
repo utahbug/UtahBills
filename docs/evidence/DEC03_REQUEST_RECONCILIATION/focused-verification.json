@@ -1,0 +1,19 @@
+{
+  "capturedSourceHashes": "passed",
+  "scheduledConflictStillRejected": "Request/status title mismatch for NVRQIYJDWK",
+  "currentExactTitleAgreement": "passed",
+  "indexStatusExactIdentities": {
+    "PCERQKXHDY": "HB0011",
+    "JGUYJGJWXU": "HB0012",
+    "BJKQQOPGKA": "HB0013",
+    "SOBLKBPKJP": "SB0011",
+    "PKCSPKFIWU": "SB0012"
+  },
+  "fullMeasureMetadataVerified": false,
+  "focusedCalendarTests": 8,
+  "focusedRequestPublicationTests": 12,
+  "allFocusedTests": "passed",
+  "implementationChanged": false,
+  "manualAcquisitionInitiated": false,
+  "newCIRunInitiated": false
+}

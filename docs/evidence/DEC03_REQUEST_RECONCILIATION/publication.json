@@ -1,0 +1,38 @@
+{
+  "run": 47134307398,
+  "verifiedAt": "2026-12-03T19:35:02.389Z",
+  "acceptedSnapshotCommit": "69bc18a",
+  "calendarRawEqualsMain": true,
+  "results": [
+    {
+      "environment": "Main",
+      "checks": {
+        "app.js": "018fd709adc0d8d43940af462345e75085b44f47f315216eebb72b0f6b39f776",
+        "styles.css": "8adbe721a7b202b085c6fd20d70e4623def5f6f269bf76486d977ff56084a757",
+        "data/catalog-index.json": "8e553c9b27430bcda8b156fd12a1a2a0213d8a6f3f03819338120e3364521198",
+        "data/catalog-ui.json": "48eaa15248a1efc000c69f6aaacc5cadfc8c098e1667ec6184bcf79b5dfe79bb",
+        "requests": 289,
+        "qualified": 2,
+        "introduced": 0,
+        "data/calendar-ui.json": "5265a99eb04ba451c3a2cbef8337c6469042cb2de651e7cc8b5b348266d1f520",
+        "events": 105,
+        "checkedAt": "2026-12-03T15:05:43.906329+00:00"
+      }
+    },
+    {
+      "environment": "Review",
+      "checks": {
+        "app.js": "018fd709adc0d8d43940af462345e75085b44f47f315216eebb72b0f6b39f776",
+        "styles.css": "8adbe721a7b202b085c6fd20d70e4623def5f6f269bf76486d977ff56084a757",
+        "data/catalog-index.json": "8e553c9b27430bcda8b156fd12a1a2a0213d8a6f3f03819338120e3364521198",
+        "data/catalog-ui.json": "48eaa15248a1efc000c69f6aaacc5cadfc8c098e1667ec6184bcf79b5dfe79bb",
+        "requests": 289,
+        "qualified": 2,
+        "introduced": 0,
+        "data/calendar-ui.json": "5265a99eb04ba451c3a2cbef8337c6469042cb2de651e7cc8b5b348266d1f520",
+        "events": 105,
+        "checkedAt": "2026-12-03T15:05:43.906329+00:00"
+      }
+    }
+  ]
+}
