@@ -83,3 +83,15 @@ Cloudflare Party/header runtime b08563e68fdfe93d5f1cd74b209c0abad0336b27 / deplo
 The request-to-sponsor navigation test explicitly selects `#requests` instead of relying on the former empty-index default for `#bills`; every navigation, source-link, keyboard, mobile, enlarged-text and accessibility assertion is retained. Focused navigation and foundation tests passed. The complete typography matrix, actual-source conversion checks in Chromium/WebKit Main/Review, and deterministic 0/1/3/240-record transition suite passed.
 
 Final measured initial payload: 964,543 raw bytes / 217,545 gzip bytes; unchanged limits are 2,300,000 / 250,000. The 1,000-request growth fixture measures 1,289,444 / 247,752. Both wire versions round-trip the complete catalog, including provenance and history. Full CI and hosted publication remain gates, recorded in the PR receipt; these focused results are not a substitute for those gates.
+
+## Additional regression findings and production boundary
+
+The complete diagnostic pass found request-specific navigation tests in navigation.mjs and review-navigation.mjs implicitly relying on Bills defaulting to Requests. They now explicitly select Requests while retaining their existing navigation, history, Copy/CSV, bookmark and accessibility assertions.
+
+The static-page generator correctly rejects HB0011 and HB0031 because their required lastAction fields are blank. That production guard is unchanged. The accepted-interface, search-pages and phase7c tests now assert this refusal (including a deterministic blank-action fixture) before using an isolated test-only projection containing the 33 complete records. All 35 remain in the actual Main/Review catalog and real conversion tests. No production candidate is created from this projection: fixture package identities explicitly say NOT-FOR-PUBLICATION. A future Cloudflare data update needs source reconciliation or separately authorized qualified static-page handling; this work does not change indexing or the production generator.
+
+Focused static-page checks and all ten accepted-interface Chromium/WebKit phone/tablet/desktop cases passed. Phase7c retained and passed checks for 21 actual former request titles. Two local Python startup failures passed with the configured interpreter. A Windows WebKit 1180×820 Light navigation failure was observed twice; instrumented and original unchanged focused runs subsequently passed. No navigation fix, retry or assertion relaxation was added. The complete required CI matrix remains decisive and must pass before merge.
+
+The December 4 request reconciliation has zero withheld records. NVRQIYJDWK is Transportation Funding Amendments (formerly Commuter Rail Amendments); OGMUTSKTAJ is Property Management Amendments (formerly Landlord Amendments). Exact tracking identities and dated histories remain intact.
+
+[PR #50](https://github.com/utahbug/UtahBills/pull/50) is the candidate review and verification receipt. The initial CI attempt was cancelled after the independent diagnostic pass identified additional test assumptions. No failed or cancelled run authorizes publication.

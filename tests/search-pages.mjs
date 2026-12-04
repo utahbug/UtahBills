@@ -3,7 +3,8 @@ import {readFile} from 'node:fs/promises';
 import {createServer} from 'node:http';
 import {chromium} from 'playwright';
 import {generateSearchPages} from '../scripts/search-pages.mjs';
-const catalog=JSON.parse(await readFile('dist/data/catalog-ui.json','utf8'));
+import {staticRecordsFixture} from './fixtures/static-records.mjs';
+const saved=JSON.parse(await readFile('dist/data/catalog-ui.json','utf8')),catalog=await staticRecordsFixture(saved);
 const files=new Map();const coverage=await generateSearchPages(catalog,async(n,b)=>files.set(n,b));
 const records=[...catalog.requests2027,...catalog.sourceObservedRequests2027].filter(r=>r.currentlyListed!==false&&!r.introducedBill);
 assert.equal(coverage.requests,records.length);assert.equal(coverage.bills,catalog.measures.filter(b=>b.sessionID==='2027GS').length);
@@ -14,6 +15,7 @@ try{
  for(const r of records){await page.goto(base+'/requests/2027/'+r.trackingID+'/');assert.equal(await page.locator('h1').textContent(),r.shortTitle);assert.equal(await page.locator('meta[name=robots]').getAttribute('content'),'noindex, nofollow');assert.equal(await page.locator('link[rel=canonical]').getAttribute('href'),'https://legislation.utahbug.com/requests/2027/'+r.trackingID+'/');assert.equal(await page.locator('a[href="/#request/'+r.trackingID+'"]').count(),1);const text=await page.locator('main').innerText();assert.ok(text.includes(r.history.at(-1).source.retrievedAt));assert.ok(text.includes(r.verificationState==='status-verified'?r.officialStatus:'Official status not confirmed'));assert.ok(text.includes('does not establish membership'));assert.ok(text.includes(r.sponsor));}
  await page.reload();assert.equal(await page.locator('h1').textContent(),records.at(-1).shortTitle);
  for(const width of [320,390,1280]){await page.setViewportSize({width,height:900});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));}
+ for(const b of catalog.measures.filter(b=>b.sessionID==='2027GS')){await page.goto(base+'/bills/2027/'+b.billNumber+'/');assert.equal(await page.locator('h1').textContent(),b.shortTitle);assert.equal(await page.locator('link[rel=canonical]').getAttribute('href'),'https://legislation.utahbug.com/bills/2027/'+b.billNumber+'/');assert.ok((await page.locator('main').innerText()).includes(b.lastAction));assert.equal(await page.locator('a[href="/#bill/2027/'+b.billNumber+'"]').count(),1)}
  const sitemap=files.get('sitemap.xml').toString();assert.equal((sitemap.match(/<loc>/g)||[]).length,coverage.urls.length);assert.ok(!sitemap.includes('#'));for(const url of coverage.urls){assert.ok(sitemap.includes('<loc>'+url+'</loc>'));assert.ok(files.has(new URL(url).pathname.slice(1)+'index.html'));}
  const twice=new Map();await generateSearchPages(catalog,async(n,b)=>twice.set(n,b));assert.deepEqual(twice,files);
  // Synthetic fixtures never enter saved legislative data or release artifacts.

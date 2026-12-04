@@ -23,6 +23,8 @@ for(const [name,engine] of Object.entries({chromium,webkit})){
  }
  await p.locator('.legislator-row h2 a').first().tap();await p.waitForFunction(()=>location.hash.startsWith('#legislator/'));assert.equal(await nav.locator('[aria-current]').getAttribute('href'),'#legislators');
  await nav.locator('[href="#bills"]').tap();await p.locator('.bill-row').first().waitFor();
+ // Bills now defaults to numbered measures when available. Select requests for this request-history regression.
+ await p.getByLabel('Record type',{exact:true}).selectOption('2027-requests');
  await p.locator('#search').fill('At-Home Parent');await p.locator('#search').blur();
  await p.locator('.record-bookmark').tap();await p.locator('.saved-filter').tap();
  for(let i=0;i<8;i++){
