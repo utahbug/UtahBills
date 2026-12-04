@@ -1,0 +1,9 @@
+{
+  "attemptedAt": "2026-12-04T20:55:00.157921+00:00",
+  "status": "success",
+  "officialTotal": 286,
+  "matchedStatuses": 286,
+  "missingIDs": [],
+  "scope": "Source observations only; not full catalog reconciliation",
+  "finishedAt": "2026-12-04T20:55:19.111262+00:00"
+}

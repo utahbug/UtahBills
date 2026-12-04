@@ -1,0 +1,37 @@
+{
+  "budgets": {
+    "raw": 2300000,
+    "gzip": 250000
+  },
+  "current": {
+    "catalogBytes": 688779,
+    "raw": 964543,
+    "gzip": 217545
+  },
+  "growth": [
+    {
+      "requests": 286,
+      "catalogBytes": 682204,
+      "raw": 957968,
+      "gzip": 216825
+    },
+    {
+      "requests": 316,
+      "catalogBytes": 696104,
+      "raw": 971868,
+      "gzip": 217943
+    },
+    {
+      "requests": 566,
+      "catalogBytes": 812562,
+      "raw": 1088326,
+      "gzip": 229601
+    },
+    {
+      "requests": 1000,
+      "catalogBytes": 1013680,
+      "raw": 1289444,
+      "gzip": 247752
+    }
+  ]
+}
