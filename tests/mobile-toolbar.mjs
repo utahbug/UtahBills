@@ -14,7 +14,7 @@ async function order(){const {s,m,c,t}=await page.locator('.bill-toolbar').evalu
 async function bounds(){await page.waitForTimeout(60);const r=await page.locator('.bill-toolbar details[open] .export-panel').boundingBox(),v=page.viewportSize();assert.ok(r.x>=0&&r.y>=0&&r.x+r.width<=v.width+1&&r.y+r.height<=v.height+1,JSON.stringify({r,v}));assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false)}
 try{
  for(const route of ['requests','archive/2026','bills/2027']){
-  if(route==='bills/2027')await page.route('**/data/catalog-index.json',r=>r.fulfill({json:fixture}));
+  if(route==='bills/2027')await page.route('**/data/catalog-index-v2.json',r=>r.fulfill({json:fixture}));
   for(const width of [320,375,390,430,700])for(const mode of ['normal','text','zoom']){
    await page.setViewportSize({width,height:844});await visit(route);
    if(mode==='text')await page.evaluate(()=>{const es=[...document.querySelectorAll('body *')],sizes=es.map(e=>parseFloat(getComputedStyle(e).fontSize));es.forEach((e,i)=>e.style.fontSize=sizes[i]*2+'px')});

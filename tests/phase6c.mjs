@@ -30,7 +30,7 @@ try{
   if(mode==='normal'&&[390,1280].includes(width)){await trigger.click();await page.screenshot({path:`test-results/phase6c/${route.replace('/','-')}-${width}.png`});await page.keyboard.press('Escape')}
  }
  // Fixture stays isolated: the production introduced index remains empty.
- await page.route('**/data/catalog-index.json',r=>r.fulfill({json:sessionFixture(saved,40,60)}));
+ await page.route('**/data/catalog-index-v2.json',r=>r.fulfill({json:sessionFixture(saved,40,60)}));
  for(const route of ['requests','archive/2026','bills/2027']){
   await page.setViewportSize({width:1280,height:1000});await visit(route);await billOptions(page);
   const options=await page.locator('#sort option').evaluateAll(es=>es.map(e=>e.value));
@@ -42,7 +42,7 @@ try{
   await billOptions(page);await page.locator('#search').click();assert.equal(await page.locator('.sort-menu').getAttribute('open'),null);
   await billOptions(page);await page.evaluate(axe);assert.deepEqual((await page.evaluate(()=>axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa','wcag22aa']}}))).violations.map(v=>({id:v.id,nodes:v.nodes.map(n=>n.target)})),[]);
  }
- await page.unroute('**/data/catalog-index.json');await visit('legislators');await page.locator('.directory-search-tools .toolbar-info').click();await page.evaluate(axe);assert.deepEqual((await page.evaluate(()=>axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa','wcag22aa']}}))).violations.map(v=>v.id),[]);
+ await page.unroute('**/data/catalog-index-v2.json');await visit('legislators');await page.locator('.directory-search-tools .toolbar-info').click();await page.evaluate(axe);assert.deepEqual((await page.evaluate(()=>axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa','wcag22aa']}}))).violations.map(v=>v.id),[]);
  assert.deepEqual(errors,[]);console.log('Phase 6C: 96 Info layout cases, native desktop/mobile sorting and focus, independent page size, source links and automated A/AA checks passed.');
 }finally{await browser.close()}
 

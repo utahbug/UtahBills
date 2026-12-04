@@ -27,9 +27,12 @@ execFileSync(process.env.PYTHON||(process.platform==='win32'?'python':'python3')
 execFileSync(process.env.PYTHON||(process.platform==='win32'?'python':'python3'),['scripts/foundation_model.py','--build','--report'],{stdio:'inherit'});
 execFileSync(process.env.PYTHON||(process.platform==='win32'?'python':'python3'),['scripts/activity_model.py'],{stdio:'inherit'});
 execFileSync(process.env.PYTHON||(process.platform==='win32'?'python':'python3'),['scripts/version_model.py'],{stdio:'inherit'});
-const catalog=JSON.parse(await readFile('dist/data/catalog-ui.json','utf8')),wire=encodeCatalog(catalog);
-assert.deepEqual(decodeCatalog(wire),catalog,'Catalog transport must preserve every field');
-await writeFile('dist/data/catalog-index.json',JSON.stringify(wire));
+const catalog=JSON.parse(await readFile('dist/data/catalog-ui.json','utf8'));
+// Keep the v1 endpoint valid for already-open clients while new clients use v2.
+for(const version of [1,2]){const wire=encodeCatalog(catalog,version);
+ assert.deepEqual(decodeCatalog(JSON.parse(JSON.stringify(wire))),catalog,'Catalog transport must preserve every field');
+ await writeFile('dist/data/catalog-index'+(version===2?'-v2':'')+'.json',JSON.stringify(wire));
+}
 await cp('assets','dist/assets',{recursive:true});
 await copyFile('node_modules/lucide/LICENSE','dist/LUCIDE-LICENSE.txt');
 console.log('Built static site in dist; all assets use relative URLs.');

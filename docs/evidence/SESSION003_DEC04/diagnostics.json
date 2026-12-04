@@ -1,0 +1,362 @@
+{
+  "purpose": "Diagnostic-only pass; not a release gate",
+  "initialResults": [
+    {
+      "file": "tests/session003-live.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/catalog-transport.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/catalog-transport-browser.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/news-research.mjs",
+      "status": 1
+    },
+    {
+      "file": "tests/review-news.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/review-party.mjs",
+      "status": 1
+    },
+    {
+      "file": "tests/brand-navigation.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/ui-public-refinements.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/review-filter-recovery.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/review-legislator-rows.mjs",
+      "status": 1
+    },
+    {
+      "file": "tests/accepted-interface.mjs",
+      "status": 1
+    },
+    {
+      "file": "tests/review-links-calendar.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/review-calendar-layout.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/review-nov8.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/review-toolbar-position.mjs",
+      "status": 1
+    },
+    {
+      "file": "tests/review-oval-navigation.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/review-refinement.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/nov13-review.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/phase7j.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/review-navigation.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/calendar-history.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/search-pages.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/iphone-navigation.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/phase7d.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/release-preparation.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/phase7c.mjs",
+      "status": 1
+    },
+    {
+      "file": "tests/final-sorting.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/iphone-clipboard.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/copy-sponsors.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/search-parser.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/search-bookmarks.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/owner-acceptance.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/phase7b-followup.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/phase7b.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/phase7a.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/sharing.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/phase6f.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/phase6e.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/phase6d.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/phase6c.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/phase6b.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/phase5j.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/phase5i.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/phase5h.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/phase5g.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/phase5f.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/phase5e.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/phase5d.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/phase5c.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/mobile-toolbar.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/phase5b.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/qa.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/text-resize.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/batch1.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/batch2.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/batch2b.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/batch2c.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/batch2d.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/refinement.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/request_status.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/navigation.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/foundation.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/activity.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/usability.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/toolbar.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/phase4a.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/phase4b.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/quality-audit.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/phase4d.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/phase4e.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/phase4f.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/phase4g.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/phase4h.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/header.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/phase4j.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/phase4l.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/phase4o.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/phase4p.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/phase4q.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/phase4r.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/phase4t.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/phase4u-data.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/phase4u.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/phase4v-data.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/phase4v.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/phase4w.mjs",
+      "status": 0
+    },
+    {
+      "file": "tests/phase4x.mjs",
+      "status": 0
+    }
+  ],
+  "followup": {
+    "news-research": "Passed with configured PYTHON",
+    "review-party": "Passed with configured PYTHON",
+    "review-legislator-rows": "Instrumented and unmodified focused WebKit 1180x820 Light passed; no test/app changes or retries; full CI required",
+    "accepted-interface": "All ten Chromium/WebKit viewport cases passed with guard-preserving test fixture",
+    "review-toolbar-position": "Toolbar assertions passed; imported review-navigation fixed explicit Requests selection and passed separately; full CI required",
+    "phase7c": "Passed with guard-preserving fixture; 21 former titles"
+  },
+  "mandatoryFinalCI": "Required on final PR revision before merge/publication"
+}
