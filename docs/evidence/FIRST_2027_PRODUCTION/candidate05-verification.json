@@ -1,0 +1,187 @@
+{
+  "preparationOnly": true,
+  "approved": false,
+  "commit": "02019658f7a0b6658ce31f7910fcb55ef5040208",
+  "contentSha256": "bab5b23db140046ea0aba1f713bc651718dd90c048ccf049b7813737712f26d7",
+  "fileCount": 9829,
+  "changed": 299,
+  "added": 201,
+  "removed": 0,
+  "unchanged": 9329,
+  "reproducibleContentSha256": "bab5b23db140046ea0aba1f713bc651718dd90c048ccf049b7813737712f26d7",
+  "dataBrowser": {
+    "commit": "02019658f7a0b6658ce31f7910fcb55ef5040208",
+    "contentSha256": "bab5b23db140046ea0aba1f713bc651718dd90c048ccf049b7813737712f26d7",
+    "payload": {
+      "raw": 965252,
+      "gzip": 217819
+    },
+    "results": [
+      {
+        "browser": "chromium",
+        "passed": true
+      },
+      {
+        "browser": "webkit",
+        "passed": true
+      }
+    ]
+  },
+  "partyBrowser": {
+    "commit": "02019658f7a0b6658ce31f7910fcb55ef5040208",
+    "contentSha256": "bab5b23db140046ea0aba1f713bc651718dd90c048ccf049b7813737712f26d7",
+    "checks": [
+      {
+        "engine": "chromium",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "theme": "light",
+        "passed": true
+      },
+      {
+        "engine": "chromium",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "theme": "dark",
+        "passed": true
+      },
+      {
+        "engine": "chromium",
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "theme": "light",
+        "passed": true
+      },
+      {
+        "engine": "chromium",
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "theme": "dark",
+        "passed": true
+      },
+      {
+        "engine": "chromium",
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "theme": "light",
+        "passed": true
+      },
+      {
+        "engine": "chromium",
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "theme": "dark",
+        "passed": true
+      },
+      {
+        "engine": "chromium",
+        "viewport": {
+          "width": 320,
+          "height": 720
+        },
+        "theme": "light",
+        "passed": true
+      },
+      {
+        "engine": "chromium",
+        "viewport": {
+          "width": 320,
+          "height": 720
+        },
+        "theme": "dark",
+        "passed": true
+      },
+      {
+        "engine": "webkit",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "theme": "light",
+        "passed": true
+      },
+      {
+        "engine": "webkit",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "theme": "dark",
+        "passed": true
+      },
+      {
+        "engine": "webkit",
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "theme": "light",
+        "passed": true
+      },
+      {
+        "engine": "webkit",
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "theme": "dark",
+        "passed": true
+      },
+      {
+        "engine": "webkit",
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "theme": "light",
+        "passed": true
+      },
+      {
+        "engine": "webkit",
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "theme": "dark",
+        "passed": true
+      },
+      {
+        "engine": "webkit",
+        "viewport": {
+          "width": 320,
+          "height": 720
+        },
+        "theme": "light",
+        "passed": true
+      },
+      {
+        "engine": "webkit",
+        "viewport": {
+          "width": 320,
+          "height": 720
+        },
+        "theme": "dark",
+        "passed": true
+      }
+    ],
+    "copyCSVUnchanged": true
+  },
+  "acceptedInterfaceCases": 10,
+  "indexedURLs": 322,
+  "sourceIntegrityTests": 9,
+  "ciStatus": "PR51 required checks pending; final check status and immutable release receipt in PR51",
+  "productionUnchanged": "2bb3f495-485a-4f9f-93e7-bdcd9ef2d715",
+  "rollbackPreserved": "e89d8426-df1e-422a-9ae7-890570279788"
+}
