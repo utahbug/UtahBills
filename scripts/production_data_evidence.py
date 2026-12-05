@@ -28,7 +28,9 @@ def audit(root):
         require(raw and status and not r.get('introducedBill') and r.get('currentlyListed') is not False,'Unverified active request')
         require(re.fullmatch('[A-Z]{10}',r['trackingID']) and normalized(raw['shortTitle'])==normalized(r['shortTitle'])==normalized(status['shortTitle']) and raw['sponsor']==r['sponsor'],'Request identity/title/sponsor mismatch')
         require(r['verificationState']=='status-verified' and status['officialNumber']=='Not Numbered' and status['officialStatus']==r['officialStatus'] and r['statusSource']==refs['requestStatuses2027'],'Request status mismatch')
-    measures={r['billNumber']:r for r in ui['measures'] if r['sessionID']=='2027GS'}
+    numbered=[r for r in ui['measures'] if r['sessionID']=='2027GS']
+    measures={r['billNumber']:r for r in numbered}
+    require(len(numbered)==len(measures),'Duplicate numbered records')
     require(len(index)==len(measures)==35 and len({r['number'] for r in index})==35,'Unexpected accepted numbered inventory')
     evidence=[];seen=set()
     for entry in index:

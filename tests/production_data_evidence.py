@@ -12,6 +12,7 @@ class Evidence(unittest.TestCase):
    with self.assertRaises((ValueError,KeyError)):audit(ROOT)
  def test_real_accepted_identity_and_qualifications(self):
   r=audit(ROOT);self.assertEqual((r['measures'],r['requests'],r['conversions'],r['calendarEvents']),(35,286,29,105));self.assertEqual([b['billNumber'] for b in r['records'] if not b['lastAction']],['HB0011','HB0031']);self.assertEqual([b['billNumber'] for b in r['records'] if b['statusDiscrepancy']],['HB0011'])
+ def test_duplicate_measure(self):self.altered('data/catalog-ui.json',lambda c:c['measures'].append(next(b for b in c['measures'] if b['sessionID']=='2027GS')))
  def test_wrong_person(self):self.altered('data/catalog-ui.json',lambda c:next(b for b in c['measures'] if b['sessionID']=='2027GS').update(primeSponsor='WRONG'))
  def test_wrong_tracking(self):self.altered('data/catalog-ui.json',lambda c:next(b for b in c['measures'] if b['sessionID']=='2027GS').update(trackingID='AAAAAAAAAA'))
  def test_fabricated_action(self):self.altered('data/catalog-ui.json',lambda c:next(b for b in c['measures'] if b['sessionID']=='2027GS' and b['billNumber']=='HB0011').update(lastAction='Passed'))
