@@ -31,3 +31,6 @@ export async function generateSearchPages(catalog,save){
  await save('sitemap.xml',Buffer.from('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+urls.map(url=>'<url><loc>'+esc(url)+'</loc></url>').join('')+'</urlset>'));
  return {requests:urls.length-bills,bills,urls};
 }
+
+// Shared safe markup only; the original strict generator and its rejection rules are unchanged.
+export {document as staticDocument,esc as escapeStatic,official as officialStatic,link as staticLink,field as staticField};
