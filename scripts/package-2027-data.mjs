@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';import {readFile,writeFile,mkdir,cp,stat} from 'node:fs/promises';import path from 'node:path';import {execFileSync} from 'node:child_process';
 import {verifyRelease,digest} from './release-package.mjs';import {decodeCatalog} from '../catalog-transport.js';import {compactProductionLoader,qualificationNotices} from './production-data-adapter.mjs';import {qualifiedMeasurePage} from './qualified-measure-pages.mjs';import {generateSearchPages,staticDocument,escapeStatic as esc,origin} from './search-pages.mjs';
 const [base,output]=process.argv.slice(2);if(!base||!output)throw Error('Usage: package-2027-data.mjs APPROVED_BASE NEW_OUTPUT');
-const git=(...args)=>execFileSync('git',args,{encoding:'utf8'}).trim();assert.equal(git('status','--porcelain','--untracked-files=normal'),'','Clean committed source required');
+const git=(...args)=>execFileSync('git',args,{encoding:'utf8',maxBuffer:128*1024*1024}).trim();assert.equal(git('status','--porcelain','--untracked-files=normal'),'','Clean committed source required');
 const commit=git('rev-parse','HEAD'),accepted='8cc5803e9aadc06995c1a20c046c9a98b75cf3e9',prior=await verifyRelease(base);
 assert.equal(prior.approved,true);assert.equal(prior.commit,'b08563e68fdfe93d5f1cd74b209c0abad0336b27');assert.equal(prior.contentSha256,'421ac503523e58e389225efbee974733dc5e86e3fdc18f7a0fd8af61ea59f590');
 const source=path.resolve(base,'site'),target=path.resolve(output);assert.ok(target!==path.resolve(base)&&!target.startsWith(path.resolve(base)+path.sep));
