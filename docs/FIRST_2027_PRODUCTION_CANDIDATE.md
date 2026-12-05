@@ -1,5 +1,7 @@
 # First 2027 production data candidate — preparation only
 
+**December 5 first-2027 Cloudflare release — COMPLETE:** Owner-authorized runtime faad3ab4eea3b453ac1506d11021a5dce34f343b is live as deployment 950a18f8-b298-456c-bf91-f8f218433ed6. Approved package SHA-256 833d9b4ee2975d78c67d3b396c9c85c2d3206a006e99f6f7e43619b6ede441f6 derives solely from authorized candidate b7e05897 by adding approval metadata. 35 measures / 286 requests / 29 conversions / 105 Calendar events; qualifications, Party 100/four and 2026 history preserved. Exact-commit CI, immutable-source checks and live Chromium/WebKit, exports, Calendar, Party, assets and indexing checks passed. Immediate rollback is prior Party deployment 2bb3f495; checksum verified. No unrelated features or new acquisition. [Final release evidence and limitations](DEC05_FIRST_2027_PRODUCTION_RELEASE.md). This supersedes older pending-approval and production-identity entries below.
+
 Owner authorizes preparation and verification, not Cloudflare deployment. Approved Party/header runtime b08563e68fdfe93d5f1cd74b209c0abad0336b27 / deployment 2bb3f495-485a-4f9f-93e7-bdcd9ef2d715 / package SHA-256 421ac503523e58e389225efbee974733dc5e86e3fdc18f7a0fd8af61ea59f590 remains production. Previous rollback e89d8426-df1e-422a-9ae7-890570279788 / SHA-256 a496d85fd5635a3bfa868ca9c8023123e77bb5ad54a551de5980a95db5a28bf4 is retained. Both packages were checksum-reverified before work.
 
 ## Official evidence and proposed handling

@@ -1,0 +1,42 @@
+{
+  "commit": "faad3ab4eea3b453ac1506d11021a5dce34f343b",
+  "contentSha256": "833d9b4ee2975d78c67d3b396c9c85c2d3206a006e99f6f7e43619b6ede441f6",
+  "results": [
+    {
+      "engine": "chromium",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "passed": true
+    },
+    {
+      "engine": "chromium",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "passed": true
+    },
+    {
+      "engine": "webkit",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "passed": true
+    },
+    {
+      "engine": "webkit",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "passed": true
+    }
+  ],
+  "verifiedAffiliations": 100,
+  "unavailable": 4,
+  "assetHashes": "passed",
+  "analyticsBlockedInDisposableTestContexts": true
+}

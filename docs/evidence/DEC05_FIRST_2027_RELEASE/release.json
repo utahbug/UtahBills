@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-05",
+  "status": "approved-deployed-live-verified",
+  "runtime": "faad3ab4eea3b453ac1506d11021a5dce34f343b",
+  "deployment": "950a18f8-b298-456c-bf91-f8f218433ed6",
+  "project": "utahbills",
+  "branch": "main",
+  "origin": "https://legislation.utahbug.com/",
+  "package": "release-candidates/approved-first-2027-faad3ab-dec05",
+  "candidateContentSha256": "b7e05897aacb5459e5efdb1fe16360b93ca94bb8e9626945edbc8bc1959ded35",
+  "approvedContentSha256": "833d9b4ee2975d78c67d3b396c9c85c2d3206a006e99f6f7e43619b6ede441f6",
+  "approvalDifference": [
+    "release.json"
+  ],
+  "unchangedCandidateFiles": 9828,
+  "ciRun": 47483308208,
+  "ciBuild": "success",
+  "ciDeploy": "success",
+  "measures": 35,
+  "activeRequests": 286,
+  "conversions": 29,
+  "calendarEvents": 105,
+  "verifiedTexts": 10,
+  "rejectedTexts": 2,
+  "deferredTexts": 23,
+  "indexedURLs": 322,
+  "verifiedParty": 100,
+  "unavailableParty": 4,
+  "rollback": {
+    "deployment": "2bb3f495-485a-4f9f-93e7-bdcd9ef2d715",
+    "runtime": "b08563e68fdfe93d5f1cd74b209c0abad0336b27",
+    "contentSha256": "421ac503523e58e389225efbee974733dc5e86e3fdc18f7a0fd8af61ea59f590",
+    "package": "release-candidates/approved-party-header-b08563e-dec02",
+    "reverified": true
+  },
+  "rollbackRequired": false,
+  "limitations": [
+    "HB0011 status discrepancy remains unresolved",
+    "HB0011/HB0031 top-level action/date unpublished",
+    "Two rejected XML structures;23 bounded text deferrals",
+    "Physical Safari/VoiceOver/native clipboard not newly verified"
+  ],
+  "analyticsInjectionUnchanged": true,
+  "newAcquisitionPerformed": false,
+  "unrelatedFeaturesPromoted": false
+}

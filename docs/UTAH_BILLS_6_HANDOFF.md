@@ -1,6 +1,8 @@
 # UTAH BILLS 6 (CODEX) — starting handoff
 
-Verified November 9, 2026 (America/Denver). This is a context transfer, not authorization for new development, acquisition or deployment. Read AGENTS.md and PROJECT_HANDOFF.md first. The current-state sections below supersede older dated pending statuses; retain the historical records as evidence.
+**December 5 first-2027 Cloudflare release — COMPLETE:** Owner-authorized runtime faad3ab4eea3b453ac1506d11021a5dce34f343b is live as deployment 950a18f8-b298-456c-bf91-f8f218433ed6. Approved package SHA-256 833d9b4ee2975d78c67d3b396c9c85c2d3206a006e99f6f7e43619b6ede441f6 derives solely from authorized candidate b7e05897 by adding approval metadata. 35 measures / 286 requests / 29 conversions / 105 Calendar events; qualifications, Party 100/four and 2026 history preserved. Exact-commit CI, immutable-source checks and live Chromium/WebKit, exports, Calendar, Party, assets and indexing checks passed. Immediate rollback is prior Party deployment 2bb3f495; checksum verified. No unrelated features or new acquisition. [Final release evidence and limitations](DEC05_FIRST_2027_PRODUCTION_RELEASE.md). This supersedes older pending-approval and production-identity entries below.
+
+Original handoff verified November 9, 2026 (America/Denver); current production is recorded in the December 5 entry above. This is a context transfer, not authorization for new development, acquisition or deployment. Read AGENTS.md and PROJECT_HANDOFF.md first. The original sections below are retained as historical evidence; the December 5 release entry supersedes their production/rollback identities.
 
 ## Project and environment identity
 
@@ -9,7 +11,7 @@ Verified November 9, 2026 (America/Denver). This is a context transfer, not auth
 - Production: https://legislation.utahbug.com/ ; Cloudflare Pages project `utahbills`, production branch `main`, manual Direct Upload. Existing domains include `utahbills.pages.dev` and `bills.utahbug.com`; do not change domains, DNS or redirects incidentally.
 - Eligible production pages are already indexable. Cloudflare alternate hostnames and unverified record pages retain scoped restrictions. Existing Cloudflare Analytics is present. No automatic Cloudflare deployment/data updater, advertising or new analytics service is authorized.
 
-## Exact verified release
+## Historical November 9 verified release (superseded by December 5 receipt)
 
 | Item | Identity |
 | --- | --- |
