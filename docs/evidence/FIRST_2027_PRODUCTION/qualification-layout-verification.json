@@ -1,0 +1,450 @@
+{
+  "candidateCommit": "bf903d32d2829267029e41ee49cff7442b9a61b8",
+  "candidateContentSha256": "e84f0b2fbb57a37ac4aacc6d8f9c85382bbbb619fd56228543f449894d9a530c",
+  "approved": false,
+  "withheldPriorCandidate": "842a8cd9520d578ade881a7c736570fd1123a3346decc905955ff7427590733f",
+  "beforeGeometry": {
+    "headingParent": "detail-title-row",
+    "heading": {
+      "x": 16,
+      "y": 160,
+      "width": 0,
+      "height": 1860,
+      "top": 160,
+      "right": 16,
+      "bottom": 2020,
+      "left": 16
+    },
+    "noteParent": "detail-title-row",
+    "note": {
+      "x": 22,
+      "y": 999,
+      "width": 302,
+      "height": 186,
+      "top": 999,
+      "right": 324,
+      "bottom": 1185,
+      "left": 22
+    },
+    "display": "flex"
+  },
+  "visualCases": [
+    {
+      "browser": "chromium",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "number": "HB0011",
+      "geometry": {
+        "inside": false,
+        "headingWidth": 308,
+        "rowBottom": 317,
+        "noteTop": 329,
+        "overflow": false
+      },
+      "passed": true
+    },
+    {
+      "browser": "chromium",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "number": "HB0031",
+      "geometry": {
+        "inside": false,
+        "headingWidth": 308,
+        "rowBottom": 287,
+        "noteTop": 299,
+        "overflow": false
+      },
+      "passed": true
+    },
+    {
+      "browser": "chromium",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "number": "HB0011",
+      "geometry": {
+        "inside": false,
+        "headingWidth": 308,
+        "rowBottom": 317,
+        "noteTop": 329,
+        "overflow": false
+      },
+      "passed": true
+    },
+    {
+      "browser": "chromium",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "number": "HB0031",
+      "geometry": {
+        "inside": false,
+        "headingWidth": 308,
+        "rowBottom": 287,
+        "noteTop": 299,
+        "overflow": false
+      },
+      "passed": true
+    },
+    {
+      "browser": "chromium",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "theme": "light",
+      "number": "HB0011",
+      "geometry": {
+        "inside": false,
+        "headingWidth": 746,
+        "rowBottom": 296.59375,
+        "noteTop": 308.59375,
+        "overflow": false
+      },
+      "passed": true
+    },
+    {
+      "browser": "chromium",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "theme": "light",
+      "number": "HB0031",
+      "geometry": {
+        "inside": false,
+        "headingWidth": 640.734375,
+        "rowBottom": 261.796875,
+        "noteTop": 273.796875,
+        "overflow": false
+      },
+      "passed": true
+    },
+    {
+      "browser": "chromium",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "theme": "dark",
+      "number": "HB0011",
+      "geometry": {
+        "inside": false,
+        "headingWidth": 746,
+        "rowBottom": 296.59375,
+        "noteTop": 308.59375,
+        "overflow": false
+      },
+      "passed": true
+    },
+    {
+      "browser": "chromium",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "theme": "dark",
+      "number": "HB0031",
+      "geometry": {
+        "inside": false,
+        "headingWidth": 640.734375,
+        "rowBottom": 261.796875,
+        "noteTop": 273.796875,
+        "overflow": false
+      },
+      "passed": true
+    },
+    {
+      "browser": "chromium",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "theme": "light",
+      "number": "HB0011",
+      "geometry": {
+        "inside": false,
+        "headingWidth": 850,
+        "rowBottom": 227.59375,
+        "noteTop": 239.59375,
+        "overflow": false
+      },
+      "passed": true
+    },
+    {
+      "browser": "chromium",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "theme": "light",
+      "number": "HB0031",
+      "geometry": {
+        "inside": false,
+        "headingWidth": 640.734375,
+        "rowBottom": 192.796875,
+        "noteTop": 204.796875,
+        "overflow": false
+      },
+      "passed": true
+    },
+    {
+      "browser": "chromium",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "theme": "dark",
+      "number": "HB0011",
+      "geometry": {
+        "inside": false,
+        "headingWidth": 850,
+        "rowBottom": 227.59375,
+        "noteTop": 239.59375,
+        "overflow": false
+      },
+      "passed": true
+    },
+    {
+      "browser": "chromium",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "theme": "dark",
+      "number": "HB0031",
+      "geometry": {
+        "inside": false,
+        "headingWidth": 640.734375,
+        "rowBottom": 192.796875,
+        "noteTop": 204.796875,
+        "overflow": false
+      },
+      "passed": true
+    },
+    {
+      "browser": "webkit",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "number": "HB0011",
+      "geometry": {
+        "inside": false,
+        "headingWidth": 308,
+        "rowBottom": 317,
+        "noteTop": 329,
+        "overflow": false
+      },
+      "passed": true
+    },
+    {
+      "browser": "webkit",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "number": "HB0031",
+      "geometry": {
+        "inside": false,
+        "headingWidth": 308,
+        "rowBottom": 287,
+        "noteTop": 299,
+        "overflow": false
+      },
+      "passed": true
+    },
+    {
+      "browser": "webkit",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "number": "HB0011",
+      "geometry": {
+        "inside": false,
+        "headingWidth": 308,
+        "rowBottom": 317,
+        "noteTop": 329,
+        "overflow": false
+      },
+      "passed": true
+    },
+    {
+      "browser": "webkit",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "number": "HB0031",
+      "geometry": {
+        "inside": false,
+        "headingWidth": 308,
+        "rowBottom": 287,
+        "noteTop": 299,
+        "overflow": false
+      },
+      "passed": true
+    },
+    {
+      "browser": "webkit",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "theme": "light",
+      "number": "HB0011",
+      "geometry": {
+        "inside": false,
+        "headingWidth": 746,
+        "rowBottom": 295,
+        "noteTop": 307,
+        "overflow": false
+      },
+      "passed": true
+    },
+    {
+      "browser": "webkit",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "theme": "light",
+      "number": "HB0031",
+      "geometry": {
+        "inside": false,
+        "headingWidth": 640.734375,
+        "rowBottom": 261,
+        "noteTop": 273,
+        "overflow": false
+      },
+      "passed": true
+    },
+    {
+      "browser": "webkit",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "theme": "dark",
+      "number": "HB0011",
+      "geometry": {
+        "inside": false,
+        "headingWidth": 746,
+        "rowBottom": 295,
+        "noteTop": 307,
+        "overflow": false
+      },
+      "passed": true
+    },
+    {
+      "browser": "webkit",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "theme": "dark",
+      "number": "HB0031",
+      "geometry": {
+        "inside": false,
+        "headingWidth": 640.734375,
+        "rowBottom": 261,
+        "noteTop": 273,
+        "overflow": false
+      },
+      "passed": true
+    },
+    {
+      "browser": "webkit",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "theme": "light",
+      "number": "HB0011",
+      "geometry": {
+        "inside": false,
+        "headingWidth": 850,
+        "rowBottom": 226,
+        "noteTop": 238,
+        "overflow": false
+      },
+      "passed": true
+    },
+    {
+      "browser": "webkit",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "theme": "light",
+      "number": "HB0031",
+      "geometry": {
+        "inside": false,
+        "headingWidth": 640.734375,
+        "rowBottom": 192,
+        "noteTop": 204,
+        "overflow": false
+      },
+      "passed": true
+    },
+    {
+      "browser": "webkit",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "theme": "dark",
+      "number": "HB0011",
+      "geometry": {
+        "inside": false,
+        "headingWidth": 850,
+        "rowBottom": 226,
+        "noteTop": 238,
+        "overflow": false
+      },
+      "passed": true
+    },
+    {
+      "browser": "webkit",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "theme": "dark",
+      "number": "HB0031",
+      "geometry": {
+        "inside": false,
+        "headingWidth": 640.734375,
+        "rowBottom": 192,
+        "noteTop": 204,
+        "overflow": false
+      },
+      "passed": true
+    }
+  ],
+  "sourceTests": 9,
+  "deterministicLayoutCases": 8,
+  "acceptedInterfaceCases": 10,
+  "partyCases": 16,
+  "indexedURLs": 322,
+  "allLocalChecksPassed": true,
+  "fullCI": "Required after final commit; see follow-up linked from PR51",
+  "physicalDeviceAcceptance": false,
+  "cloudflareDeployed": false
+}
