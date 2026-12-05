@@ -19,3 +19,5 @@ Candidate data is pinned to accepted PR50 merge 8cc5803e9aadc06995c1a20c046c9a98
 ## Verification status
 
 Disposable compatibility probe passed the existing ten Chromium/WebKit accepted-interface phone/tablet/desktop cases. Eight focused source-integrity tests and renderer/adapter checks pass. Source-specific fixtures are deterministic and do not force future scheduled snapshots to keep these counts. Immutable candidate, full candidate/browser/indexing checks and exact-commit mandatory CI remain required; final receipts will record their actual outcomes. Physical Safari/VoiceOver/native clipboard and owner acceptance remain separate. No candidate is approved or deployed by this preparation task.
+
+Candidate 01 (49bb4e1; SHA-256 4cc2afb9de8774bab8cbc7b999f7e99fa2839bd5d55ff3b48f892bea3ea6511b) was stopped by the new notice link failing link-in-text-block after viewport/enlarged-text changes. Exact diagnostic identified only that qualification link. A permanent underline corrects it; the original assertion is retained and explicit underline coverage added. This candidate is not approved or deployable. A fresh immutable candidate must pass all gates.
