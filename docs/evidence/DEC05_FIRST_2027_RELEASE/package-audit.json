@@ -1,0 +1,13 @@
+{
+  "commit": "faad3ab4eea3b453ac1506d11021a5dce34f343b",
+  "contentSha256": "833d9b4ee2975d78c67d3b396c9c85c2d3206a006e99f6f7e43619b6ede441f6",
+  "approved": true,
+  "eligibleURLs": 322,
+  "verifiedRequests": 286,
+  "sourceObservedExcluded": [],
+  "introduced": 35,
+  "calendarEvents": 105,
+  "requestsCheckedAt": "2026-12-04T20:54:43.651450+00:00",
+  "calendarCheckedAt": "2026-12-04T20:54:42.471145+00:00",
+  "live": false
+}
