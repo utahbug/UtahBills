@@ -1,0 +1,23 @@
+{
+  "scheduledRun": 47566150357,
+  "checks": [
+    {
+      "engine": "chromium",
+      "total": 483,
+      "last30": 22,
+      "prior": 461,
+      "oldAssertionReproduced": true,
+      "exactVisibleIdentities": true,
+      "stableRepeatedReads": true
+    },
+    {
+      "engine": "webkit",
+      "total": 483,
+      "last30": 22,
+      "prior": 461,
+      "oldAssertionReproduced": true,
+      "exactVisibleIdentities": true,
+      "stableRepeatedReads": true
+    }
+  ]
+}

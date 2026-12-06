@@ -1,0 +1,15 @@
+{
+  "attemptedAt": "2026-12-05T20:34:26.732073+00:00",
+  "status": "success",
+  "reconciliation": {
+    "status": "success",
+    "officialTotal": 275,
+    "verifiedTotal": 275,
+    "withheld": []
+  },
+  "introduced2027": 46,
+  "publicRequests": 275,
+  "requestStatusesVerified": 275,
+  "linkedRequests": 40,
+  "finishedAt": "2026-12-05T20:34:35.377671+00:00"
+}
