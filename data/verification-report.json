@@ -15,8 +15,8 @@
       "retrievedAt": "2026-10-21T15:44:19.925740+00:00"
     }
   },
-  "catalogCheckedAt": "2026-12-04T20:54:58.935537+00:00",
-  "voteAcquisitionCheckedAt": "2026-12-04T20:55:23.061364+00:00",
+  "catalogCheckedAt": "2026-12-06T20:36:45.551414+00:00",
+  "voteAcquisitionCheckedAt": "2026-12-06T20:37:13.761784+00:00",
   "sessions": {
     "2026": {
       "expected": 1016,
@@ -32,26 +32,26 @@
       "statutoryReferences": 20467
     },
     "2027": {
-      "expected": 35,
-      "imported": 35,
+      "expected": 46,
+      "imported": 46,
       "complete": true,
       "emptyIndex": false,
       "missing": [],
       "sourceUrl": "https://le.utah.gov/data/2027GS/billlist.json",
-      "checkedAt": "2026-12-04T20:54:43.233427+00:00",
-      "publicRequests": 286,
-      "verifiedPublicRequests": 286,
+      "checkedAt": "2026-12-06T20:36:38.471373+00:00",
+      "publicRequests": 275,
+      "verifiedPublicRequests": 275,
       "sourceObservedRequests": 0,
-      "visiblePublicRequests": 286,
+      "visiblePublicRequests": 275,
       "requestObservationCoverage": null,
       "requestPublication": {
         "status": "success",
-        "officialTotal": 286,
-        "verifiedTotal": 286,
+        "officialTotal": 275,
+        "verifiedTotal": 275,
         "withheld": []
       },
-      "requestsCheckedAt": "2026-12-04T20:54:43.651450+00:00",
-      "humanListingIntroducedCount": 35,
+      "requestsCheckedAt": "2026-12-06T20:36:38.941365+00:00",
+      "humanListingIntroducedCount": 46,
       "listingMissingFromIndex": [],
       "indexMissingFromListing": []
     }
@@ -99,7 +99,7 @@
   ],
   "refreshIssues": [],
   "missingVersionDocuments": [],
-  "versionDocumentReferences": 4423,
+  "versionDocumentReferences": 4434,
   "officialTitleDifferences": [],
   "officialStatusDifferences": [],
   "indexMarkerDifferences": [],
@@ -28028,6 +28028,248 @@
         "retrievedAt": "2026-12-04T20:54:58.895117+00:00",
         "updatetime": "2026-12-04 13:29:32.697",
         "lastActionTime": "2026-12-04 13:29:33.7"
+      }
+    },
+    {
+      "session": "2027GS",
+      "bill": "HB0035",
+      "versions": [
+        {
+          "id": "HB0035",
+          "minorVersion": "0",
+          "documentReferences": 1
+        }
+      ],
+      "actions": 4,
+      "voteReferences": 0,
+      "missingVoteDetails": 0,
+      "source": {
+        "url": "https://le.utah.gov/data/2027GS/HB0035.json",
+        "path": "data/catalog-raw/2d8ca2df080e89f3c76bccf3a29b3f70200b2fed77663cc3680602c14516f9c8.json",
+        "sha256": "2d8ca2df080e89f3c76bccf3a29b3f70200b2fed77663cc3680602c14516f9c8",
+        "retrievedAt": "2026-12-06T20:36:41.379364+00:00",
+        "updatetime": "2026-12-04 14:53:41.523",
+        "lastActionTime": "2026-12-04 14:53:50.023"
+      }
+    },
+    {
+      "session": "2027GS",
+      "bill": "HB0036",
+      "versions": [
+        {
+          "id": "HB0036",
+          "minorVersion": "0",
+          "documentReferences": 1
+        }
+      ],
+      "actions": 4,
+      "voteReferences": 0,
+      "missingVoteDetails": 0,
+      "source": {
+        "url": "https://le.utah.gov/data/2027GS/HB0036.json",
+        "path": "data/catalog-raw/9f2a4372fa4a27c9779549dc615dba27523c88d0b26b3e4cb188bac499e5e9ed.json",
+        "sha256": "9f2a4372fa4a27c9779549dc615dba27523c88d0b26b3e4cb188bac499e5e9ed",
+        "retrievedAt": "2026-12-06T20:36:41.789574+00:00",
+        "updatetime": "2026-12-04 15:20:57.813",
+        "lastActionTime": "2026-12-04 15:20:58.823"
+      }
+    },
+    {
+      "session": "2027GS",
+      "bill": "HB0037",
+      "versions": [
+        {
+          "id": "HB0037",
+          "minorVersion": "0",
+          "documentReferences": 1
+        }
+      ],
+      "actions": 4,
+      "voteReferences": 0,
+      "missingVoteDetails": 0,
+      "source": {
+        "url": "https://le.utah.gov/data/2027GS/HB0037.json",
+        "path": "data/catalog-raw/02d4d4453365ebb94a67d0cbddae4c623fb07149bcf993b0b52fcece05800463.json",
+        "sha256": "02d4d4453365ebb94a67d0cbddae4c623fb07149bcf993b0b52fcece05800463",
+        "retrievedAt": "2026-12-06T20:36:42.200788+00:00",
+        "updatetime": "2026-12-04 15:56:01.0",
+        "lastActionTime": "2026-12-04 15:56:00.997"
+      }
+    },
+    {
+      "session": "2027GS",
+      "bill": "HCR001",
+      "versions": [
+        {
+          "id": "HCR001",
+          "minorVersion": "0",
+          "documentReferences": 1
+        }
+      ],
+      "actions": 4,
+      "voteReferences": 0,
+      "missingVoteDetails": 0,
+      "source": {
+        "url": "https://le.utah.gov/data/2027GS/HCR001.json",
+        "path": "data/catalog-raw/6e9574a3053605aaa1486f091a08892dfb229af03454c5bf90fbf6437920b4cc.json",
+        "sha256": "6e9574a3053605aaa1486f091a08892dfb229af03454c5bf90fbf6437920b4cc",
+        "retrievedAt": "2026-12-06T20:36:42.612383+00:00",
+        "updatetime": "2026-12-04 15:25:40.793",
+        "lastActionTime": "2026-12-04 15:25:40.79"
+      }
+    },
+    {
+      "session": "2027GS",
+      "bill": "SB0022",
+      "versions": [
+        {
+          "id": "SB0022",
+          "minorVersion": "0",
+          "documentReferences": 1
+        }
+      ],
+      "actions": 4,
+      "voteReferences": 0,
+      "missingVoteDetails": 0,
+      "source": {
+        "url": "https://le.utah.gov/data/2027GS/SB0022.json",
+        "path": "data/catalog-raw/88b41bf6dcdc7c4b32bedb9ed31b746adbd15c26b0c2dad9dbd890f275185d36.json",
+        "sha256": "88b41bf6dcdc7c4b32bedb9ed31b746adbd15c26b0c2dad9dbd890f275185d36",
+        "retrievedAt": "2026-12-06T20:36:43.036984+00:00",
+        "updatetime": "2026-12-04 14:28:52.853",
+        "lastActionTime": "2026-12-04 14:28:55.493"
+      }
+    },
+    {
+      "session": "2027GS",
+      "bill": "SB0023",
+      "versions": [
+        {
+          "id": "SB0023",
+          "minorVersion": "0",
+          "documentReferences": 1
+        }
+      ],
+      "actions": 4,
+      "voteReferences": 0,
+      "missingVoteDetails": 0,
+      "source": {
+        "url": "https://le.utah.gov/data/2027GS/SB0023.json",
+        "path": "data/catalog-raw/89a23a4ff7b25f43c5e38f79baa6c19bfdcfdad86f18c70a43b6e8db4174d904.json",
+        "sha256": "89a23a4ff7b25f43c5e38f79baa6c19bfdcfdad86f18c70a43b6e8db4174d904",
+        "retrievedAt": "2026-12-06T20:36:43.446147+00:00",
+        "updatetime": "2026-12-04 15:17:11.19",
+        "lastActionTime": "2026-12-04 15:17:12.64"
+      }
+    },
+    {
+      "session": "2027GS",
+      "bill": "SB0024",
+      "versions": [
+        {
+          "id": "SB0024",
+          "minorVersion": "0",
+          "documentReferences": 1
+        }
+      ],
+      "actions": 4,
+      "voteReferences": 0,
+      "missingVoteDetails": 0,
+      "source": {
+        "url": "https://le.utah.gov/data/2027GS/SB0024.json",
+        "path": "data/catalog-raw/5b0defad291f4325624303d26dae5f7c0fa9ebb62bde3cc01c16322798325f1a.json",
+        "sha256": "5b0defad291f4325624303d26dae5f7c0fa9ebb62bde3cc01c16322798325f1a",
+        "retrievedAt": "2026-12-06T20:36:43.855858+00:00",
+        "updatetime": "2026-12-04 15:29:51.603",
+        "lastActionTime": "2026-12-04 15:29:51.6"
+      }
+    },
+    {
+      "session": "2027GS",
+      "bill": "SB0025",
+      "versions": [
+        {
+          "id": "SB0025",
+          "minorVersion": "0",
+          "documentReferences": 1
+        }
+      ],
+      "actions": 4,
+      "voteReferences": 0,
+      "missingVoteDetails": 0,
+      "source": {
+        "url": "https://le.utah.gov/data/2027GS/SB0025.json",
+        "path": "data/catalog-raw/52fa946b301e48570f9fad9b2528c33450a069030eff7552d2cae6f9ce46e3de.json",
+        "sha256": "52fa946b301e48570f9fad9b2528c33450a069030eff7552d2cae6f9ce46e3de",
+        "retrievedAt": "2026-12-06T20:36:44.274089+00:00",
+        "updatetime": "2026-12-04 15:33:40.307",
+        "lastActionTime": "2026-12-04 15:33:40.293"
+      }
+    },
+    {
+      "session": "2027GS",
+      "bill": "SB0026",
+      "versions": [
+        {
+          "id": "SB0026",
+          "minorVersion": "0",
+          "documentReferences": 1
+        }
+      ],
+      "actions": 4,
+      "voteReferences": 0,
+      "missingVoteDetails": 0,
+      "source": {
+        "url": "https://le.utah.gov/data/2027GS/SB0026.json",
+        "path": "data/catalog-raw/33beff23356ef984b7d825f9e54056a953d14802c594a898758686b0d7d889cb.json",
+        "sha256": "33beff23356ef984b7d825f9e54056a953d14802c594a898758686b0d7d889cb",
+        "retrievedAt": "2026-12-06T20:36:44.687609+00:00",
+        "updatetime": "2026-12-04 15:38:07.943",
+        "lastActionTime": "2026-12-04 15:38:07.94"
+      }
+    },
+    {
+      "session": "2027GS",
+      "bill": "SB0027",
+      "versions": [
+        {
+          "id": "SB0027",
+          "minorVersion": "0",
+          "documentReferences": 1
+        }
+      ],
+      "actions": 4,
+      "voteReferences": 0,
+      "missingVoteDetails": 0,
+      "source": {
+        "url": "https://le.utah.gov/data/2027GS/SB0027.json",
+        "path": "data/catalog-raw/dfa9d0bf16b7e0c87cb9cdc7eebcc247708d742e5a7c707e12a23939f561c583.json",
+        "sha256": "dfa9d0bf16b7e0c87cb9cdc7eebcc247708d742e5a7c707e12a23939f561c583",
+        "retrievedAt": "2026-12-06T20:36:45.096894+00:00",
+        "updatetime": "2026-12-04 15:50:36.25",
+        "lastActionTime": "2026-12-04 15:50:37.317"
+      }
+    },
+    {
+      "session": "2027GS",
+      "bill": "SB0028",
+      "versions": [
+        {
+          "id": "SB0028",
+          "minorVersion": "0",
+          "documentReferences": 1
+        }
+      ],
+      "actions": 4,
+      "voteReferences": 0,
+      "missingVoteDetails": 0,
+      "source": {
+        "url": "https://le.utah.gov/data/2027GS/SB0028.json",
+        "path": "data/catalog-raw/7cc5269e5411cd1708dc2fa541ab2aefe65504aa7133acec434b22f60c778533.json",
+        "sha256": "7cc5269e5411cd1708dc2fa541ab2aefe65504aa7133acec434b22f60c778533",
+        "retrievedAt": "2026-12-06T20:36:45.512336+00:00",
+        "updatetime": "2026-12-04 16:02:26.54",
+        "lastActionTime": "2026-12-04 16:02:27.147"
       }
     }
   ]
