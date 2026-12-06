@@ -4,8 +4,8 @@ import {chromium} from 'playwright';
 import assert from 'node:assert/strict';
 import {readFile,mkdir} from 'node:fs/promises';
 const base=process.env.UTAHBILLS_BASE_URL||'http://127.0.0.1:4173/UtahBills/';
-const index=JSON.parse(await readFile('dist/data/activity/index.json','utf8')),saved=[];
-for(const p of index.sessions['2027'].pages)saved.push(...JSON.parse(await readFile('dist/data/activity/'+p.file,'utf8')));
+const index=JSON.parse(await readFile('dist/data/activity/index.json','utf8')),allSaved=[];
+for(const p of index.sessions['2027'].pages)allSaved.push(...JSON.parse(await readFile('dist/data/activity/'+p.file,'utf8')));
 const browser=await chromium.launch(process.env.CI?{headless:true}:{channel:'msedge',headless:true}),page=await browser.newPage(),errors=[];
 page.setDefaultTimeout(15000);page.on('pageerror',e=>errors.push(e.message));const axe=await readFile('node_modules/axe-core/axe.min.js','utf8');
 const ready=()=>page.waitForFunction(()=>document.querySelector('#activity-count')&&!document.querySelector('#activity-count').textContent.includes('Loading'));
@@ -15,6 +15,12 @@ try{
  await page.clock.setFixedTime(new Date('2027-01-03T18:00:00Z'));
  await page.addInitScript(()=>{localStorage.setItem('utahbills-results-per-page','25');Object.defineProperty(navigator,'clipboard',{value:{writeText:async text=>window.copied=text}})});
  await page.goto(base+'#activity');await showSavedActivity(page);await ready();
+ // Fixed January 3 Mountain clock: Last 30 days starts December 5; Prior ends December 4.
+ // Compare against the selected dated window, never all saved history or undated/future rows.
+ const period=await page.locator('#activity-period').inputValue();
+ assert.ok(['prior','thirty'].includes(period));
+ const saved=allSaved.filter(e=>e.date&&(period==='prior'?e.date<'2026-12-05':e.date>='2026-12-05'&&e.date<='2027-01-03'));
+ assert.deepEqual(await page.locator('.activity-row h2 a').evaluateAll(es=>es.map(e=>e.getAttribute('href'))),saved.slice(0,25).map(e=>e.history));
  assert.equal(await page.locator('.activity-row').count(),Math.min(25,saved.length));
  if(saved.length){assert.equal(await page.locator('.activity-row h2 a').first().getAttribute('href'),saved[0].history);await copyResults(page);await page.waitForFunction(()=>!document.querySelector('.copy-results')?.disabled);assert.ok((await page.evaluate(()=>window.copied)).includes(saved[0].history));await page.locator('.export-menu>summary').click();const download=page.waitForEvent('download',{timeout:15000});await page.getByRole('button',{name:'Export CSV',exact:true}).click();assert.ok((await readFile(await(await download).path(),'utf8')).includes(saved[0].dateLabel));await page.locator('.activity-row h2 a').first().click();await page.locator('h1').waitFor();assert.equal(await page.getByRole('heading',{name:/Request unavailable|Measure unavailable/}).count(),0);assert.equal(new URL(page.url()).hash,saved[0].history);await page.goBack();await ready()}
  // Phase 4I: real request headings and verified metadata, accessible filter names.
