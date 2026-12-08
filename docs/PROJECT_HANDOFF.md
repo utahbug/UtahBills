@@ -1,5 +1,7 @@
 # UtahBills project handoff
 
+**December 7 Phase 7B.1 — review pending:** A later genuine schedule 47968196627 acquired 66 measures / 258 requests / 58 conversions / 105 Calendar / 29 verified texts, then the synthetic 1,000-request payload guard blocked publication. A bounded lossless v2 dictionary-order correction preserves the 250,000-byte limit. Full-session synthetic capacity still fails and requires architecture review; unpadded four-digit-number search and existing Calendar intermittency remain open. No data promotion or Cloudflare action. [Diagnosis, measurements, preservation and recovery gates](PHASE7B1_PAYLOAD_SCALABILITY.md).
+
 ## UTAH BILLS 7 Phase 7A — current baseline, December 7, 2026
 
 Successor initialization is accepted and the transition is complete. This is an independent, nonpartisan tracker; official facts, source qualifications, research and editorial explanations remain distinct. This section supersedes dated status claims below without erasing their historical evidence. Phase 7A authorizes repository/documentation reconciliation and an unmerged documentation PR only.

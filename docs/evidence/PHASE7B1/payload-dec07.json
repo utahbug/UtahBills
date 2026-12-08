@@ -1,0 +1,455 @@
+{
+  "scope": "Offline diagnostic: real saved catalog plus explicitly synthetic growth. No data acquisition/promotion. Full-session history/title/version diversity copied from historical records; not a forecast or official identity association.",
+  "budgetDefinition": "Established app.js + styles.css + examples-ui.json + encoded catalog; sums gzip per file. HTML/fonts and route-dependent data reported separately; not a complete browser transfer size.",
+  "budgets": {
+    "raw": 2300000,
+    "gzip": 250000
+  },
+  "fixed": [
+    {
+      "name": "app.js",
+      "raw": 180955,
+      "gzip": 58233
+    },
+    {
+      "name": "styles.css",
+      "raw": 92757,
+      "gzip": 16979
+    },
+    {
+      "name": "data/examples-ui.json",
+      "raw": 2052,
+      "gzip": 951
+    }
+  ],
+  "actual": {
+    "before": {
+      "catalogRaw": 716260,
+      "catalogGzip": 147684,
+      "initialRaw": 992024,
+      "initialGzip": 223847,
+      "withinBudget": true
+    },
+    "after": {
+      "catalogRaw": 663954,
+      "catalogGzip": 140778,
+      "initialRaw": 939718,
+      "initialGzip": 216941,
+      "withinBudget": true
+    }
+  },
+  "requests": [
+    {
+      "synthetic": true,
+      "requests": 258,
+      "archiveReplacedAsInExistingGuard": true,
+      "before": {
+        "catalogRaw": 700198,
+        "catalogGzip": 145772,
+        "initialRaw": 975962,
+        "initialGzip": 221935,
+        "withinBudget": true
+      },
+      "after": {
+        "catalogRaw": 651237,
+        "catalogGzip": 138875,
+        "initialRaw": 927001,
+        "initialGzip": 215038,
+        "withinBudget": true
+      }
+    },
+    {
+      "synthetic": true,
+      "requests": 316,
+      "archiveReplacedAsInExistingGuard": true,
+      "before": {
+        "catalogRaw": 729050,
+        "catalogGzip": 147789,
+        "initialRaw": 1004814,
+        "initialGzip": 223952,
+        "withinBudget": true
+      },
+      "after": {
+        "catalogRaw": 672694,
+        "catalogGzip": 141166,
+        "initialRaw": 948458,
+        "initialGzip": 217329,
+        "withinBudget": true
+      }
+    },
+    {
+      "synthetic": true,
+      "requests": 566,
+      "archiveReplacedAsInExistingGuard": true,
+      "before": {
+        "catalogRaw": 853292,
+        "catalogGzip": 158767,
+        "initialRaw": 1129056,
+        "initialGzip": 234930,
+        "withinBudget": true
+      },
+      "after": {
+        "catalogRaw": 766097,
+        "catalogGzip": 152718,
+        "initialRaw": 1041861,
+        "initialGzip": 228881,
+        "withinBudget": true
+      }
+    },
+    {
+      "synthetic": true,
+      "requests": 1000,
+      "archiveReplacedAsInExistingGuard": true,
+      "before": {
+        "catalogRaw": 1070050,
+        "catalogGzip": 177776,
+        "initialRaw": 1345814,
+        "initialGzip": 253939,
+        "withinBudget": false
+      },
+      "after": {
+        "catalogRaw": 925149,
+        "catalogGzip": 169646,
+        "initialRaw": 1200913,
+        "initialGzip": 245809,
+        "withinBudget": true
+      }
+    }
+  ],
+  "numbered": [
+    {
+      "synthetic": false,
+      "numbered2027": 66,
+      "historical2026": 1016,
+      "requests": 258,
+      "before": {
+        "catalogRaw": 716260,
+        "catalogGzip": 147684,
+        "initialRaw": 992024,
+        "initialGzip": 223847,
+        "withinBudget": true
+      },
+      "after": {
+        "catalogRaw": 663954,
+        "catalogGzip": 140778,
+        "initialRaw": 939718,
+        "initialGzip": 216941,
+        "withinBudget": true
+      }
+    },
+    {
+      "synthetic": true,
+      "numbered2027": 200,
+      "historical2026": 1016,
+      "requests": 258,
+      "before": {
+        "catalogRaw": 768777,
+        "catalogGzip": 157137,
+        "initialRaw": 1044541,
+        "initialGzip": 233300,
+        "withinBudget": true
+      },
+      "after": {
+        "catalogRaw": 712987,
+        "catalogGzip": 150487,
+        "initialRaw": 988751,
+        "initialGzip": 226650,
+        "withinBudget": true
+      }
+    },
+    {
+      "synthetic": true,
+      "numbered2027": 500,
+      "historical2026": 1016,
+      "requests": 258,
+      "before": {
+        "catalogRaw": 883025,
+        "catalogGzip": 176145,
+        "initialRaw": 1158789,
+        "initialGzip": 252308,
+        "withinBudget": false
+      },
+      "after": {
+        "catalogRaw": 821366,
+        "catalogGzip": 169425,
+        "initialRaw": 1097130,
+        "initialGzip": 245588,
+        "withinBudget": true
+      }
+    },
+    {
+      "synthetic": true,
+      "numbered2027": 1016,
+      "historical2026": 1016,
+      "requests": 258,
+      "before": {
+        "catalogRaw": 1071407,
+        "catalogGzip": 208996,
+        "initialRaw": 1347171,
+        "initialGzip": 285159,
+        "withinBudget": false
+      },
+      "after": {
+        "catalogRaw": 1000734,
+        "catalogGzip": 201657,
+        "initialRaw": 1276498,
+        "initialGzip": 277820,
+        "withinBudget": false
+      }
+    }
+  ],
+  "fields": [
+    {
+      "field": "requestObservationCoverage",
+      "plain": {
+        "raw": 4,
+        "gzip": 24
+      },
+      "packed": {
+        "raw": 70,
+        "gzip": 84
+      },
+      "marginalCatalogGzip": -74
+    },
+    {
+      "field": "sourceObservedRequests2027",
+      "plain": {
+        "raw": 2,
+        "gzip": 22
+      },
+      "packed": {
+        "raw": 70,
+        "gzip": 84
+      },
+      "marginalCatalogGzip": -70
+    },
+    {
+      "field": "requestObservations2027",
+      "plain": {
+        "raw": 21154,
+        "gzip": 2405
+      },
+      "packed": {
+        "raw": 7484,
+        "gzip": 2549
+      },
+      "marginalCatalogGzip": 1169
+    },
+    {
+      "field": "checkedAt",
+      "plain": {
+        "raw": 34,
+        "gzip": 54
+      },
+      "packed": {
+        "raw": 102,
+        "gzip": 115
+      },
+      "marginalCatalogGzip": -64
+    },
+    {
+      "field": "requestPublication",
+      "plain": {
+        "raw": 74,
+        "gzip": 84
+      },
+      "packed": {
+        "raw": 155,
+        "gzip": 143
+      },
+      "marginalCatalogGzip": 190
+    },
+    {
+      "field": "coverage",
+      "plain": {
+        "raw": 389,
+        "gzip": 217
+      },
+      "packed": {
+        "raw": 421,
+        "gzip": 280
+      },
+      "marginalCatalogGzip": 45
+    },
+    {
+      "field": "measures",
+      "plain": {
+        "raw": 1046259,
+        "gzip": 122776
+      },
+      "packed": {
+        "raw": 500212,
+        "gzip": 116976
+      },
+      "marginalCatalogGzip": 115695
+    },
+    {
+      "field": "legislators",
+      "plain": {
+        "raw": 50958,
+        "gzip": 6140
+      },
+      "packed": {
+        "raw": 30188,
+        "gzip": 7576
+      },
+      "marginalCatalogGzip": 2621
+    },
+    {
+      "field": "contactPeople",
+      "plain": {
+        "raw": 31461,
+        "gzip": 5412
+      },
+      "packed": {
+        "raw": 19886,
+        "gzip": 6763
+      },
+      "marginalCatalogGzip": 1846
+    },
+    {
+      "field": "unmatchedSponsors",
+      "plain": {
+        "raw": 2,
+        "gzip": 22
+      },
+      "packed": {
+        "raw": 70,
+        "gzip": 84
+      },
+      "marginalCatalogGzip": -65
+    },
+    {
+      "field": "requests2027",
+      "plain": {
+        "raw": 443772,
+        "gzip": 19006
+      },
+      "packed": {
+        "raw": 84770,
+        "gzip": 14680
+      },
+      "marginalCatalogGzip": 4859
+    },
+    {
+      "field": "requestArchive2027",
+      "plain": {
+        "raw": 570266,
+        "gzip": 25784
+      },
+      "packed": {
+        "raw": 103105,
+        "gzip": 18628
+      },
+      "marginalCatalogGzip": 6799
+    },
+    {
+      "field": "requestListing",
+      "plain": {
+        "raw": 71,
+        "gzip": 85
+      },
+      "packed": {
+        "raw": 139,
+        "gzip": 139
+      },
+      "marginalCatalogGzip": -63
+    },
+    {
+      "field": "requestSource",
+      "plain": {
+        "raw": 47,
+        "gzip": 67
+      },
+      "packed": {
+        "raw": 115,
+        "gzip": 122
+      },
+      "marginalCatalogGzip": -69
+    },
+    {
+      "field": "requestCheckedAt",
+      "plain": {
+        "raw": 34,
+        "gzip": 54
+      },
+      "packed": {
+        "raw": 102,
+        "gzip": 115
+      },
+      "marginalCatalogGzip": -70
+    },
+    {
+      "field": "rosterSource",
+      "plain": {
+        "raw": 53,
+        "gzip": 67
+      },
+      "packed": {
+        "raw": 121,
+        "gzip": 124
+      },
+      "marginalCatalogGzip": -57
+    },
+    {
+      "field": "contactSource",
+      "plain": {
+        "raw": 43,
+        "gzip": 63
+      },
+      "packed": {
+        "raw": 111,
+        "gzip": 114
+      },
+      "marginalCatalogGzip": -57
+    }
+  ],
+  "dependencies": [
+    {
+      "name": "index.html",
+      "raw": 3280,
+      "gzip": 1527
+    },
+    {
+      "name": "data/catalog-ui.json",
+      "raw": 2164949,
+      "gzip": 179707
+    },
+    {
+      "name": "data/catalog-index.json",
+      "raw": 893462,
+      "gzip": 152565
+    },
+    {
+      "name": "data/catalog-index-v2.json",
+      "raw": 716260,
+      "gzip": 147684
+    },
+    {
+      "name": "data/calendar-ui.json",
+      "raw": 73652,
+      "gzip": 9206
+    },
+    {
+      "name": "data/activity/index.json",
+      "raw": 102541,
+      "gzip": 6660
+    },
+    {
+      "name": "data/text-2027.json",
+      "raw": 237764,
+      "gzip": 21360
+    },
+    {
+      "name": "data/archive.json",
+      "raw": 8279739,
+      "gzip": 889718
+    }
+  ],
+  "deployment": {
+    "fileCount": 19228,
+    "totalBytes": 498728371,
+    "includesBothMainAndReview": true
+  },
+  "equivalence": "Every real and synthetic field deeply equal after original and corrected transport"
+}
