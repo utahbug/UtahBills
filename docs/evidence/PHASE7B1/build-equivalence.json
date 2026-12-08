@@ -1,0 +1,8 @@
+{
+  "baselineCommit": "310e616b68a025712d6fbcd7c7f6bd4eca12db55",
+  "changedMainAssets": [
+    "data/catalog-index-v2.json"
+  ],
+  "allOtherMainAssetsByteIdentical": true,
+  "legacyV1ByteIdentical": true
+}

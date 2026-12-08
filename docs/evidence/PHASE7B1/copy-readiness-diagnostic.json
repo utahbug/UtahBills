@@ -1,0 +1,56 @@
+{
+  "observedFailure": "Unchanged full unpublished-replay suite stopped in tests/usability.mjs:12 while its helper clicked a hidden copy button.",
+  "cause": "Helper checked for a menu before asynchronous catalog installation, then waited on its hidden child without opening the later-created menu.",
+  "controlledDelayMs": 250,
+  "results": [
+    {
+      "engine": "chromium",
+      "variant": "original",
+      "initialFailure": true,
+      "state": {
+        "menu": 1,
+        "rows": 100,
+        "open": null,
+        "copyVisible": false
+      },
+      "afterReadinessPassed": true
+    },
+    {
+      "engine": "chromium",
+      "variant": "corrected",
+      "initialFailure": true,
+      "state": {
+        "menu": 1,
+        "rows": 100,
+        "open": null,
+        "copyVisible": false
+      },
+      "afterReadinessPassed": true
+    },
+    {
+      "engine": "webkit",
+      "variant": "original",
+      "initialFailure": true,
+      "state": {
+        "menu": 1,
+        "rows": 100,
+        "open": null,
+        "copyVisible": false
+      },
+      "afterReadinessPassed": true
+    },
+    {
+      "engine": "webkit",
+      "variant": "corrected",
+      "initialFailure": true,
+      "state": {
+        "menu": 1,
+        "rows": 100,
+        "open": null,
+        "copyVisible": false
+      },
+      "afterReadinessPassed": true
+    }
+  ],
+  "correction": "Test helper waits for the visible copy control before inspecting menu existence. Existing assertions and application unchanged. New delayed v1/v2 regression verifies complete request links."
+}
