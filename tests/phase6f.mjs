@@ -50,7 +50,7 @@ try{
    const catalog = {...data, legislators: [sponsor], contactPeople: [], measures: [],
     requests2027: [verified], requestArchive2027: [verified], requestObservations2027: [],
     sourceObservedRequests2027: includeObserved ? [observed] : []};
-   await fixturePage.route('**/data/catalog-index-v2.json', route => route.fulfill({json: catalog}));
+   await fixturePage.route('**/data/catalog-bootstrap.json', route => route.fulfill({json: catalog}));
    await fixturePage.goto(base + '#legislators');
    const countLink = fixturePage.locator('.legislator-row .request-count');
    assert.equal(await countLink.getAttribute('href'), '#legislator/' + sponsor.id + '/2027');

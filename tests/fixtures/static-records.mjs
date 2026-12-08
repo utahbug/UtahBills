@@ -14,9 +14,10 @@ export async function staticRecordsFixture(saved){
 
 export async function staticPackageFixture(input){
  const {cp,readFile,writeFile}=await import('node:fs/promises'),path=await import('node:path');
- const {encodeCatalog}=await import('../../catalog-transport.js'),{digest}=await import('../../scripts/release-package.mjs');
+ const {splitCatalog}=await import('../../scripts/catalog-sessions.mjs');const {encodeCatalog}=await import('../../catalog-transport.js'),{digest}=await import('../../scripts/release-package.mjs');
  const saved=JSON.parse(await readFile('dist/data/catalog-ui.json','utf8')),fixture=await staticRecordsFixture(saved);await cp('dist',input,{recursive:true});
  const manifest=JSON.parse(await readFile(path.join(input,'deployment-manifest.json'),'utf8'));
  for(const [name,value]of [['data/catalog-ui.json',fixture],['data/catalog-index.json',encodeCatalog(fixture,1)],['data/catalog-index-v2.json',encodeCatalog(fixture,2)]]){const bytes=Buffer.from(JSON.stringify(value));await writeFile(path.join(input,name),bytes);manifest.main[name]=digest(bytes)}
+ const split=splitCatalog(fixture);for(const [name,bytes]of [['catalog-bootstrap.json',Buffer.from(JSON.stringify(split.bootstrap))],...split.files]){await writeFile(path.join(input,'data',name),bytes);manifest.main['data/'+name]=digest(bytes)}
  await writeFile(path.join(input,'deployment-manifest.json'),JSON.stringify(manifest));return input;
 }

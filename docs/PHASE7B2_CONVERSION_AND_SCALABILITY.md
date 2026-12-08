@@ -1,0 +1,51 @@
+# Phase 7B.2 — conversion resilience and session loading
+
+## Scope and review boundaries
+
+This work builds on draft PR #56 at f18d8a4431bb1eaa8f559613de00141b6a271684. That original worktree and commit remain intact, with an additional recovery branch codex/phase7b1-verified-f18d8a4. Conversion/search correction is independently reviewable as commit 21cb250. Session loading, test endpoint migration, growth checks and this report form the next commit. No source acquisition, failed-snapshot promotion, workflow dispatch, merge, production deployment or package modification is authorized or performed.
+
+The actual root stays C:/Users/kenro/Documents/UtahBills; implementation is isolated at C:/Users/kenro/.codex/worktrees/phase7b2/UtahBills. Root handoffs and worktrees are preserved. Full package integrity checks again passed for approved production (833d9b4e…), immediate rollback (421ac503…) and the unapproved Phase7B candidate (70b6aa605be561f858cf1cd8d180bf35db30c93bfe53c02352bed486465b9c56). Local evidence/failed attempts are retained under root test-results/phase7b2-dec08; prior receipts are not overwritten.
+
+## Conversion diagnosis and correction
+
+The old phase4r test required DFTEVYMLXT and VYQQDPXGUY to remain active forever. Exact preserved sources associate them with HB0047 and HB0048. The corrected test explicitly projects their historical active state for the original status/source-detail requirements, then checks actual archived identities, history, absence from active requests and exact numbered links when conversion is present. No different fixed active IDs replace them.
+
+New Chromium/WebKit pre/post fixtures verify both identities, no duplicate active/converted rows, complete pre-conversion sharing, archived source hashes, direct request/bill navigation, saved-request bookmark aliases on converted bills, exact search, and complete saved Copy/CSV exports. Existing real session003 checks continue to cover every saved conversion.
+
+Audit: navigation and iphone-navigation also assumed named requests stayed active. Their original keyboard/touch/sponsor/history/scroll requirements now use explicit historical active-state projections, retaining all assertions. phase4q already uses an independent preserved source fixture; iphone-clipboard and session transition tests already use labeled synthetic request pools. phase4h uses retained archives/recovery fixtures. Sharing-format-only fixed IDs are not active-data dependencies. Current tests selecting requests2027[0] still require a nonempty real dataset; that is a documented future test-maintenance risk, while explicit empty-session loader coverage is added here. No live zero-request acquisition was observed. Calendar intermittency remains unresolved.
+
+## Architecture and compatibility
+
+The new catalog-bootstrap.json carries shared metadata and a manifest, with empty placeholders for independently loaded collections. Complete numbered-measure sessions and complete current request/history collections use content-addressed files under data/catalog-sessions/. Each descriptor pins SHA-256, bytes, record count and compact order ranges. Recombining every resource reproduces every original field and original measure order. The lossless v2 dictionary optimization remains unchanged.
+
+catalog-ui.json and full v1/v2 catalog-index endpoints remain complete for saved/older clients. New loader also accepts full plain/v1/v2 fixtures. Tests that intercept the client entry resource now intercept catalog-bootstrap.json; assertion semantics remain unchanged. The production static-package fixture regenerates its corresponding bootstrap/chunks to keep its existing test-only projection consistent; production guards are untouched.
+
+A cold current listing loads shared metadata, the complete current session and complete request histories needed for counts/conversion aliases. A cold historical listing loads shared metadata and only its selected complete historical session. Historical deep bill links likewise load their session first. Current requests, directory counts, current profiles and conversion links wait for required resources. The saved-record manager loads bookmarked historical sessions before resolving titles. Additional historical archive routes are year-scoped. Existing 2026/2027 presentation is retained; this is not authority to invent future rosters or change acquisition schemas.
+
+Each successful resource is cached in memory; concurrent readers share one promise. Failed loads are retryable and never marked complete. Hash/byte/identity mismatches fail closed. A route-generation check prevents late loads from rendering over newer navigation. Loading and failure states do not expose misleading empty results or incomplete Copy/CSV controls. Content-addressed chunks prevent a new manifest from silently mixing old record bytes; an already-open client crossing a deployment can still encounter removed old chunks and must reload/retry rather than accept mismatched data. No service worker or new persistent cache contract is introduced.
+
+## Measurements and acceptance
+
+Mandatory catalog-sessions tests include actual saved data, empty current/requests, 500 and 1016 current numbered measures, approximately 1000 active requests plus retained archived identities, one complete historical session, and four accumulated historical sessions. All synthetic rows are labeled and remain outside data/. Reconstruction is deeply equal; corruption/retry/concurrent/warm tests are explicit. Existing raw <2300000 and compressed-equivalent <250000 limits are unchanged, including the older full-catalog transport guard.
+
+The new budget includes HTML, app, CSS, example summaries, bootstrap and every required route resource; browser tests independently collect all response bodies. The initial attempt carrying requests into historical startup exceeded the combined growth budget and is retained as a failure. Request separation and compact order ranges address that measured excess. Initial preflight for accepted data: current 122491 bytes, cold historical 185816; 1016-current/1000-request/four-history case: current 236009, cold historical 186059 (gzip-equivalent; later exact-head receipts supersede preflight values). Warm navigation/search/exports add zero requests after required sessions load. Cumulative costs for deliberately visiting all sessions are reported, not hidden inside an initial-only claim. Full historical catalogs are each roughly a single 100 KB compressed retrieval, rather than one request per bill.
+
+Browser cases cover cold historical/current startup, current and historical full Copy/CSV, search, empty sessions, three additional historical routes, warm reuse, failed loading, explicit pending state and successful retry in both engines. Existing comprehensive suites remain mandatory. Metrics are offline per-response gzip equivalents, not claims about production HTTP compression. Future arbitrarily large/current datasets can exceed any fixed budget; these scenarios establish tested capacity, not an unlimited-growth guarantee.
+
+## Four-digit search
+
+The previous normalization removed the first zero run anywhere in a stored identifier. Anchored prefix/leading-padding normalization now preserves internal zeroes (e.g. SB1016 and HB1001) without modifying stored identifiers. Unit and both-browser matrices cover padded/unpadded/punctuated House/Senate bills and simple/joint/concurrent resolutions, with existing phrase/comma/AND/OR syntax tests retained.
+
+A deliberately rapid 120-query single-context diagnostic hit WebKit's history.replaceState quota (100 calls in 10 seconds), not a second number-parser defect. Its error receipt is retained. The strict matrix uses independent prefix contexts and still rejects browser errors. General high-frequency history-update throttling is a separate finding, not silently changed in this scope.
+
+## Numbered but not distributed: separate eligibility review
+
+[Full source and text evidence](evidence/PHASE7B2/numbered-distribution-review.json) is pinned to the unpublished December 7 acquisition, not a claim about later live sources. All six records (HB0038, HB0040, HB0042, HB0048, SB0031, SB0034) have verified official numbering and exact identities. Listing/top-level action says Bill Numbered but not Distributed, while each saved action history also contains Numbered Bill Publicly Distributed. Retain this discrepancy; do not pick one source as authoritative without reconciliation.
+
+HB0038/HB0040/HB0042 have independently verified saved introduced XML. HB0048/SB0031/SB0034 were deferred by bounded acquisition; deferral does not mean text is unavailable. A document link, successful retrieval, distribution status, procedural progress and passage are distinct facts. Recommended future presentation: numbered record with explicit source-status discrepancy and separate linked/verified/deferred text qualification. No inferred passage or legal effect. Keep all six outside automatic production/indexing acceptance until separately reviewed; the frozen audit rejection remains unchanged. This assignment authorizes neither publication nor new indexing rules.
+
+## Final validation and recovery gate
+
+Exact-head accepted-data CI and complete uninterrupted local runs on accepted December 6 and preserved unpublished December 7 data are required before recommending merge. Individual preflight passes and earlier interrupted/failed attempts are not complete-suite acceptance. Final outcomes are recorded on the review PR and in the ignored final validation receipt, allowing exact-head verification without triggering another CI cycle merely to update prose.
+
+After separate authorization to merge, verify exact Main CI and then observe the next genuine scheduled acquisition, recording acquisition, source validation, evidence preservation, complete tests, accepted snapshot commit and GitHub publication separately. Never dispatch an acquisition just to manufacture recovery or manually promote the preserved failed snapshot. Cloudflare candidate preparation remains separately authorized, with fresh source/indexing eligibility review and immutable-package approval. Physical-device/assistive-technology acceptance, off-machine backup and Calendar intermittency remain distinct gates.

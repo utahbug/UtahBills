@@ -1,5 +1,7 @@
 # UtahBills authoritative task backlog
 
+**December 8 Phase 7B.2 — review only:** conversion-state fixtures and four-digit search correction are isolated from session-scoped loading. Original PR #56 checkpoint and immutable packages remain preserved. Full accepted/unpublished exact-head validation is required; no merge, scheduled recovery, production/indexing approval or deployment is implied. [Architecture, audit, measurements and remaining gates](PHASE7B2_CONVERSION_AND_SCALABILITY.md).
+
 **December 7 Phase 7B.1 — review pending:** A later genuine schedule 47968196627 acquired 66 measures / 258 requests / 58 conversions / 105 Calendar / 29 verified texts, then the synthetic 1,000-request payload guard blocked publication. A bounded lossless v2 dictionary-order correction preserves the 250,000-byte limit. Full-session synthetic capacity still fails and requires architecture review; unpadded four-digit-number search and existing Calendar intermittency remain open. No data promotion or Cloudflare action. [Diagnosis, measurements, preservation and recovery gates](PHASE7B1_PAYLOAD_SCALABILITY.md).
 
 ## UTAH BILLS 7 Phase 7A — current outstanding assignments

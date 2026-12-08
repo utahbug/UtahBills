@@ -10,7 +10,7 @@ const browser=await chromium.launch(process.env.CI?{headless:true}:{channel:'mse
 try{for(const width of [320,1280]){
  const page=await browser.newPage({viewport:{width,height:900}});
  await page.addInitScript(()=>Object.defineProperty(navigator,'clipboard',{value:{writeText:async text=>{window.copied=text}}}));
- await page.route('**/data/catalog-index-v2.json',r=>r.fulfill({json:data}));
+ await page.route('**/data/catalog-bootstrap.json',r=>r.fulfill({json:data}));
  const session={count:events.length,undated:0,pages:[{file:'2027-0.json',count:events.length,first:'2026-10-23',last:'2026-10-01'}],checkedAt:data.requestCheckedAt};
  await page.route('**/data/activity/index.json',r=>r.fulfill({json:{schemaVersion:2,requestPublication:coverage,sessions:{2027:session,2026:{...session,count:0,pages:[]}}}}));
  await page.route('**/data/activity/2027-0.json',r=>r.fulfill({json:events}));
@@ -33,7 +33,7 @@ try{for(const width of [320,1280]){
  for(const mode of ['normal','text','zoom']){if(mode==='text')await page.evaluate(()=>document.documentElement.style.fontSize='200%');if(mode==='zoom')await page.evaluate(()=>{document.documentElement.style.fontSize='';document.documentElement.style.zoom='2'});assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);await page.evaluate(axe);assert.deepEqual((await page.evaluate(()=>axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa','wcag22aa']}}))).violations.map(v=>v.id),[])}
  if(width===320){
   const pending=structuredClone(data);pending.sourceObservedRequests2027[0].pendingCatalogReconciliation=true;
-  await page.route('**/data/catalog-index-v2.json',r=>r.fulfill({json:pending}));
+  await page.route('**/data/catalog-bootstrap.json',r=>r.fulfill({json:pending}));
   await page.goto(base+'?pending#request/'+pending.sourceObservedRequests2027[0].trackingID);await page.locator('.request-heading').waitFor();
   await page.locator('.source-discrepancy-details summary').click();assert.match(await page.locator('main').innerText(),/later matching status row is present, but the record is still awaiting catalog reconciliation/);
  }

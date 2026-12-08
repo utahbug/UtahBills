@@ -1,0 +1,555 @@
+{
+  "snapshot": "Unpublished December 7 acquisition, not a live December 8 source check",
+  "sha256Checks": "All cited listing/detail sources and verified text bytes checked against preserved replay",
+  "records": [
+    {
+      "bill": "HB0038",
+      "trackingID": "KHOVXANWUW",
+      "listingStatus": "Bill Numbered but not Distributed",
+      "lastAction": "Bill Numbered but not Distributed",
+      "lastActionDate": "12/7/2026",
+      "history": [
+        {
+          "description": "Bill Numbered but not Distributed",
+          "owner": "Legislative Research and General Counsel",
+          "actionDate": "2026-12-07 13:04:56.207",
+          "actionClass": "L",
+          "voteID": "",
+          "voiceVote": "",
+          "voteHouse": "",
+          "voteStr": "",
+          "actionCode": "LNUMBER",
+          "parm1": "",
+          "parm2": ""
+        },
+        {
+          "description": "Numbered Bill Publicly Distributed",
+          "owner": "Legislative Research and General Counsel",
+          "actionDate": "2026-12-07 13:04:56.207",
+          "actionClass": "L",
+          "voteID": "",
+          "voiceVote": "",
+          "voteHouse": "",
+          "voteStr": "",
+          "actionCode": "LLFA",
+          "parm1": "",
+          "parm2": ""
+        },
+        {
+          "description": "LFA/ bill assigned to staff for fiscal analysis for HB0038",
+          "owner": "Legislative Fiscal Analyst",
+          "actionDate": "2026-12-07 13:04:57.903",
+          "actionClass": "F",
+          "voteID": "",
+          "voiceVote": "",
+          "voteHouse": "",
+          "voteStr": "",
+          "actionCode": "LFA1",
+          "parm1": "",
+          "parm2": ""
+        },
+        {
+          "description": "LFA/ bill sent to agencies for fiscal input for HB0038",
+          "owner": "Legislative Fiscal Agency",
+          "actionDate": "2026-12-07 13:04:57.903",
+          "actionClass": "F",
+          "voteID": "",
+          "voiceVote": "",
+          "voteHouse": "",
+          "voteStr": "",
+          "actionCode": "LFA2",
+          "parm1": "",
+          "parm2": ""
+        }
+      ],
+      "source": {
+        "url": "https://le.utah.gov/data/2027GS/HB0038.json",
+        "path": "data/catalog-raw/1be2adfafeadf6fcbb7e365851ef3467385f2177cb576bedea7b9360c6f844f0.json",
+        "sha256": "1be2adfafeadf6fcbb7e365851ef3467385f2177cb576bedea7b9360c6f844f0",
+        "retrievedAt": "2026-12-08T02:07:42.751597+00:00",
+        "updatetime": "2026-12-07 13:04:56.21",
+        "lastActionTime": "2026-12-07 13:04:56.207"
+      },
+      "listingSource": {
+        "url": "https://le.utah.gov/bills/billSearch.jsp?sess=2027GS&disp=all&sub=all",
+        "path": "data/catalog-raw/39a3af98ace43da74973648d170bef3051b0a55d7f29a13bdf2dff2e8277175d.txt",
+        "sha256": "39a3af98ace43da74973648d170bef3051b0a55d7f29a13bdf2dff2e8277175d",
+        "retrievedAt": "2026-12-08T02:07:36.462441+00:00"
+      },
+      "text": {
+        "bill": "HB0038",
+        "version": "HB0038",
+        "status": "verified",
+        "verified": {
+          "path": "data/text-2027-raw/9994bbb66db1ad0bfe7f895490be001d5bc7fb50c5fc5e5b30cdda4e6c6b71f9.xml",
+          "sha256": "9994bbb66db1ad0bfe7f895490be001d5bc7fb50c5fc5e5b30cdda4e6c6b71f9",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0038.xml",
+          "retrievedAt": "2026-12-08T02:08:24.859284+00:00",
+          "session": "2027GS",
+          "bill": "HB0038",
+          "version": "HB0038",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0038.json",
+            "path": "data/catalog-raw/1be2adfafeadf6fcbb7e365851ef3467385f2177cb576bedea7b9360c6f844f0.json",
+            "sha256": "1be2adfafeadf6fcbb7e365851ef3467385f2177cb576bedea7b9360c6f844f0",
+            "retrievedAt": "2026-12-08T02:07:42.751597+00:00",
+            "updatetime": "2026-12-07 13:04:56.21",
+            "lastActionTime": "2026-12-07 13:04:56.207"
+          }
+        }
+      },
+      "qualification": "Numbering verified; listing/top-level action and public-distribution history disagree. Preserve all dated observations. Text availability is separate from distribution and legislative passage.",
+      "indexingRecommendation": "Keep existing production eligibility rejection pending separately approved reconciliation; no authorization to publish or relax audit."
+    },
+    {
+      "bill": "HB0040",
+      "trackingID": "KBFOJTQTGE",
+      "listingStatus": "Bill Numbered but not Distributed",
+      "lastAction": "Bill Numbered but not Distributed",
+      "lastActionDate": "12/7/2026",
+      "history": [
+        {
+          "description": "Bill Numbered but not Distributed",
+          "owner": "Legislative Research and General Counsel",
+          "actionDate": "2026-12-07 13:21:16.240",
+          "actionClass": "L",
+          "voteID": "",
+          "voiceVote": "",
+          "voteHouse": "",
+          "voteStr": "",
+          "actionCode": "LNUMBER",
+          "parm1": "",
+          "parm2": ""
+        },
+        {
+          "description": "Numbered Bill Publicly Distributed",
+          "owner": "Legislative Research and General Counsel",
+          "actionDate": "2026-12-07 13:21:16.240",
+          "actionClass": "L",
+          "voteID": "",
+          "voiceVote": "",
+          "voteHouse": "",
+          "voteStr": "",
+          "actionCode": "LLFA",
+          "parm1": "",
+          "parm2": ""
+        },
+        {
+          "description": "LFA/ bill assigned to staff for fiscal analysis for HB0040",
+          "owner": "Legislative Fiscal Analyst",
+          "actionDate": "2026-12-07 13:21:18.290",
+          "actionClass": "F",
+          "voteID": "",
+          "voiceVote": "",
+          "voteHouse": "",
+          "voteStr": "",
+          "actionCode": "LFA1",
+          "parm1": "",
+          "parm2": ""
+        },
+        {
+          "description": "LFA/ bill sent to agencies for fiscal input for HB0040",
+          "owner": "Legislative Fiscal Agency",
+          "actionDate": "2026-12-07 13:21:18.290",
+          "actionClass": "F",
+          "voteID": "",
+          "voiceVote": "",
+          "voteHouse": "",
+          "voteStr": "",
+          "actionCode": "LFA2",
+          "parm1": "",
+          "parm2": ""
+        }
+      ],
+      "source": {
+        "url": "https://le.utah.gov/data/2027GS/HB0040.json",
+        "path": "data/catalog-raw/cb193ea1ec61fd3f865de59875f5f51ff86ca3053b82fe7d15ef3df5a4ae5956.json",
+        "sha256": "cb193ea1ec61fd3f865de59875f5f51ff86ca3053b82fe7d15ef3df5a4ae5956",
+        "retrievedAt": "2026-12-08T02:07:43.535293+00:00",
+        "updatetime": "2026-12-07 13:21:16.243",
+        "lastActionTime": "2026-12-07 13:21:16.24"
+      },
+      "listingSource": {
+        "url": "https://le.utah.gov/bills/billSearch.jsp?sess=2027GS&disp=all&sub=all",
+        "path": "data/catalog-raw/39a3af98ace43da74973648d170bef3051b0a55d7f29a13bdf2dff2e8277175d.txt",
+        "sha256": "39a3af98ace43da74973648d170bef3051b0a55d7f29a13bdf2dff2e8277175d",
+        "retrievedAt": "2026-12-08T02:07:36.462441+00:00"
+      },
+      "text": {
+        "bill": "HB0040",
+        "version": "HB0040",
+        "status": "verified",
+        "verified": {
+          "path": "data/text-2027-raw/1ef59d9b5a572a80d58924958c6b0e8d6268a1b62fc0671e84f5b44bc6802969.xml",
+          "sha256": "1ef59d9b5a572a80d58924958c6b0e8d6268a1b62fc0671e84f5b44bc6802969",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0040.xml",
+          "retrievedAt": "2026-12-08T02:08:24.859284+00:00",
+          "session": "2027GS",
+          "bill": "HB0040",
+          "version": "HB0040",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0040.json",
+            "path": "data/catalog-raw/cb193ea1ec61fd3f865de59875f5f51ff86ca3053b82fe7d15ef3df5a4ae5956.json",
+            "sha256": "cb193ea1ec61fd3f865de59875f5f51ff86ca3053b82fe7d15ef3df5a4ae5956",
+            "retrievedAt": "2026-12-08T02:07:43.535293+00:00",
+            "updatetime": "2026-12-07 13:21:16.243",
+            "lastActionTime": "2026-12-07 13:21:16.24"
+          }
+        }
+      },
+      "qualification": "Numbering verified; listing/top-level action and public-distribution history disagree. Preserve all dated observations. Text availability is separate from distribution and legislative passage.",
+      "indexingRecommendation": "Keep existing production eligibility rejection pending separately approved reconciliation; no authorization to publish or relax audit."
+    },
+    {
+      "bill": "HB0042",
+      "trackingID": "FBOVWXNYJC",
+      "listingStatus": "Bill Numbered but not Distributed",
+      "lastAction": "Bill Numbered but not Distributed",
+      "lastActionDate": "12/7/2026",
+      "history": [
+        {
+          "description": "Bill Numbered but not Distributed",
+          "owner": "Legislative Research and General Counsel",
+          "actionDate": "2026-12-07 14:11:29.487",
+          "actionClass": "L",
+          "voteID": "",
+          "voiceVote": "",
+          "voteHouse": "",
+          "voteStr": "",
+          "actionCode": "LNUMBER",
+          "parm1": "",
+          "parm2": ""
+        },
+        {
+          "description": "Numbered Bill Publicly Distributed",
+          "owner": "Legislative Research and General Counsel",
+          "actionDate": "2026-12-07 14:11:29.487",
+          "actionClass": "L",
+          "voteID": "",
+          "voiceVote": "",
+          "voteHouse": "",
+          "voteStr": "",
+          "actionCode": "LLFA",
+          "parm1": "",
+          "parm2": ""
+        },
+        {
+          "description": "LFA/ bill assigned to staff for fiscal analysis for HB0042",
+          "owner": "Legislative Fiscal Analyst",
+          "actionDate": "2026-12-07 14:11:30.280",
+          "actionClass": "F",
+          "voteID": "",
+          "voiceVote": "",
+          "voteHouse": "",
+          "voteStr": "",
+          "actionCode": "LFA1",
+          "parm1": "",
+          "parm2": ""
+        },
+        {
+          "description": "LFA/ bill sent to agencies for fiscal input for HB0042",
+          "owner": "Legislative Fiscal Agency",
+          "actionDate": "2026-12-07 14:11:30.280",
+          "actionClass": "F",
+          "voteID": "",
+          "voiceVote": "",
+          "voteHouse": "",
+          "voteStr": "",
+          "actionCode": "LFA2",
+          "parm1": "",
+          "parm2": ""
+        }
+      ],
+      "source": {
+        "url": "https://le.utah.gov/data/2027GS/HB0042.json",
+        "path": "data/catalog-raw/f8a1fe76704ffcbc202c5b8300e264bad965b4a0602070884ce8d22834cb8a97.json",
+        "sha256": "f8a1fe76704ffcbc202c5b8300e264bad965b4a0602070884ce8d22834cb8a97",
+        "retrievedAt": "2026-12-08T02:07:44.317942+00:00",
+        "updatetime": "2026-12-07 14:11:29.49",
+        "lastActionTime": "2026-12-07 14:11:29.487"
+      },
+      "listingSource": {
+        "url": "https://le.utah.gov/bills/billSearch.jsp?sess=2027GS&disp=all&sub=all",
+        "path": "data/catalog-raw/39a3af98ace43da74973648d170bef3051b0a55d7f29a13bdf2dff2e8277175d.txt",
+        "sha256": "39a3af98ace43da74973648d170bef3051b0a55d7f29a13bdf2dff2e8277175d",
+        "retrievedAt": "2026-12-08T02:07:36.462441+00:00"
+      },
+      "text": {
+        "bill": "HB0042",
+        "version": "HB0042",
+        "status": "verified",
+        "verified": {
+          "path": "data/text-2027-raw/e3eb6e46b4021b3e299df30d226081773df2fb862f9b1f15a4a1f85caec4e0f2.xml",
+          "sha256": "e3eb6e46b4021b3e299df30d226081773df2fb862f9b1f15a4a1f85caec4e0f2",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0042.xml",
+          "retrievedAt": "2026-12-08T02:08:24.859284+00:00",
+          "session": "2027GS",
+          "bill": "HB0042",
+          "version": "HB0042",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0042.json",
+            "path": "data/catalog-raw/f8a1fe76704ffcbc202c5b8300e264bad965b4a0602070884ce8d22834cb8a97.json",
+            "sha256": "f8a1fe76704ffcbc202c5b8300e264bad965b4a0602070884ce8d22834cb8a97",
+            "retrievedAt": "2026-12-08T02:07:44.317942+00:00",
+            "updatetime": "2026-12-07 14:11:29.49",
+            "lastActionTime": "2026-12-07 14:11:29.487"
+          }
+        }
+      },
+      "qualification": "Numbering verified; listing/top-level action and public-distribution history disagree. Preserve all dated observations. Text availability is separate from distribution and legislative passage.",
+      "indexingRecommendation": "Keep existing production eligibility rejection pending separately approved reconciliation; no authorization to publish or relax audit."
+    },
+    {
+      "bill": "HB0048",
+      "trackingID": "VYQQDPXGUY",
+      "listingStatus": "Bill Numbered but not Distributed",
+      "lastAction": "Bill Numbered but not Distributed",
+      "lastActionDate": "12/7/2026",
+      "history": [
+        {
+          "description": "Bill Numbered but not Distributed",
+          "owner": "Legislative Research and General Counsel",
+          "actionDate": "2026-12-07 16:46:21.920",
+          "actionClass": "L",
+          "voteID": "",
+          "voiceVote": "",
+          "voteHouse": "",
+          "voteStr": "",
+          "actionCode": "LNUMBER",
+          "parm1": "",
+          "parm2": ""
+        },
+        {
+          "description": "Numbered Bill Publicly Distributed",
+          "owner": "Legislative Research and General Counsel",
+          "actionDate": "2026-12-07 16:46:21.920",
+          "actionClass": "L",
+          "voteID": "",
+          "voiceVote": "",
+          "voteHouse": "",
+          "voteStr": "",
+          "actionCode": "LLFA",
+          "parm1": "",
+          "parm2": ""
+        },
+        {
+          "description": "LFA/ bill assigned to staff for fiscal analysis for HB0048",
+          "owner": "Legislative Fiscal Analyst",
+          "actionDate": "2026-12-07 16:46:24.177",
+          "actionClass": "F",
+          "voteID": "",
+          "voiceVote": "",
+          "voteHouse": "",
+          "voteStr": "",
+          "actionCode": "LFA1",
+          "parm1": "",
+          "parm2": ""
+        },
+        {
+          "description": "LFA/ bill sent to agencies for fiscal input for HB0048",
+          "owner": "Legislative Fiscal Agency",
+          "actionDate": "2026-12-07 16:46:24.177",
+          "actionClass": "F",
+          "voteID": "",
+          "voiceVote": "",
+          "voteHouse": "",
+          "voteStr": "",
+          "actionCode": "LFA2",
+          "parm1": "",
+          "parm2": ""
+        }
+      ],
+      "source": {
+        "url": "https://le.utah.gov/data/2027GS/HB0048.json",
+        "path": "data/catalog-raw/7ffcccf09e1e2f1c2b0a5ed6fd38bf7ac7df426cfd9357902af02bca5b8681a0.json",
+        "sha256": "7ffcccf09e1e2f1c2b0a5ed6fd38bf7ac7df426cfd9357902af02bca5b8681a0",
+        "retrievedAt": "2026-12-08T02:07:46.674101+00:00",
+        "updatetime": "2026-12-07 16:46:21.923",
+        "lastActionTime": "2026-12-07 16:46:21.92"
+      },
+      "listingSource": {
+        "url": "https://le.utah.gov/bills/billSearch.jsp?sess=2027GS&disp=all&sub=all",
+        "path": "data/catalog-raw/39a3af98ace43da74973648d170bef3051b0a55d7f29a13bdf2dff2e8277175d.txt",
+        "sha256": "39a3af98ace43da74973648d170bef3051b0a55d7f29a13bdf2dff2e8277175d",
+        "retrievedAt": "2026-12-08T02:07:36.462441+00:00"
+      },
+      "text": {
+        "bill": "HB0048",
+        "version": "HB0048",
+        "status": "deferred",
+        "verified": null
+      },
+      "qualification": "Numbering verified; listing/top-level action and public-distribution history disagree. Preserve all dated observations. Text availability is separate from distribution and legislative passage.",
+      "indexingRecommendation": "Keep existing production eligibility rejection pending separately approved reconciliation; no authorization to publish or relax audit."
+    },
+    {
+      "bill": "SB0031",
+      "trackingID": "OCNBFSIKLV",
+      "listingStatus": "Bill Numbered but not Distributed",
+      "lastAction": "Bill Numbered but not Distributed",
+      "lastActionDate": "12/7/2026",
+      "history": [
+        {
+          "description": "Bill Numbered but not Distributed",
+          "owner": "Legislative Research and General Counsel",
+          "actionDate": "2026-12-07 12:07:57.667",
+          "actionClass": "L",
+          "voteID": "",
+          "voiceVote": "",
+          "voteHouse": "",
+          "voteStr": "",
+          "actionCode": "LNUMBER",
+          "parm1": "",
+          "parm2": ""
+        },
+        {
+          "description": "Numbered Bill Publicly Distributed",
+          "owner": "Legislative Research and General Counsel",
+          "actionDate": "2026-12-07 12:07:57.667",
+          "actionClass": "L",
+          "voteID": "",
+          "voiceVote": "",
+          "voteHouse": "",
+          "voteStr": "",
+          "actionCode": "LLFA",
+          "parm1": "",
+          "parm2": ""
+        },
+        {
+          "description": "LFA/ bill assigned to staff for fiscal analysis for SB0031",
+          "owner": "Legislative Fiscal Analyst",
+          "actionDate": "2026-12-07 12:08:03.110",
+          "actionClass": "F",
+          "voteID": "",
+          "voiceVote": "",
+          "voteHouse": "",
+          "voteStr": "",
+          "actionCode": "LFA1",
+          "parm1": "",
+          "parm2": ""
+        },
+        {
+          "description": "LFA/ bill sent to agencies for fiscal input for SB0031",
+          "owner": "Legislative Fiscal Agency",
+          "actionDate": "2026-12-07 12:08:03.110",
+          "actionClass": "F",
+          "voteID": "",
+          "voiceVote": "",
+          "voteHouse": "",
+          "voteStr": "",
+          "actionCode": "LFA2",
+          "parm1": "",
+          "parm2": ""
+        }
+      ],
+      "source": {
+        "url": "https://le.utah.gov/data/2027GS/SB0031.json",
+        "path": "data/catalog-raw/200e6ebd81ae407d6844e81d82058ca7749d7f1e2353e9bcf1843a3809dd0d2c.json",
+        "sha256": "200e6ebd81ae407d6844e81d82058ca7749d7f1e2353e9bcf1843a3809dd0d2c",
+        "retrievedAt": "2026-12-08T02:07:49.215415+00:00",
+        "updatetime": "2026-12-07 12:07:56.967",
+        "lastActionTime": "2026-12-07 12:07:57.667"
+      },
+      "listingSource": {
+        "url": "https://le.utah.gov/bills/billSearch.jsp?sess=2027GS&disp=all&sub=all",
+        "path": "data/catalog-raw/39a3af98ace43da74973648d170bef3051b0a55d7f29a13bdf2dff2e8277175d.txt",
+        "sha256": "39a3af98ace43da74973648d170bef3051b0a55d7f29a13bdf2dff2e8277175d",
+        "retrievedAt": "2026-12-08T02:07:36.462441+00:00"
+      },
+      "text": {
+        "bill": "SB0031",
+        "version": "SB0031",
+        "status": "deferred",
+        "verified": null
+      },
+      "qualification": "Numbering verified; listing/top-level action and public-distribution history disagree. Preserve all dated observations. Text availability is separate from distribution and legislative passage.",
+      "indexingRecommendation": "Keep existing production eligibility rejection pending separately approved reconciliation; no authorization to publish or relax audit."
+    },
+    {
+      "bill": "SB0034",
+      "trackingID": "PRLLJNDFMF",
+      "listingStatus": "Bill Numbered but not Distributed",
+      "lastAction": "Bill Numbered but not Distributed",
+      "lastActionDate": "12/7/2026",
+      "history": [
+        {
+          "description": "Bill Numbered but not Distributed",
+          "owner": "Legislative Research and General Counsel",
+          "actionDate": "2026-12-07 14:16:25.823",
+          "actionClass": "L",
+          "voteID": "",
+          "voiceVote": "",
+          "voteHouse": "",
+          "voteStr": "",
+          "actionCode": "LNUMBER",
+          "parm1": "",
+          "parm2": ""
+        },
+        {
+          "description": "Numbered Bill Publicly Distributed",
+          "owner": "Legislative Research and General Counsel",
+          "actionDate": "2026-12-07 14:16:25.823",
+          "actionClass": "L",
+          "voteID": "",
+          "voiceVote": "",
+          "voteHouse": "",
+          "voteStr": "",
+          "actionCode": "LLFA",
+          "parm1": "",
+          "parm2": ""
+        },
+        {
+          "description": "LFA/ bill assigned to staff for fiscal analysis for SB0034",
+          "owner": "Legislative Fiscal Analyst",
+          "actionDate": "2026-12-07 14:16:28.320",
+          "actionClass": "F",
+          "voteID": "",
+          "voiceVote": "",
+          "voteHouse": "",
+          "voteStr": "",
+          "actionCode": "LFA1",
+          "parm1": "",
+          "parm2": ""
+        },
+        {
+          "description": "LFA/ bill sent to agencies for fiscal input for SB0034",
+          "owner": "Legislative Fiscal Agency",
+          "actionDate": "2026-12-07 14:16:28.320",
+          "actionClass": "F",
+          "voteID": "",
+          "voiceVote": "",
+          "voteHouse": "",
+          "voteStr": "",
+          "actionCode": "LFA2",
+          "parm1": "",
+          "parm2": ""
+        }
+      ],
+      "source": {
+        "url": "https://le.utah.gov/data/2027GS/SB0034.json",
+        "path": "data/catalog-raw/92e259706cca2321b12583ebdf63ac33a48c481cd6cc59da29e7263586a68d5b.json",
+        "sha256": "92e259706cca2321b12583ebdf63ac33a48c481cd6cc59da29e7263586a68d5b",
+        "retrievedAt": "2026-12-08T02:07:50.518796+00:00",
+        "updatetime": "2026-12-07 14:16:25.827",
+        "lastActionTime": "2026-12-07 14:16:25.823"
+      },
+      "listingSource": {
+        "url": "https://le.utah.gov/bills/billSearch.jsp?sess=2027GS&disp=all&sub=all",
+        "path": "data/catalog-raw/39a3af98ace43da74973648d170bef3051b0a55d7f29a13bdf2dff2e8277175d.txt",
+        "sha256": "39a3af98ace43da74973648d170bef3051b0a55d7f29a13bdf2dff2e8277175d",
+        "retrievedAt": "2026-12-08T02:07:36.462441+00:00"
+      },
+      "text": {
+        "bill": "SB0034",
+        "version": "SB0034",
+        "status": "deferred",
+        "verified": null
+      },
+      "qualification": "Numbering verified; listing/top-level action and public-distribution history disagree. Preserve all dated observations. Text availability is separate from distribution and legislative passage.",
+      "indexingRecommendation": "Keep existing production eligibility rejection pending separately approved reconciliation; no authorization to publish or relax audit."
+    }
+  ]
+}
