@@ -4,6 +4,8 @@
 
 **December 7 Phase 7B.1 — review pending:** A later genuine schedule 47968196627 acquired 66 measures / 258 requests / 58 conversions / 105 Calendar / 29 verified texts, then the synthetic 1,000-request payload guard blocked publication. A bounded lossless v2 dictionary-order correction preserves the 250,000-byte limit. Full-session synthetic capacity still fails and requires architecture review; unpadded four-digit-number search and existing Calendar intermittency remain open. No data promotion or Cloudflare action. [Diagnosis, measurements, preservation and recovery gates](PHASE7B1_PAYLOAD_SCALABILITY.md).
 
+**Additional Phase 7B.2 validation finding:** native-anchor navigation intermittency also reproduces in the preserved f18d8a4 WebKit baseline. Keep it separate from Calendar intermittency; no assertion is waived. The saved-record response-collector teardown race has a bounded test-lifecycle correction, with complete-run acceptance still required. [Baseline evidence](evidence/PHASE7B2/navigation-baseline.json).
+
 ## UTAH BILLS 7 Phase 7A — current outstanding assignments
 
 December 7, 2026 reconciliation. This current inventory supersedes contradictory dated status paragraphs below; original task identifiers, evidence and prior decisions remain preserved. It does not reopen completed work or authorize the outstanding implementations. Historical numerical task tallies below are not a count of this operational inventory.
