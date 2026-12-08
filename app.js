@@ -155,7 +155,7 @@ async function route(focus=true){
  else if(hash==='bills')needed.add((history.state?.billListing?.filters?.session||filters.session||'2027').slice(0,4)+'GS');
  else needed.add('2027GS');
  if(!(parts[0]==='archive'||parts[0]==='bill'&&(parts.length<3||parts[1]!=='2027')||parts[0]==='legislator'&&parts[2]==='2026'||parts[0]==='sponsor'&&parts[3]==='2026'))needed.add('@requests');
- if(hash==='activity')needed.clear();
+ if(hash==='activity'||hash==='calendar')needed.clear();
  const labelsOnly=['about','sources'].includes(parts[0])&&sessionCatalog.labelIndexes;if(labelsOnly)needed.clear();if(['about','sources'].includes(parts[0]))for(const key of savedKeys())needed.add(key.startsWith('request:')?'@requests':key.split(':')[1]);
  if([...needed].some(id=>!(labelsOnly?sessionCatalog.hasLabels(id):sessionCatalog.has(id)))){watchBookmarks(null);$('#main').innerHTML='<h1>Loading saved records…</h1><p role="status">Loading the saved records for this view.</p>';
   try{await Promise.all([...needed].map(id=>labelsOnly?sessionCatalog.ensureLabels(id):sessionCatalog.ensure(id)));if(generation!==routeGeneration)return;installCatalog(sessionCatalog.catalog)}catch{if(generation!==routeGeneration)return;$('#main').innerHTML='<h1>Unable to load the saved session</h1><p role="alert">Records could not be loaded. Results and exports are unavailable until loading succeeds. If the saved snapshot has changed, reload the page to check for the updated snapshot.</p><button type="button" id="retry-session">Retry</button>';$('#retry-session').onclick=()=>route(focus);return}
