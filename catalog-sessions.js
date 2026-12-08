@@ -26,5 +26,5 @@ export function createSessionCatalog(wire,fetchResource=fetch){
 
   })();pending.set(id,operation);try{return await operation}finally{pending.delete(id)}
  }
- return {catalog,has:id=>!manifest.parts[id]||loaded.has(id),ensure,sessionIDs:()=>ids,analysisRetrievedAt:manifest.analysisRetrievedAt};
+ return {catalog,has:id=>!manifest.parts[id]||loaded.has(id),ensure,sessionIDs:()=>ids,filterOptions:manifest.filterOptions,analysisRetrievedAt:manifest.analysisRetrievedAt};
 }
