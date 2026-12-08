@@ -13,18 +13,20 @@ export function createSessionCatalog(wire,fetchResource=fetch){
  }
  const positions=ids.filter(id=>id!=='@requests').flatMap(id=>manifest.parts[id].positions);if(new Set(positions).size!==positions.length)throw Error('Duplicate record positions');
 
+ async function readPart(part){const response=await fetchResource('./data/'+part.file);if(!response.ok)throw Error('Saved session unavailable');const bytes=new Uint8Array(await response.arrayBuffer());const hash=[...new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))].map(x=>x.toString(16).padStart(2,'0')).join('');if(bytes.length!==part.bytes||hash!==part.sha256)throw Error('Saved session integrity mismatch');return JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(bytes))}
+ const labelLoaded=new Set(),labelPending=new Map(),titles=new Map();
+ for(const [id,part]of Object.entries(manifest.labels||{}))if(!ids.includes(id)||!Number.isInteger(part.bytes)||part.bytes<0||!Number.isInteger(part.count)||part.count<0||!/^[a-f0-9]{64}$/.test(part.sha256)||part.file!=='catalog-sessions/labels-'+(id==='@requests'?'requests':id)+'-'+part.sha256+'.json')throw Error('Invalid label descriptor');
+ async function ensureLabels(id){if(!manifest.labels?.[id])return ensure(id);if(labelLoaded.has(id)||loaded.has(id))return;if(labelPending.has(id))return labelPending.get(id);const operation=(async()=>{const part=manifest.labels[id],rows=await readPart(part),prefix=id==='@requests'?'request:':'bill:'+id+':';if(!Array.isArray(rows)||rows.length!==part.count||rows.some(r=>!Array.isArray(r)||r.length!==2||typeof r[0]!=='string'||!r[0].startsWith(prefix)||typeof r[1]!=='string')||new Set(rows.map(r=>r[0])).size!==rows.length)throw Error('Invalid saved labels');for(const [key,title]of rows)titles.set(key,{shortTitle:title});labelLoaded.add(id)})();labelPending.set(id,operation);try{await operation}finally{labelPending.delete(id)}}
  const records=new Map();
  async function ensure(id){
   if(!manifest.parts[id]||loaded.has(id))return catalog;
   if(pending.has(id))return pending.get(id);
-  const operation=(async()=>{const part=manifest.parts[id],response=await fetchResource('./data/'+part.file);if(!response.ok)throw Error('Saved session unavailable');const bytes=new Uint8Array(await response.arrayBuffer());
-   const hash=[...new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))].map(x=>x.toString(16).padStart(2,'0')).join('');if(bytes.length!==part.bytes||hash!==part.sha256)throw Error('Saved session integrity mismatch');
-   const rows=decodeCatalog(JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(bytes)));
+  const operation=(async()=>{const part=manifest.parts[id],rows=decodeCatalog(await readPart(part));
    if(id==='@requests'){if(!rows||Array.isArray(rows)||Object.keys(rows).length!==part.keys.length||part.keys.some(k=>!Array.isArray(rows[k])||rows[k].some(r=>!r.trackingID)||new Set(rows[k].map(r=>r.trackingID)).size!==rows[k].length))throw Error('Invalid request records');Object.assign(catalog,rows)}
    else{if(!Array.isArray(rows)||rows.length!==part.count||rows.some(r=>r.sessionID!==id)||new Set(rows.map(r=>r.billNumber)).size!==rows.length)throw Error('Invalid session records');records.set(id,rows);catalog.measures=[...records].flatMap(([key,items])=>items.map((row,i)=>({row,position:manifest.parts[key].positions[i]}))).sort((a,b)=>a.position-b.position).map(x=>x.row)}
    loaded.add(id);return catalog;
 
   })();pending.set(id,operation);try{return await operation}finally{pending.delete(id)}
  }
- return {catalog,has:id=>!manifest.parts[id]||loaded.has(id),ensure,sessionIDs:()=>ids,filterOptions:manifest.filterOptions,analysisRetrievedAt:manifest.analysisRetrievedAt};
+ return {catalog,ensureLabels,hasLabels:id=>!manifest.parts[id]||loaded.has(id)||labelLoaded.has(id),lookupLabel:key=>titles.get(key),bookmarkAliases:manifest.bookmarkAliases,labelIndexes:!!manifest.labels,has:id=>!manifest.parts[id]||loaded.has(id),ensure,sessionIDs:()=>ids,filterOptions:manifest.filterOptions,analysisRetrievedAt:manifest.analysisRetrievedAt};
 }
