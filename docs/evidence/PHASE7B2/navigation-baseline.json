@@ -1,0 +1,88 @@
+{
+  "baselineCommit": "f18d8a4431bb1eaa8f559613de00141b6a271684",
+  "test": "tests/review-legislator-rows.mjs",
+  "comparison": "Original assertions and timing; read-only event tracing and byte-identical preserved assets/data supplied by request interception. This is a diagnostic, not a full-suite acceptance run.",
+  "environment": {
+    "engine": "Playwright WebKit 1.56.1",
+    "platform": "Windows",
+    "node": "22.12.0",
+    "width": 390,
+    "theme": "dark"
+  },
+  "observedAt": "2026-12-08T17:47:02.630517+00:00",
+  "expectedHash": "#legislator/ABBOTN/2027",
+  "actualHash": "#legislators",
+  "heading": "Legislators",
+  "timeoutMs": 30000,
+  "pageErrors": [],
+  "observedPreventDefaultCalls": [],
+  "hashOrHistoryEventsAfterTap": [],
+  "completedClick": {
+    "href": "#legislator/ABBOTN/2027",
+    "defaultPrevented": false,
+    "targetConnected": true,
+    "hash": "#legislators",
+    "timeSinceNavigationMs": 382
+  },
+  "visualViewport": {
+    "scale": 1,
+    "offsetTop": 0,
+    "scrollY": 0
+  },
+  "bundleHashes": [
+    {
+      "file": "app.js",
+      "sha256": "4063695abdaa78eddf9ce7a1c9b1848995e8b570c3084d0328f405e13b6ff095",
+      "diagnosticMatches": true
+    },
+    {
+      "file": "review-release.js",
+      "sha256": "c72ead911e8bb5bac86a8d72fb4af3bf0e945f776d95276ead80a4081e4a18c1",
+      "diagnosticMatches": true
+    }
+  ],
+  "fixtureHashes": [
+    {
+      "file": "index.html",
+      "sha256": "03a266dfd4225249d6f54cf1cd529a5bf64c788c703368e6c1d5e53ac9bb5b2c",
+      "diagnosticMatches": true
+    },
+    {
+      "file": "review/index.html",
+      "sha256": "9ad4caf127918985f8fc50dacde932f0f4be1daea1b0697ab1e922422ff10a12",
+      "diagnosticMatches": true
+    },
+    {
+      "file": "styles.css",
+      "sha256": "8adbe721a7b202b085c6fd20d70e4623def5f6f269bf76486d977ff56084a757",
+      "diagnosticMatches": true
+    },
+    {
+      "file": "review/review-release.css",
+      "sha256": "8445f4131694a65a17799187d14d221feb423f9d4b7ff7fee9e2bb8f3fa2ad08",
+      "diagnosticMatches": true
+    },
+    {
+      "file": "review/review-party.json",
+      "sha256": "7e47f48c86f83f834fa13bd6902fd3cd607f9b4183943198e1f0ae8f5945e89e",
+      "diagnosticMatches": true
+    },
+    {
+      "file": "data/catalog-index-v2.json",
+      "sha256": "0c3c1e7ba586e1e2bade74fa75fd99e0298b1e491bbadea1eacf7e7710301433",
+      "diagnosticMatches": true
+    },
+    {
+      "file": "data/examples-ui.json",
+      "sha256": "2b3d7b6663e6de8fc104011339e69c78159d3f7d0176527d871bdc0e6f264ed5",
+      "diagnosticMatches": true
+    }
+  ],
+  "conclusion": "The failure class reproduces on the preserved pre-Phase-7B.2 application. Root cause remains unresolved; no mandatory assertion is waived and no merge acceptance is implied.",
+  "localReceipts": [
+    "navigation-f18-full-webkit.log",
+    "navigation-f18-full-webkit.png",
+    "f18-diagnostic-bundle-integrity.json",
+    "f18-diagnostic-fixture-integrity.json"
+  ]
+}

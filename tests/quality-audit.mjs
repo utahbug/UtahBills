@@ -3,7 +3,7 @@ import {openCalendar} from './fixtures/calendar-navigation.mjs';
 import {openArchive} from './fixtures/archive-navigation.mjs';
 import {chromium} from 'playwright';
 import {readFile,writeFile,mkdir} from 'node:fs/promises';
-import {gzipSync} from 'node:zlib';
+import {captureStartup,assertInitialBudget,assertRequiredResources} from './fixtures/payload-budget.mjs';
 import {createHash} from 'node:crypto';
 import assert from 'node:assert/strict';
 const evidence=JSON.parse(await readFile('docs/QUALITY_AUDIT_EVIDENCE.json','utf8'));
@@ -12,11 +12,12 @@ const base=process.env.UTAHBILLS_BASE_URL||'http://127.0.0.1:4173/UtahBills/';
 const browser=await chromium.launch(process.env.CI?{headless:true}:{channel:'msedge',headless:true});
 const page=await browser.newPage({viewport:{width:1280,height:900}}),errors=[],requests=[];page.on('pageerror',e=>errors.push(e.message));page.on('request',r=>requests.push(r.url()));
 const output={environment:'Headless Chromium/Edge; local loopback, no CPU/network throttling; elapsed times are diagnostic, not field performance',routes:[],searchMs:[]};
+const finishStartup=captureStartup(page);
 try{
  const start=performance.now();await page.goto(base+'#bills');await page.locator('.bill-row').first().waitFor();output.initialReadyMs=performance.now()-start;
  output.initialResources=await page.evaluate(()=>performance.getEntriesByType('resource').map(r=>({name:new URL(r.name).pathname,transferSize:r.transferSize,decodedBodySize:r.decodedBodySize,duration:r.duration})));
  assert.ok(!requests.some(u=>/data\/(archive-votes|voting-history|examples)\//.test(u)),'Initial listing does not fetch detail/history payloads');
- const payloads=await Promise.all(['app.js','styles.css','data/catalog-ui.json','data/examples-ui.json'].map(p=>readFile('dist/'+p)));output.initialPayload={rawBytes:payloads.reduce((n,b)=>n+b.length,0),gzipEquivalentBytes:payloads.reduce((n,b)=>n+gzipSync(b).length,0)};
+ const startup=await finishStartup();assertRequiredResources(startup,base);const size=assertInitialBudget(startup,'quality audit cold bills entry');output.initialPayload={rawBytes:size.raw,gzipEquivalentBytes:size.gzip,resources:startup,contract:'All cold entry browser responses, including HTML'};
  await openArchive(page);await billOptions(page);await page.getByLabel('Results per page').selectOption('200');
  for(const q of ['water','tax','school','HB0011','']){output.searchMs.push(await page.locator('#search').evaluate((el,q)=>{const t=performance.now();el.value=q;el.dispatchEvent(new Event('input',{bubbles:true}));return {query:q,ms:performance.now()-t,rows:document.querySelectorAll('.bill-row').length}},q));}
  assert.equal(await page.locator('.bill-row').count(),200);

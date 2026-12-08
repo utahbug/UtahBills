@@ -27,6 +27,6 @@ try{
  }
  await visit('bill/HB0155');await page.locator('.votes-section').getByText(/No verified final-passage/).waitFor();
  // Isolated fixture: verified introduced records change only the initial default.
- await page.route('**/data/catalog-index-v2.json',r=>r.fulfill({json:{...data,measures:[...data.measures,{...data.measures[0],sessionID:'2027GS'}]}}));await visit('bills');assert.equal(await page.locator('#session').inputValue(),'2027');await page.unroute('**/data/catalog-index-v2.json');
+ await page.route('**/data/catalog-bootstrap.json',r=>r.fulfill({json:{...data,measures:[...data.measures,{...data.measures[0],sessionID:'2027GS'}]}}));await visit('bills');assert.equal(await page.locator('#session').inputValue(),'2027');await page.unroute('**/data/catalog-bootstrap.json');
  await page.route('**/data/archive-votes/**',r=>r.fulfill({status:503,body:'Unavailable'}));await visit('bill/HB0002');await page.locator('.votes-section').getByText(/Saved roll calls unavailable/).waitFor();assert.deepEqual(errors,[]);console.log('Batch 2D: votes/profile history, missing records, default/preserved sessions, compact controls, calendar toggle, header geometry, mobile/text/zoom and axe passed.');
 }finally{await browser.close()}

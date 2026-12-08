@@ -5,7 +5,17 @@ export function encodeCatalog(value,version=2){
  const strings=[],schemas=[],stringIDs=new Map(),schemaIDs=new Map();
  const intern=s=>{if(!stringIDs.has(s)){stringIDs.set(s,strings.length);strings.push(s)}return stringIDs.get(s)};
  const pack=v=>{if(typeof v==='string')return version===1?[-2,intern(v)]:-1-intern(v);if(version===2&&typeof v==='number'&&v<0&&Number.isFinite(v))return [-2,v];if(v===null||typeof v==='boolean'||typeof v==='number'&&Number.isFinite(v))return v;if(Array.isArray(v))return [-1,...v.map(pack)];if(v&&typeof v==='object'){const keys=Object.keys(v),signature=JSON.stringify(keys);if(!schemaIDs.has(signature)){schemaIDs.set(signature,schemas.length);schemas.push(keys.map(intern))}return [schemaIDs.get(signature),...keys.map(k=>pack(v[k]))]}throw Error('Unsupported catalog value')};
- const root=pack(value);return {format:'utahbills-catalog/'+version,strings,schemas,root};
+ const root=pack(value),wire={format:'utahbills-catalog/'+version,strings,schemas,root};
+ if(version===1)return wire;
+ // Short references for frequent values; lexical ties group similar source strings.
+ // Only dictionary order changes: the existing v2 decoder and old clients remain valid.
+ const counts=new Array(strings.length).fill(0);
+ const visit=v=>{if(typeof v==='number'&&v<0)counts[-1-v]++;else if(Array.isArray(v)&&v[0]!==-2)for(let i=1;i<v.length;i++)visit(v[i])};
+ visit(root);
+ const ids=strings.map((_,i)=>i).sort((a,b)=>counts[b]-counts[a]||(strings[a]<strings[b]?-1:strings[a]>strings[b]?1:0));
+ const remap=new Array(ids.length);ids.forEach((old,i)=>{remap[old]=i});
+ const rewrite=v=>{if(typeof v==='number'&&v<0)return -1-remap[-1-v];if(Array.isArray(v)&&v[0]!==-2)return [v[0],...v.slice(1).map(rewrite)];return v};
+ return {...wire,strings:ids.map(i=>strings[i]),schemas:schemas.map(keys=>keys.map(i=>remap[i])),root:rewrite(root)};
 }
 export function decodeCatalog(wire){
  // Keep the existing plain JSON catalog contract usable by saved clients and fixtures.

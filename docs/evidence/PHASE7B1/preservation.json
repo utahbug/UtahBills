@@ -1,0 +1,32 @@
+[
+  {
+    "name": "phase7b-dec06-data-310e616",
+    "hash": "70b6aa605be561f858cf1cd8d180bf35db30c93bfe53c02352bed486465b9c56",
+    "approved": false,
+    "files": 9889
+  },
+  {
+    "name": "approved-first-2027-faad3ab-dec05",
+    "hash": "833d9b4ee2975d78c67d3b396c9c85c2d3206a006e99f6f7e43619b6ede441f6",
+    "approved": true,
+    "files": 9829
+  },
+  {
+    "name": "approved-party-header-b08563e-dec02",
+    "hash": "421ac503523e58e389225efbee974733dc5e86e3fdc18f7a0fd8af61ea59f590",
+    "approved": true,
+    "files": 9628
+  },
+  {
+    "name": "docs/UTAH_BILLS_7_CODEX_HANDOFF.md",
+    "sha256": "56e37ad3fbe6b0463f730b2d926c935416af2eaca69f2595c2bc0a52a5e54495"
+  },
+  {
+    "name": "docs/UTAH_BILLS_7_CHATGPT_HANDOFF.md",
+    "sha256": "17b2884c5cedf27b663490852fa0d783dc84533858533627638cc1eb728cc1a5"
+  },
+  {
+    "name": "docs/UTAH_BILLS_7_PHASE7B_CANDIDATE.md",
+    "sha256": "0060c90d4569fcbffb1653d3d49603d9192dec7e201435fc1c3ef66824ce6ba8"
+  }
+]

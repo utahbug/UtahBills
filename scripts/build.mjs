@@ -1,3 +1,4 @@
+import {splitCatalog} from './catalog-sessions.mjs';
 import {encodeCatalog,decodeCatalog} from '../catalog-transport.js';
 import assert from 'node:assert/strict';
 import {execFileSync} from 'node:child_process';
@@ -33,6 +34,9 @@ for(const version of [1,2]){const wire=encodeCatalog(catalog,version);
  assert.deepEqual(decodeCatalog(JSON.parse(JSON.stringify(wire))),catalog,'Catalog transport must preserve every field');
  await writeFile('dist/data/catalog-index'+(version===2?'-v2':'')+'.json',JSON.stringify(wire));
 }
+const sessions=splitCatalog(catalog);await mkdir('dist/data/catalog-sessions',{recursive:true});
+await writeFile('dist/data/catalog-bootstrap.json',JSON.stringify(sessions.bootstrap));
+for(const [name,bytes]of sessions.files)await writeFile('dist/data/'+name,bytes);
 await cp('assets','dist/assets',{recursive:true});
 await copyFile('node_modules/lucide/LICENSE','dist/LUCIDE-LICENSE.txt');
 console.log('Built static site in dist; all assets use relative URLs.');

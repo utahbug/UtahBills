@@ -1,0 +1,347 @@
+{
+  "scope": "Fresh isolated local browser/context for each cold route; uncompressed HTTP bodies and offline per-resource gzip equivalent, excluding protocol overhead. Static unpublished replay; no official-source acquisition. Separate warm-navigation test verifies reuse.",
+  "results": [
+    {
+      "browser": "chromium",
+      "phases": [
+        {
+          "route": "#bills/2027",
+          "requests": [
+            {
+              "path": "",
+              "status": 200,
+              "rawBodyBytes": 3280,
+              "gzipEquivalent": 1527
+            },
+            {
+              "path": "styles.css",
+              "status": 200,
+              "rawBodyBytes": 92757,
+              "gzipEquivalent": 16979
+            },
+            {
+              "path": "app.js",
+              "status": 200,
+              "rawBodyBytes": 180955,
+              "gzipEquivalent": 58233
+            },
+            {
+              "path": "data/examples-ui.json",
+              "status": 200,
+              "rawBodyBytes": 2052,
+              "gzipEquivalent": 951
+            },
+            {
+              "path": "data/catalog-index-v2.json",
+              "status": 200,
+              "rawBodyBytes": 663954,
+              "gzipEquivalent": 140778
+            }
+          ],
+          "totalBodyBytes": 942998,
+          "gzipEquivalent": 218468
+        },
+        {
+          "route": "#calendar",
+          "requests": [
+            {
+              "path": "",
+              "status": 200,
+              "rawBodyBytes": 3280,
+              "gzipEquivalent": 1527
+            },
+            {
+              "path": "styles.css",
+              "status": 200,
+              "rawBodyBytes": 92757,
+              "gzipEquivalent": 16979
+            },
+            {
+              "path": "app.js",
+              "status": 200,
+              "rawBodyBytes": 180955,
+              "gzipEquivalent": 58233
+            },
+            {
+              "path": "data/examples-ui.json",
+              "status": 200,
+              "rawBodyBytes": 2052,
+              "gzipEquivalent": 951
+            },
+            {
+              "path": "data/catalog-index-v2.json",
+              "status": 200,
+              "rawBodyBytes": 663954,
+              "gzipEquivalent": 140778
+            },
+            {
+              "path": "data/calendar-ui.json",
+              "status": 200,
+              "rawBodyBytes": 73652,
+              "gzipEquivalent": 9206
+            }
+          ],
+          "totalBodyBytes": 1016650,
+          "gzipEquivalent": 227674
+        },
+        {
+          "route": "#activity",
+          "requests": [
+            {
+              "path": "",
+              "status": 200,
+              "rawBodyBytes": 3280,
+              "gzipEquivalent": 1527
+            },
+            {
+              "path": "styles.css",
+              "status": 200,
+              "rawBodyBytes": 92757,
+              "gzipEquivalent": 16979
+            },
+            {
+              "path": "app.js",
+              "status": 200,
+              "rawBodyBytes": 180955,
+              "gzipEquivalent": 58233
+            },
+            {
+              "path": "data/examples-ui.json",
+              "status": 200,
+              "rawBodyBytes": 2052,
+              "gzipEquivalent": 951
+            },
+            {
+              "path": "data/catalog-index-v2.json",
+              "status": 200,
+              "rawBodyBytes": 663954,
+              "gzipEquivalent": 140778
+            },
+            {
+              "path": "data/activity/index.json",
+              "status": 200,
+              "rawBodyBytes": 102541,
+              "gzipEquivalent": 6660
+            },
+            {
+              "path": "data/activity/2027-0.json",
+              "status": 200,
+              "rawBodyBytes": 97368,
+              "gzipEquivalent": 11444
+            }
+          ],
+          "totalBodyBytes": 1142907,
+          "gzipEquivalent": 236572
+        },
+        {
+          "route": "#archive/2026",
+          "requests": [
+            {
+              "path": "",
+              "status": 200,
+              "rawBodyBytes": 3280,
+              "gzipEquivalent": 1527
+            },
+            {
+              "path": "styles.css",
+              "status": 200,
+              "rawBodyBytes": 92757,
+              "gzipEquivalent": 16979
+            },
+            {
+              "path": "app.js",
+              "status": 200,
+              "rawBodyBytes": 180955,
+              "gzipEquivalent": 58233
+            },
+            {
+              "path": "data/examples-ui.json",
+              "status": 200,
+              "rawBodyBytes": 2052,
+              "gzipEquivalent": 951
+            },
+            {
+              "path": "data/catalog-index-v2.json",
+              "status": 200,
+              "rawBodyBytes": 663954,
+              "gzipEquivalent": 140778
+            }
+          ],
+          "totalBodyBytes": 942998,
+          "gzipEquivalent": 218468
+        }
+      ]
+    },
+    {
+      "browser": "webkit",
+      "phases": [
+        {
+          "route": "#bills/2027",
+          "requests": [
+            {
+              "path": "",
+              "status": 200,
+              "rawBodyBytes": 3280,
+              "gzipEquivalent": 1527
+            },
+            {
+              "path": "styles.css",
+              "status": 200,
+              "rawBodyBytes": 92757,
+              "gzipEquivalent": 16979
+            },
+            {
+              "path": "app.js",
+              "status": 200,
+              "rawBodyBytes": 180955,
+              "gzipEquivalent": 58233
+            },
+            {
+              "path": "data/examples-ui.json",
+              "status": 200,
+              "rawBodyBytes": 2052,
+              "gzipEquivalent": 951
+            },
+            {
+              "path": "data/catalog-index-v2.json",
+              "status": 200,
+              "rawBodyBytes": 663954,
+              "gzipEquivalent": 140778
+            }
+          ],
+          "totalBodyBytes": 942998,
+          "gzipEquivalent": 218468
+        },
+        {
+          "route": "#calendar",
+          "requests": [
+            {
+              "path": "",
+              "status": 200,
+              "rawBodyBytes": 3280,
+              "gzipEquivalent": 1527
+            },
+            {
+              "path": "styles.css",
+              "status": 200,
+              "rawBodyBytes": 92757,
+              "gzipEquivalent": 16979
+            },
+            {
+              "path": "app.js",
+              "status": 200,
+              "rawBodyBytes": 180955,
+              "gzipEquivalent": 58233
+            },
+            {
+              "path": "data/examples-ui.json",
+              "status": 200,
+              "rawBodyBytes": 2052,
+              "gzipEquivalent": 951
+            },
+            {
+              "path": "data/catalog-index-v2.json",
+              "status": 200,
+              "rawBodyBytes": 663954,
+              "gzipEquivalent": 140778
+            },
+            {
+              "path": "data/calendar-ui.json",
+              "status": 200,
+              "rawBodyBytes": 73652,
+              "gzipEquivalent": 9206
+            }
+          ],
+          "totalBodyBytes": 1016650,
+          "gzipEquivalent": 227674
+        },
+        {
+          "route": "#activity",
+          "requests": [
+            {
+              "path": "",
+              "status": 200,
+              "rawBodyBytes": 3280,
+              "gzipEquivalent": 1527
+            },
+            {
+              "path": "styles.css",
+              "status": 200,
+              "rawBodyBytes": 92757,
+              "gzipEquivalent": 16979
+            },
+            {
+              "path": "app.js",
+              "status": 200,
+              "rawBodyBytes": 180955,
+              "gzipEquivalent": 58233
+            },
+            {
+              "path": "data/examples-ui.json",
+              "status": 200,
+              "rawBodyBytes": 2052,
+              "gzipEquivalent": 951
+            },
+            {
+              "path": "data/catalog-index-v2.json",
+              "status": 200,
+              "rawBodyBytes": 663954,
+              "gzipEquivalent": 140778
+            },
+            {
+              "path": "data/activity/index.json",
+              "status": 200,
+              "rawBodyBytes": 102541,
+              "gzipEquivalent": 6660
+            },
+            {
+              "path": "data/activity/2027-0.json",
+              "status": 200,
+              "rawBodyBytes": 97368,
+              "gzipEquivalent": 11444
+            }
+          ],
+          "totalBodyBytes": 1142907,
+          "gzipEquivalent": 236572
+        },
+        {
+          "route": "#archive/2026",
+          "requests": [
+            {
+              "path": "",
+              "status": 200,
+              "rawBodyBytes": 3280,
+              "gzipEquivalent": 1527
+            },
+            {
+              "path": "styles.css",
+              "status": 200,
+              "rawBodyBytes": 92757,
+              "gzipEquivalent": 16979
+            },
+            {
+              "path": "app.js",
+              "status": 200,
+              "rawBodyBytes": 180955,
+              "gzipEquivalent": 58233
+            },
+            {
+              "path": "data/examples-ui.json",
+              "status": 200,
+              "rawBodyBytes": 2052,
+              "gzipEquivalent": 951
+            },
+            {
+              "path": "data/catalog-index-v2.json",
+              "status": 200,
+              "rawBodyBytes": 663954,
+              "gzipEquivalent": 140778
+            }
+          ],
+          "totalBodyBytes": 942998,
+          "gzipEquivalent": 218468
+        }
+      ]
+    }
+  ]
+}

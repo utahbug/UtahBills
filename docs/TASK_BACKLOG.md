@@ -1,5 +1,15 @@
 # UtahBills authoritative task backlog
 
+**December 8 Phase 7B.3 — publication contract migration, review only:** Phase 7B.2 technical validation is accepted at 19d519b (complete accepted CI and unpublished replay passed). Owner authorized actual required cold-entry accounting with unchanged initial limits, complete legacy compatibility and separate finite legacy monitoring. Frozen Cloudflare safeguards remain unchanged. PR #57 continues; PR #56 is already its ancestor. Full final-head validation and explicit merge authorization remain gates. [Contract, exact assertion changes, negative enforcement and merge procedure](PHASE7B3_PUBLICATION_BUDGET.md).
+
+**December 8 Phase 7B.2 — review only:** conversion-state fixtures and four-digit search correction are isolated from session-scoped loading. Original PR #56 checkpoint and immutable packages remain preserved. Full accepted/unpublished exact-head validation is required; no merge, scheduled recovery, production/indexing approval or deployment is implied. [Architecture, audit, measurements and remaining gates](PHASE7B2_CONVERSION_AND_SCALABILITY.md).
+
+**December 7 Phase 7B.1 — review pending:** A later genuine schedule 47968196627 acquired 66 measures / 258 requests / 58 conversions / 105 Calendar / 29 verified texts, then the synthetic 1,000-request payload guard blocked publication. A bounded lossless v2 dictionary-order correction preserves the 250,000-byte limit. Full-session synthetic capacity still fails and requires architecture review; unpadded four-digit-number search and existing Calendar intermittency remain open. No data promotion or Cloudflare action. [Diagnosis, measurements, preservation and recovery gates](PHASE7B1_PAYLOAD_SCALABILITY.md).
+
+**Additional Phase 7B.2 validation finding:** native-anchor navigation intermittency also reproduces in the preserved f18d8a4 WebKit baseline. Keep it separate from Calendar intermittency; no assertion is waived. The saved-record response-collector teardown race has a bounded test-lifecycle correction, with complete-run acceptance still required. [Baseline evidence](evidence/PHASE7B2/navigation-baseline.json).
+
+**Phase 7B.2 architecture acceptance boundary — TEST-002 / RELEASE-002:** session-runtime growth checks fit the unchanged initial limits, but retained whole-catalog publication guards still reject larger synthetic full sessions (500-current comparator: 273815 gzip-equivalent bytes). Keep those guards and legacy clients intact pending explicit review of the initial-resource acceptance contract; do not equate runtime scalability with end-to-end scheduled publication readiness. [Review evidence and limits](PHASE7B2_CONVERSION_AND_SCALABILITY.md).
+
 ## UTAH BILLS 7 Phase 7A — current outstanding assignments
 
 December 7, 2026 reconciliation. This current inventory supersedes contradictory dated status paragraphs below; original task identifiers, evidence and prior decisions remain preserved. It does not reopen completed work or authorize the outstanding implementations. Historical numerical task tallies below are not a count of this operational inventory.
