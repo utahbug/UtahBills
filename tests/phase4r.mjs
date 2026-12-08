@@ -10,13 +10,25 @@ try {
  await page.goto(base+'#requests');await page.locator('.bill-row').first().waitFor();
  const publication=catalog.requestPublication;
  assert.match(await page.locator('#count-info').textContent(),new RegExp(`${publication.officialTotal} source requests.*${publication.verifiedTotal} statuses verified`));
- for(const id of ['DFTEVYMLXT','VYQQDPXGUY']) {
-  const record=[...catalog.requests2027,...catalog.sourceObservedRequests2027].find(r=>r.trackingID===id);assert.ok(record);
-  await page.goto(base+'#request/'+id);await page.getByRole('heading',{name:record.shortTitle,exact:true,level:1}).waitFor();
-  assert.ok((await page.locator('.note').innerText()).includes(record.verificationState==='source-observed'?'Official status not confirmed':record.officialStatus));
+ // Explicit historical active-state fixture; later conversions must not invalidate these requirements.
+ const ids=['DFTEVYMLXT','VYQQDPXGUY'],before=structuredClone(catalog);
+ const active=ids.map(id=>{const record=(catalog.requestArchive2027||catalog.requests2027).find(r=>r.trackingID===id);assert.ok(record,'Preserved original request identity');return {...structuredClone(record),introducedBill:null,currentlyListed:true,officialStatus:'In Process'}});
+ before.requests2027=[...before.requests2027.filter(r=>!ids.includes(r.trackingID)),...active];
+ before.requestArchive2027=[...before.requestArchive2027.filter(r=>!ids.includes(r.trackingID)),...active];
+ before.sourceObservedRequests2027=before.sourceObservedRequests2027.filter(r=>!ids.includes(r.trackingID));
+ before.measures=before.measures.filter(b=>!ids.includes(b.trackingID));
+ await page.route('**/data/catalog-index-v2.json',r=>r.fulfill({json:before}));
+ for(const record of active){
+  await page.goto(base+'?before-conversion#request/'+record.trackingID);await page.getByRole('heading',{name:record.shortTitle,exact:true,level:1}).waitFor();
+  assert.ok((await page.locator('.note').innerText()).includes(record.officialStatus));
   await page.getByRole('button',{name:'Source details',exact:true}).click();
   assert.ok((await page.locator('.request-sources').innerText()).includes('Source observed'));
   await page.keyboard.press('Escape');
+ }
+ await page.unroute('**/data/catalog-index-v2.json');
+ for(const id of ids){
+  const record=(catalog.requestArchive2027||catalog.requests2027).find(r=>r.trackingID===id);assert.ok(record);assert.ok(record.history.length);
+  if(record.introducedBill){const bill=catalog.measures.find(b=>b.sessionID==='2027GS'&&b.billNumber===record.introducedBill);assert.equal(bill?.trackingID,id);assert.ok(!catalog.requests2027.some(r=>r.trackingID===id));await page.goto(base+'?saved-conversion#request/'+id);await page.locator('main a[href="#bill/2027/'+bill.billNumber+'"]').first().click();await page.waitForFunction(number=>location.hash==='#bill/2027/'+number,bill.billNumber);await page.getByRole('heading',{name:bill.shortTitle,exact:true,level:1}).waitFor()}
  }
  // Scheduled recovery: fully reconciled counts must remain inspectable even without a discrepancy.
  const full=sessionFixture(catalog,0,273);full.requestPublication={status:'complete',officialTotal:273,verifiedTotal:273,withheld:[]};full.requestObservationCoverage=null;

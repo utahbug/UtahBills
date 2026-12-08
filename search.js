@@ -12,3 +12,6 @@ export function matchesSearch(groups,fields,{any=false}={}){
  const match=term=>hay.some(field=>field.includes(term.text));return any?groups.flat().some(match):groups.some(group=>group.every(match));
 }
 export const canBroaden=groups=>groups.length===1&&groups[0].length>1;
+
+// Normalize only the leading numeric padding; internal zeroes are significant.
+export function measureIdentifier(value){const match=/^([hs](?:b|r|jr|cr))\s*0*(\d+)$/i.exec(String(value).trim());return match?match[1].toLowerCase()+String(Number(match[2])):null}

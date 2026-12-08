@@ -1,9 +1,12 @@
+import {readFile} from 'node:fs/promises';
 import assert from'node:assert/strict';import{chromium,webkit}from'playwright';
+const fixture=JSON.parse(await readFile('dist/data/catalog-ui.json'));for(const id of ['PMJAPMXJQE','JDPVVTMPKT']){const source=fixture.requestArchive2027.find(r=>r.trackingID===id);assert.ok(source);const active={...structuredClone(source),introducedBill:null,currentlyListed:true};fixture.requests2027=[...fixture.requests2027.filter(r=>r.trackingID!==id),active];fixture.requestArchive2027=fixture.requestArchive2027.map(r=>r.trackingID===id?active:r);fixture.measures=fixture.measures.filter(b=>b.sessionID!=='2027GS'||b.trackingID!==id)}
 const base=process.env.UTAHBILLS_BASE_URL||'http://127.0.0.1:4173/UtahBills/';
 for(const [engine,type]of Object.entries({chromium,webkit})){
  if(process.env.ENGINE&&process.env.ENGINE!==engine)continue;
  const browser=await type.launch({headless:true});let taps=0;
  try{for(const width of[375,390,430,1280]){const p=await browser.newPage({viewport:{width,height:844},hasTouch:true,isMobile:width<700}),errors=[];p.on('pageerror',e=>errors.push(e.message));
+ await p.route('**/data/catalog-index-v2.json',r=>r.fulfill({json:fixture}));
  const ready=()=>p.locator('.bill-row').first().waitFor(),target=id=>p.locator(`.bill-row h2 a[href="#request/${id}"]`);
  await p.goto(base+'#requests');await ready();
  for(let i=0;i<8;i++){const id=i<4?'JDPVVTMPKT':i%2?'PMJAPMXJQE':'JDPVVTMPKT',a=target(id);await a.scrollIntoViewIfNeeded();await p.waitForTimeout(100);const title=await a.innerText(),y=await p.evaluate(()=>scrollY);if(i%3===2){const r=await a.locator('xpath=ancestor::article').boundingBox();await p.touchscreen.tap(r.x+4,r.y+4)}else await a.tap();taps++;await p.waitForFunction(id=>location.hash==='#request/'+id,id);await p.waitForFunction(title=>document.querySelector('main h1')?.textContent===title,title);assert.equal(await p.locator('main h1').innerText(),title);if(i%2){await p.locator('main .back').first().tap()}else{await p.goBack()}await ready();assert.equal(await p.locator('#search').inputValue(),'');await p.waitForTimeout(100);assert.ok(Math.abs(await p.evaluate(()=>scrollY)-y)<5,engine+' scroll '+i);if(i===0){await p.goForward();await p.waitForFunction(id=>location.hash==='#request/'+id,id);await p.getByRole('heading',{name:title,exact:true}).waitFor();assert.equal(await p.locator('main h1').innerText(),title);await p.goBack();await ready()}}
