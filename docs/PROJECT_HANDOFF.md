@@ -1,5 +1,42 @@
 # UtahBills project handoff
 
+## UTAH BILLS 7 Phase 7A — current baseline, December 7, 2026
+
+Successor initialization is accepted and the transition is complete. This is an independent, nonpartisan tracker; official facts, source qualifications, research and editorial explanations remain distinct. This section supersedes dated status claims below without erasing their historical evidence. Phase 7A authorizes repository/documentation reconciliation and an unmerged documentation PR only.
+
+### Repository and continuity
+
+Actual checkout: C:\Users\kenro\Documents\UtahBills; origin https://github.com/utahbug/UtahBills.git. Local Main fast-forwarded from fd15c188dce9fafe9d275238d64343949342c581 to accepted remote Main 5d6d4451626a8f85e95b9c36b0b22790b7f08b16. The only intervening commit is the December 6 scheduled snapshot, parent fd15c188, authored by github-actions[bot]. No reset, stash, data reacquisition or conflicting merge was used.
+
+Before synchronization, three unstaged documentation receipts (18 added lines) and both successor handoffs were copied byte-for-byte into ignored test-results/phase7a-recovery-dec07/, with SHA256.json, unstaged.patch, original HEAD/status and registered-worktree inventory. All five original files matched their checkpoint hashes after fast-forward. The three receipts are retained below and included in this documentation review; both complete successor handoffs remain unchanged and local/untracked, avoiding duplicate publication. The checkpoint is local recovery evidence, not an off-machine backup.
+
+Preserve the affiliation-freshness worktree (ff5269e9, docs/affiliation-record-freshness) and detached refresh-audit worktree (6137e4a2), ignored release-candidates/, dist/, test-results/, failed acquisition deltas and raw news research. Do not rebuild rollback from moving Main. The new documentation branch is codex/phase7a-documentation-reconciliation. PR validation is distinct from merging or publishing it.
+
+### Verified environments and operational outcome
+
+| Environment | Current identity / source | Measures | Active requests | Conversions | Calendar | Verified 2027 texts |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Local Main / remote Main | 5d6d4451 accepted December 6 snapshot | 46 | 275 | 40 | 105 | 20 |
+| GitHub Main and Review | Paired artifact from genuine schedule 47698654728 | 46 | 275 | 40 | 105 | 20 |
+| Cloudflare production | faad3ab4, deployment 950a18f8-b298-456c-bf91-f8f218433ed6; December 4 data / December 5 release | 35 | 286 | 29 | 105 | 10 |
+
+Fresh December 7 hosted dataset hashes/counts match the successor baseline. Main and Review share verified data and retain noindex/nofollow; Review experiments remain isolated. Their deployment manifest does not encode an exact source commit: provenance combines the workflow and its accepted snapshot commit. Cloudflare intentionally remains the separately approved frozen release. These differences are not corruption or permission to promote data.
+
+[December 6 genuine schedule 47698654728](https://github.com/utahbug/UtahBills/actions/runs/47698654728) began at 20:36:09 UTC / 13:36:09 Mountain on fd15c188. Acquisition, source validation, full browser/accessibility checks, tested-snapshot preservation as 5d6d4451, paired Pages artifact upload and deployment all succeeded; refresh_health was appropriately skipped. No newer genuine schedule was available at this Phase 7A check. [Component outcomes and retained failures](DEC06_ACTIVITY_RECONCILIATION.md). One success establishes this run's recovery, not permanent reliability. Calendar intermittency remains unexplained.
+
+Production package approved-first-2027-faad3ab-dec05: 9,829 files, SHA-256 833d9b4ee2975d78c67d3b396c9c85c2d3206a006e99f6f7e43619b6ede441f6. Immediate rollback approved-party-header-b08563e-dec02: runtime b08563e68fdfe93d5f1cd74b209c0abad0336b27, deployment 2bb3f495-485a-4f9f-93e7-bdcd9ef2d715, 9,628 files, SHA-256 421ac503523e58e389225efbee974733dc5e86e3fdc18f7a0fd8af61ea59f590. Both full package checks passed during December 7 initialization; neither package is changed by Phase 7A. Signed-in Cloudflare deployment inventory and off-machine copies remain unverified.
+
+PRs #53/#54 are merged. Open PRs #36/#42/#43/#44/#45 remain separate scopes; historical readiness #36 requires reconciliation, and roster/theme/indicator branches are not merged or hosted. See the [current central backlog](TASK_BACKLOG.md#utah-bills-7-phase-7a--current-outstanding-assignments) for evidence, statuses and acceptance gates. Completed Party/header and first-2027 releases are not restarted.
+
+The owner reports an independent ChatGPT automation, UtahBills Daily News Watch, active daily at 8:00 a.m. Mountain. This supplements the older handoffs' unverified-automation note; its account state was not independently inspected. It does not authorize application news acquisition, public associations or automatic publication. No duplicate automation or permission change is requested.
+
+Next anticipated assignment: prepare an updated, independently validated production candidate only after a separate bounded instruction. Start from the approved production package, isolate approved data, preserve all source qualifications and rollback, and require exact-candidate CI/source/browser/accessibility/indexing evidence and owner deployment approval. No candidate preparation, Cloudflare upload, feature merge or account change is part of Phase 7A.
+
+## Historical receipts — retained as dated evidence
+
+
+**December 6 final publication receipt (local follow-up):** PR #53 is finalized and published. PR #54 merged as fd15c188 after full PR CI passed; exact-merge workflow 47680816505 attempt 2 passed all mandatory checks and deployed Main/Review. Hosted hashes, catalog transport equivalence, noindex and unchanged 35/286/29/105 counts verified. Attempt 1 exposed an intermittent Calendar zoom assertion; four focused runs and 480 transition cases passed, but its cause remains unproven. No assertions or application code were changed for that finding. No post-repair genuine schedule exists yet; scheduled recovery remains pending. Cloudflare and rollback are unchanged. [Exact final receipt](https://github.com/utahbug/UtahBills/pull/54#issuecomment-7463145072). This post-publication note is local for the next normal documentation update; the diagnosis and correction are already merged.
+
 **December 6 scheduled Activity correction:** PR #53 merged after passing CI. December 5 acquisition succeeded (46 measures / 275 requests / 40 conversions / 105 Calendar events), but an unfiltered test expectation blocked publication: the fixed January 3 clock selects exactly 22 of 483 saved events. Both engines reproduce correct application filtering. Test-only correction preserves existing coverage and adds exact boundary/export checks; required CI/publication and subsequent genuine scheduled recovery remain separate gates. Accepted data and Cloudflare are unchanged. [Diagnosis, safeguards and verification status](DEC06_ACTIVITY_RECONCILIATION.md).
 
 **December 5 first-2027 Cloudflare release — COMPLETE:** Owner-authorized runtime faad3ab4eea3b453ac1506d11021a5dce34f343b is live as deployment 950a18f8-b298-456c-bf91-f8f218433ed6. Approved package SHA-256 833d9b4ee2975d78c67d3b396c9c85c2d3206a006e99f6f7e43619b6ede441f6 derives solely from authorized candidate b7e05897 by adding approval metadata. 35 measures / 286 requests / 29 conversions / 105 Calendar events; qualifications, Party 100/four and 2026 history preserved. Exact-commit CI, immutable-source checks and live Chromium/WebKit, exports, Calendar, Party, assets and indexing checks passed. Immediate rollback is prior Party deployment 2bb3f495; checksum verified. No unrelated features or new acquisition. [Final release evidence and limitations](DEC05_FIRST_2027_PRODUCTION_RELEASE.md). This supersedes older pending-approval and production-identity entries below.
