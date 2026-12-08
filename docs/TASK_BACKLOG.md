@@ -6,6 +6,8 @@
 
 **Additional Phase 7B.2 validation finding:** native-anchor navigation intermittency also reproduces in the preserved f18d8a4 WebKit baseline. Keep it separate from Calendar intermittency; no assertion is waived. The saved-record response-collector teardown race has a bounded test-lifecycle correction, with complete-run acceptance still required. [Baseline evidence](evidence/PHASE7B2/navigation-baseline.json).
 
+**Phase 7B.2 architecture acceptance boundary — TEST-002 / RELEASE-002:** session-runtime growth checks fit the unchanged initial limits, but retained whole-catalog publication guards still reject larger synthetic full sessions (500-current comparator: 273815 gzip-equivalent bytes). Keep those guards and legacy clients intact pending explicit review of the initial-resource acceptance contract; do not equate runtime scalability with end-to-end scheduled publication readiness. [Review evidence and limits](PHASE7B2_CONVERSION_AND_SCALABILITY.md).
+
 ## UTAH BILLS 7 Phase 7A — current outstanding assignments
 
 December 7, 2026 reconciliation. This current inventory supersedes contradictory dated status paragraphs below; original task identifiers, evidence and prior decisions remain preserved. It does not reopen completed work or authorize the outstanding implementations. Historical numerical task tallies below are not a count of this operational inventory.
