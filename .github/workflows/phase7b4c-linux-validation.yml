@@ -1,0 +1,98 @@
+name: Temporary Phase 7B4C isolated Linux replay
+on:
+  push:
+    branches: [codex/phase7b4c-linux-validation]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 5331005bdef71bdce34a2cdd065797a4bf9b30e0
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/download-artifact@v4
+        with:
+          name: refresh-attempt-48188156370
+          run-id: 48188156370
+          github-token: ${{ github.token }}
+          path: .replay-source
+      - name: Verify exact head and 79 immutable snapshot files then overlay isolated checkout
+        shell: bash
+        run: |
+          mkdir -p test-results
+          python3 - <<'PY' | tee test-results/replay-identity.log
+          import pathlib,json,hashlib,subprocess,platform
+          head=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
+          assert head=='5331005bdef71bdce34a2cdd065797a4bf9b30e0',head
+          source=pathlib.Path('.replay-source/acquired-snapshot')
+          raw=(source/'manifest.json').read_bytes()
+          assert hashlib.sha256(raw).hexdigest()=='3cb563d98bc4aa8644e6adb741dc0d8fb7e6e2b1349fac7211307a924710b377'
+          manifest=json.loads(raw)
+          assert len(manifest['files'])==79
+          assert manifest['baseCommit']=='714f91ac3e8d289cd11edebc177a9609520e057a'
+          for f in manifest['files']:
+              p=pathlib.Path(f['path'])
+              assert p.parts[0]=='data' and not p.is_absolute() and '..' not in p.parts
+              assert not f['deleted'],f
+              b=(source/p).read_bytes()
+              assert len(b)==f['bytes'] and hashlib.sha256(b).hexdigest()==f['sha256'],str(p)
+          for f in manifest['files']:
+              p=pathlib.Path(f['path']);p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes((source/p).read_bytes())
+          pkg=json.loads(pathlib.Path('package.json').read_text())
+          assert len(pkg['scripts']['test'].split(' && '))==102
+          print(json.dumps({'head':head,'manifestSHA256':hashlib.sha256(raw).hexdigest(),'filesVerified':79,'mandatoryCommands':102,'platform':platform.platform(),'python':platform.python_version()},indent=2))
+          pathlib.Path('test-results/snapshot-manifest.json').write_bytes(raw)
+          PY
+          git diff --name-only | tee test-results/overlay-paths.txt
+          node --version | tee test-results/node-version.txt
+          cat /etc/os-release | tee test-results/os-release.txt
+      - name: Verify reproducible UTF-8 source analysis
+        run: python3 scripts/analyze.py --check 2>&1 | tee test-results/analyze.log
+      - name: Verify saved source and publication safeguards
+        shell: bash
+        run: |
+          set -euo pipefail
+          for test in calendar_data snapshot_reliability catalog_data public_search_index historical_titles catalog_updates request_publication supplemental_requests foundation_data activity_data version_data text_acquisition; do
+            python3 tests/$test.py 2>&1 | tee test-results/source-$test.log
+          done
+      - run: npm ci 2>&1 | tee test-results/npm-ci.log
+      - run: npm run build 2>&1 | tee test-results/build.log
+      - run: npx playwright install --with-deps chromium webkit 2>&1 | tee test-results/browser-install.log
+      - name: Complete artifact typography and uninterrupted 102-command suite
+        shell: bash
+        run: |
+          set -euo pipefail
+          npm start > test-results/preview.log 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid" 2>/dev/null || true' EXIT
+          for i in {1..20}; do curl -fsS http://127.0.0.1:4173/UtahBills/ && break || sleep 1; done
+          node tests/review-artifact.mjs 2>&1 | tee test-results/review-artifact.log
+          node tests/review-typography.mjs 2>&1 | tee test-results/review-typography.log
+          npm test 2>&1 | tee test-results/npm-test.log
+          printf 'One uninterrupted npm test invocation passed all 102 commands.\n' > test-results/complete-suite-pass.txt
+      - name: Preserve checkout integrity and environment after validation
+        if: always()
+        shell: bash
+        run: |
+          mkdir -p test-results
+          git diff --exit-code HEAD -- . ':!data' > test-results/nondata-integrity.log
+          git status --short > test-results/checkout-status.txt
+          npm ls --depth=0 > test-results/dependencies.txt
+          node -e "const fs=require('fs');console.log(fs.readFileSync('node_modules/playwright-core/browsers.json','utf8'))" > test-results/browser-versions.json
+      - name: Preserve complete validation evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: phase7b4c-linux-replay-${{ github.run_id }}
+          path: test-results/
+          retention-days: 90
+# Temporary branch-only harness. No PR, merge, acquisition, snapshot commit,
+# Pages artifact, environment, secrets or deployment. Tested source is exact 5331005.
