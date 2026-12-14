@@ -54,6 +54,8 @@ class CatalogTests(unittest.TestCase):
    self.assertEqual(target.read_bytes(),before)
  def test_disappearing_requests_preserve_manifest(self):
   byurl={s['url']:s for s in self.manifest['sources'].values()}
+  # Expired per-bill cache entries still resolve to preserved, checksum-checked fixtures.
+  byurl.update({s['url']:s for s in self.manifest['records'].values()})
   original=refresh.read
   with tempfile.TemporaryDirectory() as d:
    target=pathlib.Path(d)/'catalog.json';before=json.dumps(self.manifest);target.write_text(before,encoding='utf-8')

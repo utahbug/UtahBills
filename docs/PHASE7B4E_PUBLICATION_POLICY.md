@@ -18,6 +18,8 @@ Every functional, accessibility, completeness, source, reconstruction, corruptio
 - `tests/session-route-budgets.mjs`: dispatch actual versus synthetic payload policy after actual browser-resource accounting; record structured capacity evidence. Every route/readiness/resource/error assertion remains.
 - `tests/publication-budget-negative.mjs`: retain actual/legacy boundary and real-browser inflated-resource rejection; add synthetic boundary/warning/invalid-measurement coverage. Mandatory command count remains **102**.
 
+Additional necessary validation correction: `tests/catalog_data.py` adds preserved per-bill records to the disappearing-request test's mocked URL map. Accepted CI 49185238159 and Linux replay 49185321657 failed before build when the seven-day cache-expiry path requested HB0011/HB0035, absent from that mock. The same failure reproduced locally on unpublished data. The two-line fixture change retains checksum validation, disappearance rejection and byte-for-byte manifest preservation; it changes no acquisition logic, source qualification or assertion. Both failed runs and their complete artifacts/logs are preserved. This is the only scope expansion beyond the seven policy-test files.
+
 No application, data, workflow, dependency, architecture or production-configuration changes are included. The optional isolated Linux harness is kept on its own validation branch and must never be merged.
 
 ## Preserved genuine schedule and source qualifications
