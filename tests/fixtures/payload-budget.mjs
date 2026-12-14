@@ -9,6 +9,16 @@ export function assertInitialBudget(resources,label='entry route'){
  assert.ok(size.gzip<INITIAL_LIMITS.gzip,`Compressed-equivalent initial payload budget: ${size.gzip} / ${INITIAL_LIMITS.gzip} (${label})`);
  return size;
 }
+// Synthetic capacity is monitored independently; resource/functional errors still throw.
+export function warnSyntheticBudget(resources,label='synthetic entry route',warn=console.warn){
+ const size={raw:resources.reduce((n,r)=>n+r.raw,0),gzip:resources.reduce((n,r)=>n+r.gzip,0)};
+ assert.ok(resources.length&&resources.every(r=>['raw','gzip'].every(k=>Number.isSafeInteger(r[k])&&r[k]>=0)),'Invalid synthetic payload measurement');
+ assert.ok(Object.values(size).every(Number.isSafeInteger),'Invalid synthetic payload totals');
+ const exceeded=Object.keys(INITIAL_LIMITS).filter(k=>size[k]>=INITIAL_LIMITS[k]);
+ const capacity={...size,limits:INITIAL_LIMITS,exceeded,headroom:Object.fromEntries(Object.keys(INITIAL_LIMITS).map(k=>[k,INITIAL_LIMITS[k]-size[k]])),reviewRequired:exceeded.length>0};
+ if(capacity.reviewRequired)warn('::warning title=Synthetic startup capacity::'+JSON.stringify({label,...capacity}));
+ return {...size,capacity};
+}
 // Attach before navigation. Count every response, including HTML and Review assets.
 // A failed body read/request is a test failure, never an excluded resource.
 export function captureStartup(page){
