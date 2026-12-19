@@ -4512,7 +4512,7 @@
       "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0065.xml",
       "active": true,
       "availability": "not_retrieved",
-      "status": "rejected",
+      "status": "deferred",
       "lastAttempt": "2026-12-16T21:08:45.026507+00:00",
       "lastResponse": {
         "path": "data/text-2027-raw/7204ffe39b0522a60d4ac69d58cb7488c82dff054618a619d369d61930bd6922.xml",
@@ -4532,7 +4532,7 @@
           "lastActionTime": "2026-12-09 10:17:39.51"
         }
       },
-      "reason": "Unsupported section structure",
+      "reason": "Per-run acquisition budget reached",
       "lastOutcome": "rejected",
       "lastError": "Unsupported section structure"
     },
@@ -4946,7 +4946,26 @@
       "bill": "HB0071",
       "version": "HB0071",
       "fileType": "Introduced",
-      "revisions": [],
+      "revisions": [
+        {
+          "path": "data/text-2027-raw/989487832ac37735439b75fea7edd33cf6bffdc23a534602215802caa0def2ae.xml",
+          "sha256": "989487832ac37735439b75fea7edd33cf6bffdc23a534602215802caa0def2ae",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0071.xml",
+          "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+          "session": "2027GS",
+          "bill": "HB0071",
+          "version": "HB0071",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0071.json",
+            "path": "data/catalog-raw/774b723f82ed77fdb6380818602e3d290ca956adee6372c01c42bb390fcad2db.json",
+            "sha256": "774b723f82ed77fdb6380818602e3d290ca956adee6372c01c42bb390fcad2db",
+            "retrievedAt": "2026-12-15T10:07:09.518581+00:00",
+            "updatetime": "2026-12-09 11:43:33.7",
+            "lastActionTime": "2026-12-09 11:43:34.277"
+          }
+        }
+      ],
       "metadataSource": {
         "url": "https://le.utah.gov/data/2027GS/HB0071.json",
         "path": "data/catalog-raw/774b723f82ed77fdb6380818602e3d290ca956adee6372c01c42bb390fcad2db.json",
@@ -4957,16 +4976,77 @@
       },
       "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0071.xml",
       "active": true,
-      "availability": "not_retrieved",
-      "status": "deferred",
-      "reason": "Per-run acquisition budget reached"
+      "availability": "verified",
+      "status": "verified",
+      "lastAttempt": "2026-12-19T17:10:10.115571+00:00",
+      "lastResponse": {
+        "path": "data/text-2027-raw/989487832ac37735439b75fea7edd33cf6bffdc23a534602215802caa0def2ae.xml",
+        "sha256": "989487832ac37735439b75fea7edd33cf6bffdc23a534602215802caa0def2ae",
+        "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0071.xml",
+        "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+        "session": "2027GS",
+        "bill": "HB0071",
+        "version": "HB0071",
+        "fileType": "Introduced",
+        "metadataSource": {
+          "url": "https://le.utah.gov/data/2027GS/HB0071.json",
+          "path": "data/catalog-raw/774b723f82ed77fdb6380818602e3d290ca956adee6372c01c42bb390fcad2db.json",
+          "sha256": "774b723f82ed77fdb6380818602e3d290ca956adee6372c01c42bb390fcad2db",
+          "retrievedAt": "2026-12-15T10:07:09.518581+00:00",
+          "updatetime": "2026-12-09 11:43:33.7",
+          "lastActionTime": "2026-12-09 11:43:34.277"
+        }
+      },
+      "verified": {
+        "path": "data/text-2027-raw/989487832ac37735439b75fea7edd33cf6bffdc23a534602215802caa0def2ae.xml",
+        "sha256": "989487832ac37735439b75fea7edd33cf6bffdc23a534602215802caa0def2ae",
+        "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0071.xml",
+        "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+        "session": "2027GS",
+        "bill": "HB0071",
+        "version": "HB0071",
+        "fileType": "Introduced",
+        "metadataSource": {
+          "url": "https://le.utah.gov/data/2027GS/HB0071.json",
+          "path": "data/catalog-raw/774b723f82ed77fdb6380818602e3d290ca956adee6372c01c42bb390fcad2db.json",
+          "sha256": "774b723f82ed77fdb6380818602e3d290ca956adee6372c01c42bb390fcad2db",
+          "retrievedAt": "2026-12-15T10:07:09.518581+00:00",
+          "updatetime": "2026-12-09 11:43:33.7",
+          "lastActionTime": "2026-12-09 11:43:34.277"
+        }
+      },
+      "lastChecked": "2026-12-19T17:10:10.115571+00:00",
+      "verifiedMetadata": "0c7417bce4575340af248bbd8ca8543a2bb89ea0995592afabff7366c4ddbdff",
+      "etag": "\"a912b432d88dd1:0\"",
+      "lastModified": "Wed, 09 Dec 2026 18:43:35 GMT",
+      "lastOutcome": "verified",
+      "lastError": null
     },
     "2027/HB0072/523787dbd9365843aa46": {
       "groupID": "523787dbd9365843aa46",
       "bill": "HB0072",
       "version": "HB0072",
       "fileType": "Introduced",
-      "revisions": [],
+      "revisions": [
+        {
+          "path": "data/text-2027-raw/36147a49fe10c0b09d64a043e3de7d265573af30d36825823f97fb7c70079c1c.xml",
+          "sha256": "36147a49fe10c0b09d64a043e3de7d265573af30d36825823f97fb7c70079c1c",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0072.xml",
+          "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+          "session": "2027GS",
+          "bill": "HB0072",
+          "version": "HB0072",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0072.json",
+            "path": "data/catalog-raw/6b4230bbacba876cecb0f06933bef3e45347ed11e42954b6fd491c634f35f4a9.json",
+            "sha256": "6b4230bbacba876cecb0f06933bef3e45347ed11e42954b6fd491c634f35f4a9",
+            "retrievedAt": "2026-12-15T10:07:09.928587+00:00",
+            "updatetime": "2026-12-14 12:16:51.31",
+            "lastActionTime": "2026-12-09 11:54:29.803"
+          }
+        }
+      ],
       "metadataSource": {
         "url": "https://le.utah.gov/data/2027GS/HB0072.json",
         "path": "data/catalog-raw/6b4230bbacba876cecb0f06933bef3e45347ed11e42954b6fd491c634f35f4a9.json",
@@ -4977,9 +5057,51 @@
       },
       "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0072.xml",
       "active": true,
-      "availability": "not_retrieved",
-      "status": "deferred",
-      "reason": "Per-run acquisition budget reached"
+      "availability": "verified",
+      "status": "verified",
+      "lastAttempt": "2026-12-19T17:10:10.115571+00:00",
+      "lastResponse": {
+        "path": "data/text-2027-raw/36147a49fe10c0b09d64a043e3de7d265573af30d36825823f97fb7c70079c1c.xml",
+        "sha256": "36147a49fe10c0b09d64a043e3de7d265573af30d36825823f97fb7c70079c1c",
+        "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0072.xml",
+        "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+        "session": "2027GS",
+        "bill": "HB0072",
+        "version": "HB0072",
+        "fileType": "Introduced",
+        "metadataSource": {
+          "url": "https://le.utah.gov/data/2027GS/HB0072.json",
+          "path": "data/catalog-raw/6b4230bbacba876cecb0f06933bef3e45347ed11e42954b6fd491c634f35f4a9.json",
+          "sha256": "6b4230bbacba876cecb0f06933bef3e45347ed11e42954b6fd491c634f35f4a9",
+          "retrievedAt": "2026-12-15T10:07:09.928587+00:00",
+          "updatetime": "2026-12-14 12:16:51.31",
+          "lastActionTime": "2026-12-09 11:54:29.803"
+        }
+      },
+      "verified": {
+        "path": "data/text-2027-raw/36147a49fe10c0b09d64a043e3de7d265573af30d36825823f97fb7c70079c1c.xml",
+        "sha256": "36147a49fe10c0b09d64a043e3de7d265573af30d36825823f97fb7c70079c1c",
+        "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0072.xml",
+        "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+        "session": "2027GS",
+        "bill": "HB0072",
+        "version": "HB0072",
+        "fileType": "Introduced",
+        "metadataSource": {
+          "url": "https://le.utah.gov/data/2027GS/HB0072.json",
+          "path": "data/catalog-raw/6b4230bbacba876cecb0f06933bef3e45347ed11e42954b6fd491c634f35f4a9.json",
+          "sha256": "6b4230bbacba876cecb0f06933bef3e45347ed11e42954b6fd491c634f35f4a9",
+          "retrievedAt": "2026-12-15T10:07:09.928587+00:00",
+          "updatetime": "2026-12-14 12:16:51.31",
+          "lastActionTime": "2026-12-09 11:54:29.803"
+        }
+      },
+      "lastChecked": "2026-12-19T17:10:10.115571+00:00",
+      "verifiedMetadata": "103b7380697d8bcf823c7d6c64440d8e630470696e3de3ef29a8979e3e3f4dd7",
+      "etag": "\"bd79d1bae88dd1:0\"",
+      "lastModified": "Wed, 09 Dec 2026 18:54:33 GMT",
+      "lastOutcome": "verified",
+      "lastError": null
     },
     "2027/HB0073/9f7ade15972ed3679e2e": {
       "groupID": "9f7ade15972ed3679e2e",
@@ -4998,15 +5120,55 @@
       "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0073.xml",
       "active": true,
       "availability": "not_retrieved",
-      "status": "deferred",
-      "reason": "Per-run acquisition budget reached"
+      "status": "rejected",
+      "lastAttempt": "2026-12-19T17:10:10.115571+00:00",
+      "lastResponse": {
+        "path": "data/text-2027-raw/c0fd476db9e4a6de0a57b7735fb92847009b42dfb173f3bd478e93d2eb17152c.xml",
+        "sha256": "c0fd476db9e4a6de0a57b7735fb92847009b42dfb173f3bd478e93d2eb17152c",
+        "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0073.xml",
+        "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+        "session": "2027GS",
+        "bill": "HB0073",
+        "version": "HB0073",
+        "fileType": "Introduced",
+        "metadataSource": {
+          "url": "https://le.utah.gov/data/2027GS/HB0073.json",
+          "path": "data/catalog-raw/308009dabc98dd41425c7b77f58918ef4f70af02fea45b9ada4aa2d7b3cd2502.json",
+          "sha256": "308009dabc98dd41425c7b77f58918ef4f70af02fea45b9ada4aa2d7b3cd2502",
+          "retrievedAt": "2026-12-15T10:07:10.339162+00:00",
+          "updatetime": "2026-12-09 12:01:42.927",
+          "lastActionTime": "2026-12-09 12:01:42.923"
+        }
+      },
+      "reason": "Unsupported section structure",
+      "lastOutcome": "rejected",
+      "lastError": "Unsupported section structure"
     },
     "2027/HB0074/0424c01098e1bfa018c4": {
       "groupID": "0424c01098e1bfa018c4",
       "bill": "HB0074",
       "version": "HB0074",
       "fileType": "Introduced",
-      "revisions": [],
+      "revisions": [
+        {
+          "path": "data/text-2027-raw/e027b50d0512255d9b75763b56d036ab70c6fedc4b07cb25ee6136c0d0650910.xml",
+          "sha256": "e027b50d0512255d9b75763b56d036ab70c6fedc4b07cb25ee6136c0d0650910",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0074.xml",
+          "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+          "session": "2027GS",
+          "bill": "HB0074",
+          "version": "HB0074",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0074.json",
+            "path": "data/catalog-raw/20f17450bff062d802240466596647e4a69df8d6c6062f4d19523b1eb72bbb92.json",
+            "sha256": "20f17450bff062d802240466596647e4a69df8d6c6062f4d19523b1eb72bbb92",
+            "retrievedAt": "2026-12-15T10:07:10.750815+00:00",
+            "updatetime": "2026-12-09 12:05:51.66",
+            "lastActionTime": "2026-12-09 12:05:53.483"
+          }
+        }
+      ],
       "metadataSource": {
         "url": "https://le.utah.gov/data/2027GS/HB0074.json",
         "path": "data/catalog-raw/20f17450bff062d802240466596647e4a69df8d6c6062f4d19523b1eb72bbb92.json",
@@ -5017,16 +5179,77 @@
       },
       "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0074.xml",
       "active": true,
-      "availability": "not_retrieved",
-      "status": "deferred",
-      "reason": "Per-run acquisition budget reached"
+      "availability": "verified",
+      "status": "verified",
+      "lastAttempt": "2026-12-19T17:10:10.115571+00:00",
+      "lastResponse": {
+        "path": "data/text-2027-raw/e027b50d0512255d9b75763b56d036ab70c6fedc4b07cb25ee6136c0d0650910.xml",
+        "sha256": "e027b50d0512255d9b75763b56d036ab70c6fedc4b07cb25ee6136c0d0650910",
+        "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0074.xml",
+        "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+        "session": "2027GS",
+        "bill": "HB0074",
+        "version": "HB0074",
+        "fileType": "Introduced",
+        "metadataSource": {
+          "url": "https://le.utah.gov/data/2027GS/HB0074.json",
+          "path": "data/catalog-raw/20f17450bff062d802240466596647e4a69df8d6c6062f4d19523b1eb72bbb92.json",
+          "sha256": "20f17450bff062d802240466596647e4a69df8d6c6062f4d19523b1eb72bbb92",
+          "retrievedAt": "2026-12-15T10:07:10.750815+00:00",
+          "updatetime": "2026-12-09 12:05:51.66",
+          "lastActionTime": "2026-12-09 12:05:53.483"
+        }
+      },
+      "verified": {
+        "path": "data/text-2027-raw/e027b50d0512255d9b75763b56d036ab70c6fedc4b07cb25ee6136c0d0650910.xml",
+        "sha256": "e027b50d0512255d9b75763b56d036ab70c6fedc4b07cb25ee6136c0d0650910",
+        "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0074.xml",
+        "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+        "session": "2027GS",
+        "bill": "HB0074",
+        "version": "HB0074",
+        "fileType": "Introduced",
+        "metadataSource": {
+          "url": "https://le.utah.gov/data/2027GS/HB0074.json",
+          "path": "data/catalog-raw/20f17450bff062d802240466596647e4a69df8d6c6062f4d19523b1eb72bbb92.json",
+          "sha256": "20f17450bff062d802240466596647e4a69df8d6c6062f4d19523b1eb72bbb92",
+          "retrievedAt": "2026-12-15T10:07:10.750815+00:00",
+          "updatetime": "2026-12-09 12:05:51.66",
+          "lastActionTime": "2026-12-09 12:05:53.483"
+        }
+      },
+      "lastChecked": "2026-12-19T17:10:10.115571+00:00",
+      "verifiedMetadata": "6c7f3329f8e9d9ea2ea8d64a560bef0372338ea7cb991b15a1c41616a073587c",
+      "etag": "\"fd907b501088dd1:0\"",
+      "lastModified": "Wed, 09 Dec 2026 19:05:54 GMT",
+      "lastOutcome": "verified",
+      "lastError": null
     },
     "2027/HB0075/cfb395158dcd879565b6": {
       "groupID": "cfb395158dcd879565b6",
       "bill": "HB0075",
       "version": "HB0075",
       "fileType": "Introduced",
-      "revisions": [],
+      "revisions": [
+        {
+          "path": "data/text-2027-raw/5b2c34af2bb6ab27cf9b7c8da54de98d8be614de9bc3f98fee7d330d75ed2aca.xml",
+          "sha256": "5b2c34af2bb6ab27cf9b7c8da54de98d8be614de9bc3f98fee7d330d75ed2aca",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0075.xml",
+          "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+          "session": "2027GS",
+          "bill": "HB0075",
+          "version": "HB0075",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0075.json",
+            "path": "data/catalog-raw/af6317a42e5408269368e06d5f980bfdfe0ee24ed540b891f5a0db80e28d8b97.json",
+            "sha256": "af6317a42e5408269368e06d5f980bfdfe0ee24ed540b891f5a0db80e28d8b97",
+            "retrievedAt": "2026-12-15T10:07:11.161027+00:00",
+            "updatetime": "2026-12-09 15:33:39.363",
+            "lastActionTime": "2026-12-09 15:33:40.63"
+          }
+        }
+      ],
       "metadataSource": {
         "url": "https://le.utah.gov/data/2027GS/HB0075.json",
         "path": "data/catalog-raw/af6317a42e5408269368e06d5f980bfdfe0ee24ed540b891f5a0db80e28d8b97.json",
@@ -5037,16 +5260,77 @@
       },
       "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0075.xml",
       "active": true,
-      "availability": "not_retrieved",
-      "status": "deferred",
-      "reason": "Per-run acquisition budget reached"
+      "availability": "verified",
+      "status": "verified",
+      "lastAttempt": "2026-12-19T17:10:10.115571+00:00",
+      "lastResponse": {
+        "path": "data/text-2027-raw/5b2c34af2bb6ab27cf9b7c8da54de98d8be614de9bc3f98fee7d330d75ed2aca.xml",
+        "sha256": "5b2c34af2bb6ab27cf9b7c8da54de98d8be614de9bc3f98fee7d330d75ed2aca",
+        "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0075.xml",
+        "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+        "session": "2027GS",
+        "bill": "HB0075",
+        "version": "HB0075",
+        "fileType": "Introduced",
+        "metadataSource": {
+          "url": "https://le.utah.gov/data/2027GS/HB0075.json",
+          "path": "data/catalog-raw/af6317a42e5408269368e06d5f980bfdfe0ee24ed540b891f5a0db80e28d8b97.json",
+          "sha256": "af6317a42e5408269368e06d5f980bfdfe0ee24ed540b891f5a0db80e28d8b97",
+          "retrievedAt": "2026-12-15T10:07:11.161027+00:00",
+          "updatetime": "2026-12-09 15:33:39.363",
+          "lastActionTime": "2026-12-09 15:33:40.63"
+        }
+      },
+      "verified": {
+        "path": "data/text-2027-raw/5b2c34af2bb6ab27cf9b7c8da54de98d8be614de9bc3f98fee7d330d75ed2aca.xml",
+        "sha256": "5b2c34af2bb6ab27cf9b7c8da54de98d8be614de9bc3f98fee7d330d75ed2aca",
+        "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0075.xml",
+        "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+        "session": "2027GS",
+        "bill": "HB0075",
+        "version": "HB0075",
+        "fileType": "Introduced",
+        "metadataSource": {
+          "url": "https://le.utah.gov/data/2027GS/HB0075.json",
+          "path": "data/catalog-raw/af6317a42e5408269368e06d5f980bfdfe0ee24ed540b891f5a0db80e28d8b97.json",
+          "sha256": "af6317a42e5408269368e06d5f980bfdfe0ee24ed540b891f5a0db80e28d8b97",
+          "retrievedAt": "2026-12-15T10:07:11.161027+00:00",
+          "updatetime": "2026-12-09 15:33:39.363",
+          "lastActionTime": "2026-12-09 15:33:40.63"
+        }
+      },
+      "lastChecked": "2026-12-19T17:10:10.115571+00:00",
+      "verifiedMetadata": "6b1288f2382704fd90e9be133098c36602328b654155a602703dd2527b79b77c",
+      "etag": "\"7c1481572d88dd1:0\"",
+      "lastModified": "Wed, 09 Dec 2026 22:33:41 GMT",
+      "lastOutcome": "verified",
+      "lastError": null
     },
     "2027/HB0076/9d7a9c5092db454badea": {
       "groupID": "9d7a9c5092db454badea",
       "bill": "HB0076",
       "version": "HB0076",
       "fileType": "Introduced",
-      "revisions": [],
+      "revisions": [
+        {
+          "path": "data/text-2027-raw/ad06a2899b25e905c5f46830675f8147a777e63662fa74ccdcda312a572a7203.xml",
+          "sha256": "ad06a2899b25e905c5f46830675f8147a777e63662fa74ccdcda312a572a7203",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0076.xml",
+          "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+          "session": "2027GS",
+          "bill": "HB0076",
+          "version": "HB0076",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0076.json",
+            "path": "data/catalog-raw/6b6b5827440c9a86d83da385380885797635b5d1e703b7d3d2d5fb6f67db427d.json",
+            "sha256": "6b6b5827440c9a86d83da385380885797635b5d1e703b7d3d2d5fb6f67db427d",
+            "retrievedAt": "2026-12-15T10:07:11.571022+00:00",
+            "updatetime": "2026-12-10 11:49:46.36",
+            "lastActionTime": "2026-12-10 11:49:46.947"
+          }
+        }
+      ],
       "metadataSource": {
         "url": "https://le.utah.gov/data/2027GS/HB0076.json",
         "path": "data/catalog-raw/6b6b5827440c9a86d83da385380885797635b5d1e703b7d3d2d5fb6f67db427d.json",
@@ -5057,16 +5341,77 @@
       },
       "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0076.xml",
       "active": true,
-      "availability": "not_retrieved",
-      "status": "deferred",
-      "reason": "Per-run acquisition budget reached"
+      "availability": "verified",
+      "status": "verified",
+      "lastAttempt": "2026-12-19T17:10:10.115571+00:00",
+      "lastResponse": {
+        "path": "data/text-2027-raw/ad06a2899b25e905c5f46830675f8147a777e63662fa74ccdcda312a572a7203.xml",
+        "sha256": "ad06a2899b25e905c5f46830675f8147a777e63662fa74ccdcda312a572a7203",
+        "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0076.xml",
+        "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+        "session": "2027GS",
+        "bill": "HB0076",
+        "version": "HB0076",
+        "fileType": "Introduced",
+        "metadataSource": {
+          "url": "https://le.utah.gov/data/2027GS/HB0076.json",
+          "path": "data/catalog-raw/6b6b5827440c9a86d83da385380885797635b5d1e703b7d3d2d5fb6f67db427d.json",
+          "sha256": "6b6b5827440c9a86d83da385380885797635b5d1e703b7d3d2d5fb6f67db427d",
+          "retrievedAt": "2026-12-15T10:07:11.571022+00:00",
+          "updatetime": "2026-12-10 11:49:46.36",
+          "lastActionTime": "2026-12-10 11:49:46.947"
+        }
+      },
+      "verified": {
+        "path": "data/text-2027-raw/ad06a2899b25e905c5f46830675f8147a777e63662fa74ccdcda312a572a7203.xml",
+        "sha256": "ad06a2899b25e905c5f46830675f8147a777e63662fa74ccdcda312a572a7203",
+        "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0076.xml",
+        "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+        "session": "2027GS",
+        "bill": "HB0076",
+        "version": "HB0076",
+        "fileType": "Introduced",
+        "metadataSource": {
+          "url": "https://le.utah.gov/data/2027GS/HB0076.json",
+          "path": "data/catalog-raw/6b6b5827440c9a86d83da385380885797635b5d1e703b7d3d2d5fb6f67db427d.json",
+          "sha256": "6b6b5827440c9a86d83da385380885797635b5d1e703b7d3d2d5fb6f67db427d",
+          "retrievedAt": "2026-12-15T10:07:11.571022+00:00",
+          "updatetime": "2026-12-10 11:49:46.36",
+          "lastActionTime": "2026-12-10 11:49:46.947"
+        }
+      },
+      "lastChecked": "2026-12-19T17:10:10.115571+00:00",
+      "verifiedMetadata": "8aebcf5054b0d088792db4e63a7c81030ac808606d001118936d121d77c37044",
+      "etag": "\"ccb53d3cd788dd1:0\"",
+      "lastModified": "Thu, 10 Dec 2026 18:49:50 GMT",
+      "lastOutcome": "verified",
+      "lastError": null
     },
     "2027/HB0077/109a98da1fe02c42b2ce": {
       "groupID": "109a98da1fe02c42b2ce",
       "bill": "HB0077",
       "version": "HB0077",
       "fileType": "Introduced",
-      "revisions": [],
+      "revisions": [
+        {
+          "path": "data/text-2027-raw/6480a3d8ffd996bbde08c648badcd46c992110881986d4be193a4e89df7d479e.xml",
+          "sha256": "6480a3d8ffd996bbde08c648badcd46c992110881986d4be193a4e89df7d479e",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0077.xml",
+          "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+          "session": "2027GS",
+          "bill": "HB0077",
+          "version": "HB0077",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0077.json",
+            "path": "data/catalog-raw/69ee4062c6ea992e3d64ea9ba794a7af344666ed6d47779d50594835b0b3bee2.json",
+            "sha256": "69ee4062c6ea992e3d64ea9ba794a7af344666ed6d47779d50594835b0b3bee2",
+            "retrievedAt": "2026-12-15T10:07:11.983944+00:00",
+            "updatetime": "2026-12-10 13:21:29.91",
+            "lastActionTime": "2026-12-10 13:21:29.907"
+          }
+        }
+      ],
       "metadataSource": {
         "url": "https://le.utah.gov/data/2027GS/HB0077.json",
         "path": "data/catalog-raw/69ee4062c6ea992e3d64ea9ba794a7af344666ed6d47779d50594835b0b3bee2.json",
@@ -5077,16 +5422,77 @@
       },
       "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0077.xml",
       "active": true,
-      "availability": "not_retrieved",
-      "status": "deferred",
-      "reason": "Per-run acquisition budget reached"
+      "availability": "verified",
+      "status": "verified",
+      "lastAttempt": "2026-12-19T17:10:10.115571+00:00",
+      "lastResponse": {
+        "path": "data/text-2027-raw/6480a3d8ffd996bbde08c648badcd46c992110881986d4be193a4e89df7d479e.xml",
+        "sha256": "6480a3d8ffd996bbde08c648badcd46c992110881986d4be193a4e89df7d479e",
+        "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0077.xml",
+        "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+        "session": "2027GS",
+        "bill": "HB0077",
+        "version": "HB0077",
+        "fileType": "Introduced",
+        "metadataSource": {
+          "url": "https://le.utah.gov/data/2027GS/HB0077.json",
+          "path": "data/catalog-raw/69ee4062c6ea992e3d64ea9ba794a7af344666ed6d47779d50594835b0b3bee2.json",
+          "sha256": "69ee4062c6ea992e3d64ea9ba794a7af344666ed6d47779d50594835b0b3bee2",
+          "retrievedAt": "2026-12-15T10:07:11.983944+00:00",
+          "updatetime": "2026-12-10 13:21:29.91",
+          "lastActionTime": "2026-12-10 13:21:29.907"
+        }
+      },
+      "verified": {
+        "path": "data/text-2027-raw/6480a3d8ffd996bbde08c648badcd46c992110881986d4be193a4e89df7d479e.xml",
+        "sha256": "6480a3d8ffd996bbde08c648badcd46c992110881986d4be193a4e89df7d479e",
+        "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0077.xml",
+        "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+        "session": "2027GS",
+        "bill": "HB0077",
+        "version": "HB0077",
+        "fileType": "Introduced",
+        "metadataSource": {
+          "url": "https://le.utah.gov/data/2027GS/HB0077.json",
+          "path": "data/catalog-raw/69ee4062c6ea992e3d64ea9ba794a7af344666ed6d47779d50594835b0b3bee2.json",
+          "sha256": "69ee4062c6ea992e3d64ea9ba794a7af344666ed6d47779d50594835b0b3bee2",
+          "retrievedAt": "2026-12-15T10:07:11.983944+00:00",
+          "updatetime": "2026-12-10 13:21:29.91",
+          "lastActionTime": "2026-12-10 13:21:29.907"
+        }
+      },
+      "lastChecked": "2026-12-19T17:10:10.115571+00:00",
+      "verifiedMetadata": "2b6ebc05192344dbc08cc6aa5ac8d5a725f769524d4060ddc060526b2c716ecd",
+      "etag": "\"cf575ace488dd1:0\"",
+      "lastModified": "Thu, 10 Dec 2026 20:21:33 GMT",
+      "lastOutcome": "verified",
+      "lastError": null
     },
     "2027/HB0078/bb36bfbcace5de51a28b": {
       "groupID": "bb36bfbcace5de51a28b",
       "bill": "HB0078",
       "version": "HB0078",
       "fileType": "Introduced",
-      "revisions": [],
+      "revisions": [
+        {
+          "path": "data/text-2027-raw/9e1eb15144b0dda61d14bb3d038daaf742e1b005d329974bc98cf0a3e7c22def.xml",
+          "sha256": "9e1eb15144b0dda61d14bb3d038daaf742e1b005d329974bc98cf0a3e7c22def",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0078.xml",
+          "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+          "session": "2027GS",
+          "bill": "HB0078",
+          "version": "HB0078",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0078.json",
+            "path": "data/catalog-raw/d8479d1e2d92c0cdca29720f92ee8766cce3c0e27a7f484c624757a9791342b8.json",
+            "sha256": "d8479d1e2d92c0cdca29720f92ee8766cce3c0e27a7f484c624757a9791342b8",
+            "retrievedAt": "2026-12-15T10:07:12.404059+00:00",
+            "updatetime": "2026-12-10 13:39:30.51",
+            "lastActionTime": "2026-12-10 13:39:28.947"
+          }
+        }
+      ],
       "metadataSource": {
         "url": "https://le.utah.gov/data/2027GS/HB0078.json",
         "path": "data/catalog-raw/d8479d1e2d92c0cdca29720f92ee8766cce3c0e27a7f484c624757a9791342b8.json",
@@ -5097,16 +5503,77 @@
       },
       "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0078.xml",
       "active": true,
-      "availability": "not_retrieved",
-      "status": "deferred",
-      "reason": "Per-run acquisition budget reached"
+      "availability": "verified",
+      "status": "verified",
+      "lastAttempt": "2026-12-19T17:10:10.115571+00:00",
+      "lastResponse": {
+        "path": "data/text-2027-raw/9e1eb15144b0dda61d14bb3d038daaf742e1b005d329974bc98cf0a3e7c22def.xml",
+        "sha256": "9e1eb15144b0dda61d14bb3d038daaf742e1b005d329974bc98cf0a3e7c22def",
+        "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0078.xml",
+        "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+        "session": "2027GS",
+        "bill": "HB0078",
+        "version": "HB0078",
+        "fileType": "Introduced",
+        "metadataSource": {
+          "url": "https://le.utah.gov/data/2027GS/HB0078.json",
+          "path": "data/catalog-raw/d8479d1e2d92c0cdca29720f92ee8766cce3c0e27a7f484c624757a9791342b8.json",
+          "sha256": "d8479d1e2d92c0cdca29720f92ee8766cce3c0e27a7f484c624757a9791342b8",
+          "retrievedAt": "2026-12-15T10:07:12.404059+00:00",
+          "updatetime": "2026-12-10 13:39:30.51",
+          "lastActionTime": "2026-12-10 13:39:28.947"
+        }
+      },
+      "verified": {
+        "path": "data/text-2027-raw/9e1eb15144b0dda61d14bb3d038daaf742e1b005d329974bc98cf0a3e7c22def.xml",
+        "sha256": "9e1eb15144b0dda61d14bb3d038daaf742e1b005d329974bc98cf0a3e7c22def",
+        "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0078.xml",
+        "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+        "session": "2027GS",
+        "bill": "HB0078",
+        "version": "HB0078",
+        "fileType": "Introduced",
+        "metadataSource": {
+          "url": "https://le.utah.gov/data/2027GS/HB0078.json",
+          "path": "data/catalog-raw/d8479d1e2d92c0cdca29720f92ee8766cce3c0e27a7f484c624757a9791342b8.json",
+          "sha256": "d8479d1e2d92c0cdca29720f92ee8766cce3c0e27a7f484c624757a9791342b8",
+          "retrievedAt": "2026-12-15T10:07:12.404059+00:00",
+          "updatetime": "2026-12-10 13:39:30.51",
+          "lastActionTime": "2026-12-10 13:39:28.947"
+        }
+      },
+      "lastChecked": "2026-12-19T17:10:10.115571+00:00",
+      "verifiedMetadata": "96c037f4481dc56d1b38f92208248bc8d4c4c328d1303856da76c8695f053d2c",
+      "etag": "\"d494c68de688dd1:0\"",
+      "lastModified": "Thu, 10 Dec 2026 20:39:29 GMT",
+      "lastOutcome": "verified",
+      "lastError": null
     },
     "2027/HB0079/ecdf59a1986aee8f8980": {
       "groupID": "ecdf59a1986aee8f8980",
       "bill": "HB0079",
       "version": "HB0079",
       "fileType": "Introduced",
-      "revisions": [],
+      "revisions": [
+        {
+          "path": "data/text-2027-raw/c5b058fd4ea96062bb90f44130b662158c1efcd839e806b6121b32f993ffcc5f.xml",
+          "sha256": "c5b058fd4ea96062bb90f44130b662158c1efcd839e806b6121b32f993ffcc5f",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0079.xml",
+          "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+          "session": "2027GS",
+          "bill": "HB0079",
+          "version": "HB0079",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0079.json",
+            "path": "data/catalog-raw/d4cc974870f2d1168c88977c457626e5c86e9c425e9dc733b89f0b6d5f4a3603.json",
+            "sha256": "d4cc974870f2d1168c88977c457626e5c86e9c425e9dc733b89f0b6d5f4a3603",
+            "retrievedAt": "2026-12-15T10:07:12.819629+00:00",
+            "updatetime": "2026-12-10 13:45:32.91",
+            "lastActionTime": "2026-12-10 13:45:34.687"
+          }
+        }
+      ],
       "metadataSource": {
         "url": "https://le.utah.gov/data/2027GS/HB0079.json",
         "path": "data/catalog-raw/d4cc974870f2d1168c88977c457626e5c86e9c425e9dc733b89f0b6d5f4a3603.json",
@@ -5117,16 +5584,77 @@
       },
       "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0079.xml",
       "active": true,
-      "availability": "not_retrieved",
-      "status": "deferred",
-      "reason": "Per-run acquisition budget reached"
+      "availability": "verified",
+      "status": "verified",
+      "lastAttempt": "2026-12-19T17:10:10.115571+00:00",
+      "lastResponse": {
+        "path": "data/text-2027-raw/c5b058fd4ea96062bb90f44130b662158c1efcd839e806b6121b32f993ffcc5f.xml",
+        "sha256": "c5b058fd4ea96062bb90f44130b662158c1efcd839e806b6121b32f993ffcc5f",
+        "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0079.xml",
+        "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+        "session": "2027GS",
+        "bill": "HB0079",
+        "version": "HB0079",
+        "fileType": "Introduced",
+        "metadataSource": {
+          "url": "https://le.utah.gov/data/2027GS/HB0079.json",
+          "path": "data/catalog-raw/d4cc974870f2d1168c88977c457626e5c86e9c425e9dc733b89f0b6d5f4a3603.json",
+          "sha256": "d4cc974870f2d1168c88977c457626e5c86e9c425e9dc733b89f0b6d5f4a3603",
+          "retrievedAt": "2026-12-15T10:07:12.819629+00:00",
+          "updatetime": "2026-12-10 13:45:32.91",
+          "lastActionTime": "2026-12-10 13:45:34.687"
+        }
+      },
+      "verified": {
+        "path": "data/text-2027-raw/c5b058fd4ea96062bb90f44130b662158c1efcd839e806b6121b32f993ffcc5f.xml",
+        "sha256": "c5b058fd4ea96062bb90f44130b662158c1efcd839e806b6121b32f993ffcc5f",
+        "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0079.xml",
+        "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+        "session": "2027GS",
+        "bill": "HB0079",
+        "version": "HB0079",
+        "fileType": "Introduced",
+        "metadataSource": {
+          "url": "https://le.utah.gov/data/2027GS/HB0079.json",
+          "path": "data/catalog-raw/d4cc974870f2d1168c88977c457626e5c86e9c425e9dc733b89f0b6d5f4a3603.json",
+          "sha256": "d4cc974870f2d1168c88977c457626e5c86e9c425e9dc733b89f0b6d5f4a3603",
+          "retrievedAt": "2026-12-15T10:07:12.819629+00:00",
+          "updatetime": "2026-12-10 13:45:32.91",
+          "lastActionTime": "2026-12-10 13:45:34.687"
+        }
+      },
+      "lastChecked": "2026-12-19T17:10:10.115571+00:00",
+      "verifiedMetadata": "2f085f6802b2eb0c4e16027c1d4a2c63c5327ad149569203a5fb3b40d08a21fe",
+      "etag": "\"27a936ae788dd1:0\"",
+      "lastModified": "Thu, 10 Dec 2026 20:45:38 GMT",
+      "lastOutcome": "verified",
+      "lastError": null
     },
     "2027/HB0080/3a7d3ea085b369f1c6ca": {
       "groupID": "3a7d3ea085b369f1c6ca",
       "bill": "HB0080",
       "version": "HB0080",
       "fileType": "Introduced",
-      "revisions": [],
+      "revisions": [
+        {
+          "path": "data/text-2027-raw/e29e6efd3e5a0aca2ccfb6e3decdd8873fe0513015a5b0fbfc57169dba312e2a.xml",
+          "sha256": "e29e6efd3e5a0aca2ccfb6e3decdd8873fe0513015a5b0fbfc57169dba312e2a",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0080.xml",
+          "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+          "session": "2027GS",
+          "bill": "HB0080",
+          "version": "HB0080",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0080.json",
+            "path": "data/catalog-raw/1f3b800626f81a83bd94d4c49ddb3fb4bc37af4bd5c5ac6fe6aab528967dc5cd.json",
+            "sha256": "1f3b800626f81a83bd94d4c49ddb3fb4bc37af4bd5c5ac6fe6aab528967dc5cd",
+            "retrievedAt": "2026-12-15T10:07:13.227720+00:00",
+            "updatetime": "2026-12-10 13:57:17.77",
+            "lastActionTime": "2026-12-10 13:57:14.183"
+          }
+        }
+      ],
       "metadataSource": {
         "url": "https://le.utah.gov/data/2027GS/HB0080.json",
         "path": "data/catalog-raw/1f3b800626f81a83bd94d4c49ddb3fb4bc37af4bd5c5ac6fe6aab528967dc5cd.json",
@@ -5137,16 +5665,77 @@
       },
       "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0080.xml",
       "active": true,
-      "availability": "not_retrieved",
-      "status": "deferred",
-      "reason": "Per-run acquisition budget reached"
+      "availability": "verified",
+      "status": "verified",
+      "lastAttempt": "2026-12-19T17:10:10.115571+00:00",
+      "lastResponse": {
+        "path": "data/text-2027-raw/e29e6efd3e5a0aca2ccfb6e3decdd8873fe0513015a5b0fbfc57169dba312e2a.xml",
+        "sha256": "e29e6efd3e5a0aca2ccfb6e3decdd8873fe0513015a5b0fbfc57169dba312e2a",
+        "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0080.xml",
+        "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+        "session": "2027GS",
+        "bill": "HB0080",
+        "version": "HB0080",
+        "fileType": "Introduced",
+        "metadataSource": {
+          "url": "https://le.utah.gov/data/2027GS/HB0080.json",
+          "path": "data/catalog-raw/1f3b800626f81a83bd94d4c49ddb3fb4bc37af4bd5c5ac6fe6aab528967dc5cd.json",
+          "sha256": "1f3b800626f81a83bd94d4c49ddb3fb4bc37af4bd5c5ac6fe6aab528967dc5cd",
+          "retrievedAt": "2026-12-15T10:07:13.227720+00:00",
+          "updatetime": "2026-12-10 13:57:17.77",
+          "lastActionTime": "2026-12-10 13:57:14.183"
+        }
+      },
+      "verified": {
+        "path": "data/text-2027-raw/e29e6efd3e5a0aca2ccfb6e3decdd8873fe0513015a5b0fbfc57169dba312e2a.xml",
+        "sha256": "e29e6efd3e5a0aca2ccfb6e3decdd8873fe0513015a5b0fbfc57169dba312e2a",
+        "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0080.xml",
+        "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+        "session": "2027GS",
+        "bill": "HB0080",
+        "version": "HB0080",
+        "fileType": "Introduced",
+        "metadataSource": {
+          "url": "https://le.utah.gov/data/2027GS/HB0080.json",
+          "path": "data/catalog-raw/1f3b800626f81a83bd94d4c49ddb3fb4bc37af4bd5c5ac6fe6aab528967dc5cd.json",
+          "sha256": "1f3b800626f81a83bd94d4c49ddb3fb4bc37af4bd5c5ac6fe6aab528967dc5cd",
+          "retrievedAt": "2026-12-15T10:07:13.227720+00:00",
+          "updatetime": "2026-12-10 13:57:17.77",
+          "lastActionTime": "2026-12-10 13:57:14.183"
+        }
+      },
+      "lastChecked": "2026-12-19T17:10:10.115571+00:00",
+      "verifiedMetadata": "ee98b641608fcb965028b1831b44ace9bc0a548693e3ab809d02d71d230d86fb",
+      "etag": "\"4a57df9e988dd1:0\"",
+      "lastModified": "Thu, 10 Dec 2026 20:57:16 GMT",
+      "lastOutcome": "verified",
+      "lastError": null
     },
     "2027/HB0081/69f16f62798d241ce378": {
       "groupID": "69f16f62798d241ce378",
       "bill": "HB0081",
       "version": "HB0081",
       "fileType": "Introduced",
-      "revisions": [],
+      "revisions": [
+        {
+          "path": "data/text-2027-raw/4298444969ff4845a644a08b41d1e8680131015d0e42f9993a4710fcc5bd943b.xml",
+          "sha256": "4298444969ff4845a644a08b41d1e8680131015d0e42f9993a4710fcc5bd943b",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0081.xml",
+          "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+          "session": "2027GS",
+          "bill": "HB0081",
+          "version": "HB0081",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0081.json",
+            "path": "data/catalog-raw/2c2d5351ed28226fb334dca6313d12798a957d504c877173b9f163dc43c9f049.json",
+            "sha256": "2c2d5351ed28226fb334dca6313d12798a957d504c877173b9f163dc43c9f049",
+            "retrievedAt": "2026-12-15T10:07:13.646906+00:00",
+            "updatetime": "2026-12-10 14:07:46.53",
+            "lastActionTime": "2026-12-10 14:07:46.527"
+          }
+        }
+      ],
       "metadataSource": {
         "url": "https://le.utah.gov/data/2027GS/HB0081.json",
         "path": "data/catalog-raw/2c2d5351ed28226fb334dca6313d12798a957d504c877173b9f163dc43c9f049.json",
@@ -5157,9 +5746,51 @@
       },
       "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0081.xml",
       "active": true,
-      "availability": "not_retrieved",
-      "status": "deferred",
-      "reason": "Per-run acquisition budget reached"
+      "availability": "verified",
+      "status": "verified",
+      "lastAttempt": "2026-12-19T17:10:10.115571+00:00",
+      "lastResponse": {
+        "path": "data/text-2027-raw/4298444969ff4845a644a08b41d1e8680131015d0e42f9993a4710fcc5bd943b.xml",
+        "sha256": "4298444969ff4845a644a08b41d1e8680131015d0e42f9993a4710fcc5bd943b",
+        "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0081.xml",
+        "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+        "session": "2027GS",
+        "bill": "HB0081",
+        "version": "HB0081",
+        "fileType": "Introduced",
+        "metadataSource": {
+          "url": "https://le.utah.gov/data/2027GS/HB0081.json",
+          "path": "data/catalog-raw/2c2d5351ed28226fb334dca6313d12798a957d504c877173b9f163dc43c9f049.json",
+          "sha256": "2c2d5351ed28226fb334dca6313d12798a957d504c877173b9f163dc43c9f049",
+          "retrievedAt": "2026-12-15T10:07:13.646906+00:00",
+          "updatetime": "2026-12-10 14:07:46.53",
+          "lastActionTime": "2026-12-10 14:07:46.527"
+        }
+      },
+      "verified": {
+        "path": "data/text-2027-raw/4298444969ff4845a644a08b41d1e8680131015d0e42f9993a4710fcc5bd943b.xml",
+        "sha256": "4298444969ff4845a644a08b41d1e8680131015d0e42f9993a4710fcc5bd943b",
+        "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0081.xml",
+        "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+        "session": "2027GS",
+        "bill": "HB0081",
+        "version": "HB0081",
+        "fileType": "Introduced",
+        "metadataSource": {
+          "url": "https://le.utah.gov/data/2027GS/HB0081.json",
+          "path": "data/catalog-raw/2c2d5351ed28226fb334dca6313d12798a957d504c877173b9f163dc43c9f049.json",
+          "sha256": "2c2d5351ed28226fb334dca6313d12798a957d504c877173b9f163dc43c9f049",
+          "retrievedAt": "2026-12-15T10:07:13.646906+00:00",
+          "updatetime": "2026-12-10 14:07:46.53",
+          "lastActionTime": "2026-12-10 14:07:46.527"
+        }
+      },
+      "lastChecked": "2026-12-19T17:10:10.115571+00:00",
+      "verifiedMetadata": "7c283b802635b0ec604f2c1275143bc5061a80f5f4b7c5ffd5100dbe23385601",
+      "etag": "\"58fc2a85ea88dd1:0\"",
+      "lastModified": "Thu, 10 Dec 2026 21:07:52 GMT",
+      "lastOutcome": "verified",
+      "lastError": null
     },
     "2027/HB0082/62199b78a552e54ddf82": {
       "groupID": "62199b78a552e54ddf82",
@@ -5178,8 +5809,29 @@
       "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0082.xml",
       "active": true,
       "availability": "not_retrieved",
-      "status": "deferred",
-      "reason": "Per-run acquisition budget reached"
+      "status": "rejected",
+      "lastAttempt": "2026-12-19T17:10:10.115571+00:00",
+      "lastResponse": {
+        "path": "data/text-2027-raw/8e50469902fd23e65486ab7088eede6f771bea456e50cbf9779518055a0454bc.xml",
+        "sha256": "8e50469902fd23e65486ab7088eede6f771bea456e50cbf9779518055a0454bc",
+        "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0082.xml",
+        "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+        "session": "2027GS",
+        "bill": "HB0082",
+        "version": "HB0082",
+        "fileType": "Introduced",
+        "metadataSource": {
+          "url": "https://le.utah.gov/data/2027GS/HB0082.json",
+          "path": "data/catalog-raw/5cea5e91c2130882e3baf26424ef6ef2260bc0662d26f6d247a718611df712b2.json",
+          "sha256": "5cea5e91c2130882e3baf26424ef6ef2260bc0662d26f6d247a718611df712b2",
+          "retrievedAt": "2026-12-15T10:07:14.058459+00:00",
+          "updatetime": "2026-12-10 14:26:05.623",
+          "lastActionTime": "2026-12-10 14:26:05.62"
+        }
+      },
+      "reason": "Unsupported section structure",
+      "lastOutcome": "rejected",
+      "lastError": "Unsupported section structure"
     },
     "2027/HB0083/c9f379ee896fed1eea7a": {
       "groupID": "c9f379ee896fed1eea7a",
@@ -7560,10 +8212,210 @@
       "availability": "not_retrieved",
       "status": "deferred",
       "reason": "Per-run acquisition budget reached"
+    },
+    "2027/HB0136/c9d24d001898ff6b1aee": {
+      "groupID": "c9d24d001898ff6b1aee",
+      "bill": "HB0136",
+      "version": "HB0136",
+      "fileType": "Introduced",
+      "revisions": [],
+      "metadataSource": {
+        "url": "https://le.utah.gov/data/2027GS/HB0136.json",
+        "path": "data/catalog-raw/c6a131b8add0097c93ea10e941a76cfce2c8d41e3b3b9a0fcdafc258cd7c1cfd.json",
+        "sha256": "c6a131b8add0097c93ea10e941a76cfce2c8d41e3b3b9a0fcdafc258cd7c1cfd",
+        "retrievedAt": "2026-12-19T17:08:43.863340+00:00",
+        "updatetime": "2026-12-17 13:54:21.983",
+        "lastActionTime": "2026-12-17 13:54:21.97"
+      },
+      "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0136.xml",
+      "active": true,
+      "availability": "not_retrieved",
+      "status": "deferred",
+      "reason": "Per-run acquisition budget reached"
+    },
+    "2027/HB0137/661f1f5893fc223715eb": {
+      "groupID": "661f1f5893fc223715eb",
+      "bill": "HB0137",
+      "version": "HB0137",
+      "fileType": "Introduced",
+      "revisions": [],
+      "metadataSource": {
+        "url": "https://le.utah.gov/data/2027GS/HB0137.json",
+        "path": "data/catalog-raw/e7e6c1b2199566fee279786eec72527678dacfcf63bda0623f655767e561af02.json",
+        "sha256": "e7e6c1b2199566fee279786eec72527678dacfcf63bda0623f655767e561af02",
+        "retrievedAt": "2026-12-19T17:08:44.269464+00:00",
+        "updatetime": "2026-12-17 14:07:14.907",
+        "lastActionTime": "2026-12-17 14:07:14.897"
+      },
+      "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0137.xml",
+      "active": true,
+      "availability": "not_retrieved",
+      "status": "deferred",
+      "reason": "Per-run acquisition budget reached"
+    },
+    "2027/HB0138/a422f33f7ae47669bc97": {
+      "groupID": "a422f33f7ae47669bc97",
+      "bill": "HB0138",
+      "version": "HB0138",
+      "fileType": "Introduced",
+      "revisions": [],
+      "metadataSource": {
+        "url": "https://le.utah.gov/data/2027GS/HB0138.json",
+        "path": "data/catalog-raw/330a71d9322871f72bb35e01676511498edc3700939dfbb6dc3aca3a2fede4e1.json",
+        "sha256": "330a71d9322871f72bb35e01676511498edc3700939dfbb6dc3aca3a2fede4e1",
+        "retrievedAt": "2026-12-19T17:08:44.732326+00:00",
+        "updatetime": "2026-12-17 14:16:28.377",
+        "lastActionTime": "2026-12-17 14:16:28.997"
+      },
+      "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0138.xml",
+      "active": true,
+      "availability": "not_retrieved",
+      "status": "deferred",
+      "reason": "Per-run acquisition budget reached"
+    },
+    "2027/HB0139/387a389d0078ffe54de2": {
+      "groupID": "387a389d0078ffe54de2",
+      "bill": "HB0139",
+      "version": "HB0139",
+      "fileType": "Introduced",
+      "revisions": [],
+      "metadataSource": {
+        "url": "https://le.utah.gov/data/2027GS/HB0139.json",
+        "path": "data/catalog-raw/f313f7f3a9fc2c36dd78db1e686a3be9ec2589f81c6b31763dfcc64cd326b1bf.json",
+        "sha256": "f313f7f3a9fc2c36dd78db1e686a3be9ec2589f81c6b31763dfcc64cd326b1bf",
+        "retrievedAt": "2026-12-19T17:08:45.192103+00:00",
+        "updatetime": "2026-12-17 15:00:27.147",
+        "lastActionTime": "2026-12-17 15:00:27.143"
+      },
+      "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0139.xml",
+      "active": true,
+      "availability": "not_retrieved",
+      "status": "deferred",
+      "reason": "Per-run acquisition budget reached"
+    },
+    "2027/HB0140/42ce170ba3ef6588baaf": {
+      "groupID": "42ce170ba3ef6588baaf",
+      "bill": "HB0140",
+      "version": "HB0140",
+      "fileType": "Introduced",
+      "revisions": [],
+      "metadataSource": {
+        "url": "https://le.utah.gov/data/2027GS/HB0140.json",
+        "path": "data/catalog-raw/b5d10cb12e8f21bfc6550aac6e4037c652c83e0e03165f30fef1e9cc059636c5.json",
+        "sha256": "b5d10cb12e8f21bfc6550aac6e4037c652c83e0e03165f30fef1e9cc059636c5",
+        "retrievedAt": "2026-12-19T17:08:45.673530+00:00",
+        "updatetime": "2026-12-17 15:04:25.23",
+        "lastActionTime": "2026-12-17 15:04:25.227"
+      },
+      "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0140.xml",
+      "active": true,
+      "availability": "not_retrieved",
+      "status": "deferred",
+      "reason": "Per-run acquisition budget reached"
+    },
+    "2027/HB0141/95948071b3e93792e957": {
+      "groupID": "95948071b3e93792e957",
+      "bill": "HB0141",
+      "version": "HB0141",
+      "fileType": "Introduced",
+      "revisions": [],
+      "metadataSource": {
+        "url": "https://le.utah.gov/data/2027GS/HB0141.json",
+        "path": "data/catalog-raw/2a89db1ede893e20114eaf062b277669536a0881303f81a5795660cbc01985f2.json",
+        "sha256": "2a89db1ede893e20114eaf062b277669536a0881303f81a5795660cbc01985f2",
+        "retrievedAt": "2026-12-19T17:08:46.154074+00:00",
+        "updatetime": "2026-12-18 10:48:55.95",
+        "lastActionTime": "2026-12-18 10:48:55.947"
+      },
+      "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0141.xml",
+      "active": true,
+      "availability": "not_retrieved",
+      "status": "deferred",
+      "reason": "Per-run acquisition budget reached"
+    },
+    "2027/HB0142/fe9a70725ba60b5f0739": {
+      "groupID": "fe9a70725ba60b5f0739",
+      "bill": "HB0142",
+      "version": "HB0142",
+      "fileType": "Introduced",
+      "revisions": [],
+      "metadataSource": {
+        "url": "https://le.utah.gov/data/2027GS/HB0142.json",
+        "path": "data/catalog-raw/30956a58f4438c4dffa822587fb84d061af8b134a2f34dbdf7d6c54e03d5e1a7.json",
+        "sha256": "30956a58f4438c4dffa822587fb84d061af8b134a2f34dbdf7d6c54e03d5e1a7",
+        "retrievedAt": "2026-12-19T17:08:46.566817+00:00",
+        "updatetime": "2026-12-18 10:52:12.31",
+        "lastActionTime": "2026-12-18 10:52:12.947"
+      },
+      "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0142.xml",
+      "active": true,
+      "availability": "not_retrieved",
+      "status": "deferred",
+      "reason": "Per-run acquisition budget reached"
+    },
+    "2027/SB0084/e03a053de9d660d1d6b1": {
+      "groupID": "e03a053de9d660d1d6b1",
+      "bill": "SB0084",
+      "version": "SB0084",
+      "fileType": "Introduced",
+      "revisions": [],
+      "metadataSource": {
+        "url": "https://le.utah.gov/data/2027GS/SB0084.json",
+        "path": "data/catalog-raw/5e2fe609b1218bc81a6252bf978131c06c0a4f053b67035fa652ae6ab840d24c.json",
+        "sha256": "5e2fe609b1218bc81a6252bf978131c06c0a4f053b67035fa652ae6ab840d24c",
+        "retrievedAt": "2026-12-19T17:08:47.182307+00:00",
+        "updatetime": "2026-12-17 14:03:43.967",
+        "lastActionTime": "2026-12-17 14:03:43.953"
+      },
+      "url": "https://le.utah.gov/Session/2027/bills/introduced/SB0084.xml",
+      "active": true,
+      "availability": "not_retrieved",
+      "status": "deferred",
+      "reason": "Per-run acquisition budget reached"
+    },
+    "2027/SB0085/f3a67e81eb977b90d683": {
+      "groupID": "f3a67e81eb977b90d683",
+      "bill": "SB0085",
+      "version": "SB0085",
+      "fileType": "Introduced",
+      "revisions": [],
+      "metadataSource": {
+        "url": "https://le.utah.gov/data/2027GS/SB0085.json",
+        "path": "data/catalog-raw/d615ae9dbd56e554d57fb55db7fed79584c6a1861f80b4b93e90a4c13543f606.json",
+        "sha256": "d615ae9dbd56e554d57fb55db7fed79584c6a1861f80b4b93e90a4c13543f606",
+        "retrievedAt": "2026-12-19T17:08:47.656237+00:00",
+        "updatetime": "2026-12-17 14:10:45.66",
+        "lastActionTime": "2026-12-17 14:10:45.64"
+      },
+      "url": "https://le.utah.gov/Session/2027/bills/introduced/SB0085.xml",
+      "active": true,
+      "availability": "not_retrieved",
+      "status": "deferred",
+      "reason": "Per-run acquisition budget reached"
+    },
+    "2027/SB0086/8f3cdea4924128026b16": {
+      "groupID": "8f3cdea4924128026b16",
+      "bill": "SB0086",
+      "version": "SB0086",
+      "fileType": "Introduced",
+      "revisions": [],
+      "metadataSource": {
+        "url": "https://le.utah.gov/data/2027GS/SB0086.json",
+        "path": "data/catalog-raw/bb350f624ec1daead0abd59d8985c05f2f876714fef360a9111311510c68e1d2.json",
+        "sha256": "bb350f624ec1daead0abd59d8985c05f2f876714fef360a9111311510c68e1d2",
+        "retrievedAt": "2026-12-19T17:08:48.082132+00:00",
+        "updatetime": "2026-12-17 14:22:02.09",
+        "lastActionTime": "2026-12-17 14:22:03.013"
+      },
+      "url": "https://le.utah.gov/Session/2027/bills/introduced/SB0086.xml",
+      "active": true,
+      "availability": "not_retrieved",
+      "status": "deferred",
+      "reason": "Per-run acquisition budget reached"
     }
   },
   "lastRun": {
-    "attemptedAt": "2026-12-16T21:08:45.026507+00:00",
+    "attemptedAt": "2026-12-19T17:10:10.115571+00:00",
     "status": "partial",
     "attemptedDocuments": 12,
     "limits": {
@@ -7575,643 +8427,506 @@
       "recheckDays": 7
     },
     "counts": {
-      "verified": 32,
+      "verified": 42,
       "not_retrieved": 0,
       "failed": 0,
-      "rejected": 1,
-      "deferred": 177
+      "rejected": 2,
+      "deferred": 176
     },
     "documents": [
       {
         "lastOutcome": "verified",
         "lastError": null,
-        "key": "2027/HB0059/211129702e6dcb3ac71c",
+        "key": "2027/HB0071/4bfd4ca31ead957fb449",
         "status": "verified",
         "availability": "verified",
         "reason": null,
         "source": {
-          "path": "data/text-2027-raw/3491bd0afaa5f20b7f458e743385b083e46429df7965932aa5807e9192d45a11.xml",
-          "sha256": "3491bd0afaa5f20b7f458e743385b083e46429df7965932aa5807e9192d45a11",
-          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0059.xml",
-          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
+          "path": "data/text-2027-raw/989487832ac37735439b75fea7edd33cf6bffdc23a534602215802caa0def2ae.xml",
+          "sha256": "989487832ac37735439b75fea7edd33cf6bffdc23a534602215802caa0def2ae",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0071.xml",
+          "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
           "session": "2027GS",
-          "bill": "HB0059",
-          "version": "HB0059",
+          "bill": "HB0071",
+          "version": "HB0071",
           "fileType": "Introduced",
           "metadataSource": {
-            "url": "https://le.utah.gov/data/2027GS/HB0059.json",
-            "path": "data/catalog-raw/df631fa5e679c2c175d25a3684bcffda564cc471ec917bf2b4301c3eee964e8a.json",
-            "sha256": "df631fa5e679c2c175d25a3684bcffda564cc471ec917bf2b4301c3eee964e8a",
-            "retrievedAt": "2026-12-15T10:07:04.515875+00:00",
-            "updatetime": "2026-12-14 12:07:45.51",
-            "lastActionTime": "2026-12-08 12:37:58.043"
+            "url": "https://le.utah.gov/data/2027GS/HB0071.json",
+            "path": "data/catalog-raw/774b723f82ed77fdb6380818602e3d290ca956adee6372c01c42bb390fcad2db.json",
+            "sha256": "774b723f82ed77fdb6380818602e3d290ca956adee6372c01c42bb390fcad2db",
+            "retrievedAt": "2026-12-15T10:07:09.518581+00:00",
+            "updatetime": "2026-12-09 11:43:33.7",
+            "lastActionTime": "2026-12-09 11:43:34.277"
           }
         },
         "lastResponse": {
-          "path": "data/text-2027-raw/3491bd0afaa5f20b7f458e743385b083e46429df7965932aa5807e9192d45a11.xml",
-          "sha256": "3491bd0afaa5f20b7f458e743385b083e46429df7965932aa5807e9192d45a11",
-          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0059.xml",
-          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
+          "path": "data/text-2027-raw/989487832ac37735439b75fea7edd33cf6bffdc23a534602215802caa0def2ae.xml",
+          "sha256": "989487832ac37735439b75fea7edd33cf6bffdc23a534602215802caa0def2ae",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0071.xml",
+          "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
           "session": "2027GS",
-          "bill": "HB0059",
-          "version": "HB0059",
+          "bill": "HB0071",
+          "version": "HB0071",
           "fileType": "Introduced",
           "metadataSource": {
-            "url": "https://le.utah.gov/data/2027GS/HB0059.json",
-            "path": "data/catalog-raw/df631fa5e679c2c175d25a3684bcffda564cc471ec917bf2b4301c3eee964e8a.json",
-            "sha256": "df631fa5e679c2c175d25a3684bcffda564cc471ec917bf2b4301c3eee964e8a",
-            "retrievedAt": "2026-12-15T10:07:04.515875+00:00",
-            "updatetime": "2026-12-14 12:07:45.51",
-            "lastActionTime": "2026-12-08 12:37:58.043"
+            "url": "https://le.utah.gov/data/2027GS/HB0071.json",
+            "path": "data/catalog-raw/774b723f82ed77fdb6380818602e3d290ca956adee6372c01c42bb390fcad2db.json",
+            "sha256": "774b723f82ed77fdb6380818602e3d290ca956adee6372c01c42bb390fcad2db",
+            "retrievedAt": "2026-12-15T10:07:09.518581+00:00",
+            "updatetime": "2026-12-09 11:43:33.7",
+            "lastActionTime": "2026-12-09 11:43:34.277"
           }
         }
       },
       {
         "lastOutcome": "verified",
         "lastError": null,
-        "key": "2027/HB0060/c756db184b70ec2b76e4",
+        "key": "2027/HB0072/523787dbd9365843aa46",
         "status": "verified",
         "availability": "verified",
         "reason": null,
         "source": {
-          "path": "data/text-2027-raw/d2c65ecbfb2e902ea7ce92d7b793af1e63bbf508243be85df7141ce2b991d7d4.xml",
-          "sha256": "d2c65ecbfb2e902ea7ce92d7b793af1e63bbf508243be85df7141ce2b991d7d4",
-          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0060.xml",
-          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
+          "path": "data/text-2027-raw/36147a49fe10c0b09d64a043e3de7d265573af30d36825823f97fb7c70079c1c.xml",
+          "sha256": "36147a49fe10c0b09d64a043e3de7d265573af30d36825823f97fb7c70079c1c",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0072.xml",
+          "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
           "session": "2027GS",
-          "bill": "HB0060",
-          "version": "HB0060",
+          "bill": "HB0072",
+          "version": "HB0072",
           "fileType": "Introduced",
           "metadataSource": {
-            "url": "https://le.utah.gov/data/2027GS/HB0060.json",
-            "path": "data/catalog-raw/b9c7749b67cf926d49ca2a2b47ae51a1a9eb2d323e099f98301a05e09d98f3e9.json",
-            "sha256": "b9c7749b67cf926d49ca2a2b47ae51a1a9eb2d323e099f98301a05e09d98f3e9",
-            "retrievedAt": "2026-12-15T10:07:04.927194+00:00",
-            "updatetime": "2026-12-08 13:43:35.03",
-            "lastActionTime": "2026-12-08 13:43:35.027"
+            "url": "https://le.utah.gov/data/2027GS/HB0072.json",
+            "path": "data/catalog-raw/6b4230bbacba876cecb0f06933bef3e45347ed11e42954b6fd491c634f35f4a9.json",
+            "sha256": "6b4230bbacba876cecb0f06933bef3e45347ed11e42954b6fd491c634f35f4a9",
+            "retrievedAt": "2026-12-15T10:07:09.928587+00:00",
+            "updatetime": "2026-12-14 12:16:51.31",
+            "lastActionTime": "2026-12-09 11:54:29.803"
           }
         },
         "lastResponse": {
-          "path": "data/text-2027-raw/d2c65ecbfb2e902ea7ce92d7b793af1e63bbf508243be85df7141ce2b991d7d4.xml",
-          "sha256": "d2c65ecbfb2e902ea7ce92d7b793af1e63bbf508243be85df7141ce2b991d7d4",
-          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0060.xml",
-          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
+          "path": "data/text-2027-raw/36147a49fe10c0b09d64a043e3de7d265573af30d36825823f97fb7c70079c1c.xml",
+          "sha256": "36147a49fe10c0b09d64a043e3de7d265573af30d36825823f97fb7c70079c1c",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0072.xml",
+          "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
           "session": "2027GS",
-          "bill": "HB0060",
-          "version": "HB0060",
+          "bill": "HB0072",
+          "version": "HB0072",
           "fileType": "Introduced",
           "metadataSource": {
-            "url": "https://le.utah.gov/data/2027GS/HB0060.json",
-            "path": "data/catalog-raw/b9c7749b67cf926d49ca2a2b47ae51a1a9eb2d323e099f98301a05e09d98f3e9.json",
-            "sha256": "b9c7749b67cf926d49ca2a2b47ae51a1a9eb2d323e099f98301a05e09d98f3e9",
-            "retrievedAt": "2026-12-15T10:07:04.927194+00:00",
-            "updatetime": "2026-12-08 13:43:35.03",
-            "lastActionTime": "2026-12-08 13:43:35.027"
-          }
-        }
-      },
-      {
-        "lastOutcome": "verified",
-        "lastError": null,
-        "key": "2027/HB0061/c2caf551df7c5f999955",
-        "status": "verified",
-        "availability": "verified",
-        "reason": null,
-        "source": {
-          "path": "data/text-2027-raw/f7d2359811472575d42be3f7a4ba9008693b0eba9e96ed571b5cb8ebe8bef6b1.xml",
-          "sha256": "f7d2359811472575d42be3f7a4ba9008693b0eba9e96ed571b5cb8ebe8bef6b1",
-          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0061.xml",
-          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
-          "session": "2027GS",
-          "bill": "HB0061",
-          "version": "HB0061",
-          "fileType": "Introduced",
-          "metadataSource": {
-            "url": "https://le.utah.gov/data/2027GS/HB0061.json",
-            "path": "data/catalog-raw/1ed3ef52d252fadd48b4481374329e816df5c5ea916bb3e1f28ed6419ed331f2.json",
-            "sha256": "1ed3ef52d252fadd48b4481374329e816df5c5ea916bb3e1f28ed6419ed331f2",
-            "retrievedAt": "2026-12-15T10:07:05.349366+00:00",
-            "updatetime": "2026-12-09 20:12:49.757",
-            "lastActionTime": "2026-12-08 13:47:13.187"
-          }
-        },
-        "lastResponse": {
-          "path": "data/text-2027-raw/f7d2359811472575d42be3f7a4ba9008693b0eba9e96ed571b5cb8ebe8bef6b1.xml",
-          "sha256": "f7d2359811472575d42be3f7a4ba9008693b0eba9e96ed571b5cb8ebe8bef6b1",
-          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0061.xml",
-          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
-          "session": "2027GS",
-          "bill": "HB0061",
-          "version": "HB0061",
-          "fileType": "Introduced",
-          "metadataSource": {
-            "url": "https://le.utah.gov/data/2027GS/HB0061.json",
-            "path": "data/catalog-raw/1ed3ef52d252fadd48b4481374329e816df5c5ea916bb3e1f28ed6419ed331f2.json",
-            "sha256": "1ed3ef52d252fadd48b4481374329e816df5c5ea916bb3e1f28ed6419ed331f2",
-            "retrievedAt": "2026-12-15T10:07:05.349366+00:00",
-            "updatetime": "2026-12-09 20:12:49.757",
-            "lastActionTime": "2026-12-08 13:47:13.187"
-          }
-        }
-      },
-      {
-        "lastOutcome": "verified",
-        "lastError": null,
-        "key": "2027/HB0062/45ef97a7aec8f2ac66ec",
-        "status": "verified",
-        "availability": "verified",
-        "reason": null,
-        "source": {
-          "path": "data/text-2027-raw/c1c9b00a87852dbf7b6e333587d26c5f0a83c54d78b82308fa333df146d8261d.xml",
-          "sha256": "c1c9b00a87852dbf7b6e333587d26c5f0a83c54d78b82308fa333df146d8261d",
-          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0062.xml",
-          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
-          "session": "2027GS",
-          "bill": "HB0062",
-          "version": "HB0062",
-          "fileType": "Introduced",
-          "metadataSource": {
-            "url": "https://le.utah.gov/data/2027GS/HB0062.json",
-            "path": "data/catalog-raw/76deefbace7ca97d373859f938c163e5701807fd3b9e6cb397fc9220af760ee7.json",
-            "sha256": "76deefbace7ca97d373859f938c163e5701807fd3b9e6cb397fc9220af760ee7",
-            "retrievedAt": "2026-12-15T10:07:05.767327+00:00",
-            "updatetime": "2026-12-08 13:53:03.88",
-            "lastActionTime": "2026-12-08 13:53:04.46"
-          }
-        },
-        "lastResponse": {
-          "path": "data/text-2027-raw/c1c9b00a87852dbf7b6e333587d26c5f0a83c54d78b82308fa333df146d8261d.xml",
-          "sha256": "c1c9b00a87852dbf7b6e333587d26c5f0a83c54d78b82308fa333df146d8261d",
-          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0062.xml",
-          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
-          "session": "2027GS",
-          "bill": "HB0062",
-          "version": "HB0062",
-          "fileType": "Introduced",
-          "metadataSource": {
-            "url": "https://le.utah.gov/data/2027GS/HB0062.json",
-            "path": "data/catalog-raw/76deefbace7ca97d373859f938c163e5701807fd3b9e6cb397fc9220af760ee7.json",
-            "sha256": "76deefbace7ca97d373859f938c163e5701807fd3b9e6cb397fc9220af760ee7",
-            "retrievedAt": "2026-12-15T10:07:05.767327+00:00",
-            "updatetime": "2026-12-08 13:53:03.88",
-            "lastActionTime": "2026-12-08 13:53:04.46"
-          }
-        }
-      },
-      {
-        "lastOutcome": "verified",
-        "lastError": null,
-        "key": "2027/HB0063/a681d92c8bd4f940dc5d",
-        "status": "verified",
-        "availability": "verified",
-        "reason": null,
-        "source": {
-          "path": "data/text-2027-raw/cb00eeb77f572ac76c3d75608017a846747bbdaf421192555946337f20058cb9.xml",
-          "sha256": "cb00eeb77f572ac76c3d75608017a846747bbdaf421192555946337f20058cb9",
-          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0063.xml",
-          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
-          "session": "2027GS",
-          "bill": "HB0063",
-          "version": "HB0063",
-          "fileType": "Introduced",
-          "metadataSource": {
-            "url": "https://le.utah.gov/data/2027GS/HB0063.json",
-            "path": "data/catalog-raw/e65507d9b502bf011fef370bed350da1488d5f2deb25b5cff811ec0a4241e71d.json",
-            "sha256": "e65507d9b502bf011fef370bed350da1488d5f2deb25b5cff811ec0a4241e71d",
-            "retrievedAt": "2026-12-15T10:07:06.187534+00:00",
-            "updatetime": "2026-12-09 09:37:50.357",
-            "lastActionTime": "2026-12-09 09:37:50.353"
-          }
-        },
-        "lastResponse": {
-          "path": "data/text-2027-raw/cb00eeb77f572ac76c3d75608017a846747bbdaf421192555946337f20058cb9.xml",
-          "sha256": "cb00eeb77f572ac76c3d75608017a846747bbdaf421192555946337f20058cb9",
-          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0063.xml",
-          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
-          "session": "2027GS",
-          "bill": "HB0063",
-          "version": "HB0063",
-          "fileType": "Introduced",
-          "metadataSource": {
-            "url": "https://le.utah.gov/data/2027GS/HB0063.json",
-            "path": "data/catalog-raw/e65507d9b502bf011fef370bed350da1488d5f2deb25b5cff811ec0a4241e71d.json",
-            "sha256": "e65507d9b502bf011fef370bed350da1488d5f2deb25b5cff811ec0a4241e71d",
-            "retrievedAt": "2026-12-15T10:07:06.187534+00:00",
-            "updatetime": "2026-12-09 09:37:50.357",
-            "lastActionTime": "2026-12-09 09:37:50.353"
-          }
-        }
-      },
-      {
-        "lastOutcome": "verified",
-        "lastError": null,
-        "key": "2027/HB0064/21b0a657b66248c9cf66",
-        "status": "verified",
-        "availability": "verified",
-        "reason": null,
-        "source": {
-          "path": "data/text-2027-raw/92f816f98cbb101bdbabe7e28dec1e6b2ddf8d371ae2050fc585390e501d14ab.xml",
-          "sha256": "92f816f98cbb101bdbabe7e28dec1e6b2ddf8d371ae2050fc585390e501d14ab",
-          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0064.xml",
-          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
-          "session": "2027GS",
-          "bill": "HB0064",
-          "version": "HB0064",
-          "fileType": "Introduced",
-          "metadataSource": {
-            "url": "https://le.utah.gov/data/2027GS/HB0064.json",
-            "path": "data/catalog-raw/439f737a0f2f7ef580e620cab1c13d87b4f97b392a039fe23638051bb554e67f.json",
-            "sha256": "439f737a0f2f7ef580e620cab1c13d87b4f97b392a039fe23638051bb554e67f",
-            "retrievedAt": "2026-12-15T10:07:06.609193+00:00",
-            "updatetime": "2026-12-09 09:46:44.267",
-            "lastActionTime": "2026-12-09 09:46:45.7"
-          }
-        },
-        "lastResponse": {
-          "path": "data/text-2027-raw/92f816f98cbb101bdbabe7e28dec1e6b2ddf8d371ae2050fc585390e501d14ab.xml",
-          "sha256": "92f816f98cbb101bdbabe7e28dec1e6b2ddf8d371ae2050fc585390e501d14ab",
-          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0064.xml",
-          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
-          "session": "2027GS",
-          "bill": "HB0064",
-          "version": "HB0064",
-          "fileType": "Introduced",
-          "metadataSource": {
-            "url": "https://le.utah.gov/data/2027GS/HB0064.json",
-            "path": "data/catalog-raw/439f737a0f2f7ef580e620cab1c13d87b4f97b392a039fe23638051bb554e67f.json",
-            "sha256": "439f737a0f2f7ef580e620cab1c13d87b4f97b392a039fe23638051bb554e67f",
-            "retrievedAt": "2026-12-15T10:07:06.609193+00:00",
-            "updatetime": "2026-12-09 09:46:44.267",
-            "lastActionTime": "2026-12-09 09:46:45.7"
+            "url": "https://le.utah.gov/data/2027GS/HB0072.json",
+            "path": "data/catalog-raw/6b4230bbacba876cecb0f06933bef3e45347ed11e42954b6fd491c634f35f4a9.json",
+            "sha256": "6b4230bbacba876cecb0f06933bef3e45347ed11e42954b6fd491c634f35f4a9",
+            "retrievedAt": "2026-12-15T10:07:09.928587+00:00",
+            "updatetime": "2026-12-14 12:16:51.31",
+            "lastActionTime": "2026-12-09 11:54:29.803"
           }
         }
       },
       {
         "lastOutcome": "rejected",
         "lastError": "Unsupported section structure",
-        "key": "2027/HB0065/88e8a4345f74bb1dbbf3",
+        "key": "2027/HB0073/9f7ade15972ed3679e2e",
         "status": "rejected",
         "availability": "not_retrieved",
         "reason": "Unsupported section structure",
         "source": null,
         "lastResponse": {
-          "path": "data/text-2027-raw/7204ffe39b0522a60d4ac69d58cb7488c82dff054618a619d369d61930bd6922.xml",
-          "sha256": "7204ffe39b0522a60d4ac69d58cb7488c82dff054618a619d369d61930bd6922",
-          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0065.xml",
-          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
+          "path": "data/text-2027-raw/c0fd476db9e4a6de0a57b7735fb92847009b42dfb173f3bd478e93d2eb17152c.xml",
+          "sha256": "c0fd476db9e4a6de0a57b7735fb92847009b42dfb173f3bd478e93d2eb17152c",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0073.xml",
+          "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
           "session": "2027GS",
-          "bill": "HB0065",
-          "version": "HB0065",
+          "bill": "HB0073",
+          "version": "HB0073",
           "fileType": "Introduced",
           "metadataSource": {
-            "url": "https://le.utah.gov/data/2027GS/HB0065.json",
-            "path": "data/catalog-raw/9c90e8d3678390eec732e99ab77a336275e121151b4add2ffe2b7baabf524bc3.json",
-            "sha256": "9c90e8d3678390eec732e99ab77a336275e121151b4add2ffe2b7baabf524bc3",
-            "retrievedAt": "2026-12-15T10:07:07.019619+00:00",
-            "updatetime": "2026-12-09 10:17:37.813",
-            "lastActionTime": "2026-12-09 10:17:39.51"
+            "url": "https://le.utah.gov/data/2027GS/HB0073.json",
+            "path": "data/catalog-raw/308009dabc98dd41425c7b77f58918ef4f70af02fea45b9ada4aa2d7b3cd2502.json",
+            "sha256": "308009dabc98dd41425c7b77f58918ef4f70af02fea45b9ada4aa2d7b3cd2502",
+            "retrievedAt": "2026-12-15T10:07:10.339162+00:00",
+            "updatetime": "2026-12-09 12:01:42.927",
+            "lastActionTime": "2026-12-09 12:01:42.923"
           }
         }
       },
       {
         "lastOutcome": "verified",
-        "lastError": null,
-        "key": "2027/HB0066/bfabc16d5230209de5ac",
-        "status": "verified",
-        "availability": "verified",
-        "reason": null,
-        "source": {
-          "path": "data/text-2027-raw/57acbde964709ffb5b0d38d8d1b25e580f3bab4fa722fe460474afa7ced60499.xml",
-          "sha256": "57acbde964709ffb5b0d38d8d1b25e580f3bab4fa722fe460474afa7ced60499",
-          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0066.xml",
-          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
-          "session": "2027GS",
-          "bill": "HB0066",
-          "version": "HB0066",
-          "fileType": "Introduced",
-          "metadataSource": {
-            "url": "https://le.utah.gov/data/2027GS/HB0066.json",
-            "path": "data/catalog-raw/323baee2fb5f5f81d1497f2701a07ef46e81125ec5d85ef059d1e181b474ad5f.json",
-            "sha256": "323baee2fb5f5f81d1497f2701a07ef46e81125ec5d85ef059d1e181b474ad5f",
-            "retrievedAt": "2026-12-15T10:07:07.428871+00:00",
-            "updatetime": "2026-12-09 10:51:24.12",
-            "lastActionTime": "2026-12-09 10:51:24.787"
-          }
-        },
-        "lastResponse": {
-          "path": "data/text-2027-raw/57acbde964709ffb5b0d38d8d1b25e580f3bab4fa722fe460474afa7ced60499.xml",
-          "sha256": "57acbde964709ffb5b0d38d8d1b25e580f3bab4fa722fe460474afa7ced60499",
-          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0066.xml",
-          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
-          "session": "2027GS",
-          "bill": "HB0066",
-          "version": "HB0066",
-          "fileType": "Introduced",
-          "metadataSource": {
-            "url": "https://le.utah.gov/data/2027GS/HB0066.json",
-            "path": "data/catalog-raw/323baee2fb5f5f81d1497f2701a07ef46e81125ec5d85ef059d1e181b474ad5f.json",
-            "sha256": "323baee2fb5f5f81d1497f2701a07ef46e81125ec5d85ef059d1e181b474ad5f",
-            "retrievedAt": "2026-12-15T10:07:07.428871+00:00",
-            "updatetime": "2026-12-09 10:51:24.12",
-            "lastActionTime": "2026-12-09 10:51:24.787"
-          }
-        }
-      },
-      {
-        "lastOutcome": "verified",
-        "lastError": null,
-        "key": "2027/HB0067/3f93726fa1e7e162f666",
-        "status": "verified",
-        "availability": "verified",
-        "reason": null,
-        "source": {
-          "path": "data/text-2027-raw/fdad2e337128ec084c6e78920d73a420286305faa19021c40de928b7f4bf477f.xml",
-          "sha256": "fdad2e337128ec084c6e78920d73a420286305faa19021c40de928b7f4bf477f",
-          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0067.xml",
-          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
-          "session": "2027GS",
-          "bill": "HB0067",
-          "version": "HB0067",
-          "fileType": "Introduced",
-          "metadataSource": {
-            "url": "https://le.utah.gov/data/2027GS/HB0067.json",
-            "path": "data/catalog-raw/eabb09b8a64722357899e4c22253d588172e7d222ae7472f6dcd13a9c6495972.json",
-            "sha256": "eabb09b8a64722357899e4c22253d588172e7d222ae7472f6dcd13a9c6495972",
-            "retrievedAt": "2026-12-15T10:07:07.846398+00:00",
-            "updatetime": "2026-12-14 11:14:28.513",
-            "lastActionTime": "2026-12-09 11:02:37.83"
-          }
-        },
-        "lastResponse": {
-          "path": "data/text-2027-raw/fdad2e337128ec084c6e78920d73a420286305faa19021c40de928b7f4bf477f.xml",
-          "sha256": "fdad2e337128ec084c6e78920d73a420286305faa19021c40de928b7f4bf477f",
-          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0067.xml",
-          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
-          "session": "2027GS",
-          "bill": "HB0067",
-          "version": "HB0067",
-          "fileType": "Introduced",
-          "metadataSource": {
-            "url": "https://le.utah.gov/data/2027GS/HB0067.json",
-            "path": "data/catalog-raw/eabb09b8a64722357899e4c22253d588172e7d222ae7472f6dcd13a9c6495972.json",
-            "sha256": "eabb09b8a64722357899e4c22253d588172e7d222ae7472f6dcd13a9c6495972",
-            "retrievedAt": "2026-12-15T10:07:07.846398+00:00",
-            "updatetime": "2026-12-14 11:14:28.513",
-            "lastActionTime": "2026-12-09 11:02:37.83"
-          }
-        }
-      },
-      {
-        "lastOutcome": "verified",
-        "lastError": null,
-        "key": "2027/HB0068/cf214e58e0574b8bc452",
-        "status": "verified",
-        "availability": "verified",
-        "reason": null,
-        "source": {
-          "path": "data/text-2027-raw/ba67164de1ea9e591fbe122bf2b8be7ff2f4e975bda1e28b9ed515b984fc8815.xml",
-          "sha256": "ba67164de1ea9e591fbe122bf2b8be7ff2f4e975bda1e28b9ed515b984fc8815",
-          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0068.xml",
-          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
-          "session": "2027GS",
-          "bill": "HB0068",
-          "version": "HB0068",
-          "fileType": "Introduced",
-          "metadataSource": {
-            "url": "https://le.utah.gov/data/2027GS/HB0068.json",
-            "path": "data/catalog-raw/cb39a87ba362a2dced6c54b70a98d1612ce866d118f12964b2160b4b57360140.json",
-            "sha256": "cb39a87ba362a2dced6c54b70a98d1612ce866d118f12964b2160b4b57360140",
-            "retrievedAt": "2026-12-15T10:07:08.264449+00:00",
-            "updatetime": "2026-12-09 11:05:56.827",
-            "lastActionTime": "2026-12-09 11:05:58.027"
-          }
-        },
-        "lastResponse": {
-          "path": "data/text-2027-raw/ba67164de1ea9e591fbe122bf2b8be7ff2f4e975bda1e28b9ed515b984fc8815.xml",
-          "sha256": "ba67164de1ea9e591fbe122bf2b8be7ff2f4e975bda1e28b9ed515b984fc8815",
-          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0068.xml",
-          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
-          "session": "2027GS",
-          "bill": "HB0068",
-          "version": "HB0068",
-          "fileType": "Introduced",
-          "metadataSource": {
-            "url": "https://le.utah.gov/data/2027GS/HB0068.json",
-            "path": "data/catalog-raw/cb39a87ba362a2dced6c54b70a98d1612ce866d118f12964b2160b4b57360140.json",
-            "sha256": "cb39a87ba362a2dced6c54b70a98d1612ce866d118f12964b2160b4b57360140",
-            "retrievedAt": "2026-12-15T10:07:08.264449+00:00",
-            "updatetime": "2026-12-09 11:05:56.827",
-            "lastActionTime": "2026-12-09 11:05:58.027"
-          }
-        }
-      },
-      {
-        "lastOutcome": "verified",
-        "lastError": null,
-        "key": "2027/HB0069/995944959b127a178a47",
-        "status": "verified",
-        "availability": "verified",
-        "reason": null,
-        "source": {
-          "path": "data/text-2027-raw/d84d00a9bd7bdb1e4a22d8b6b3e2f436f3b13e1d0e05e940ed39b1a061bfef2b.xml",
-          "sha256": "d84d00a9bd7bdb1e4a22d8b6b3e2f436f3b13e1d0e05e940ed39b1a061bfef2b",
-          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0069.xml",
-          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
-          "session": "2027GS",
-          "bill": "HB0069",
-          "version": "HB0069",
-          "fileType": "Introduced",
-          "metadataSource": {
-            "url": "https://le.utah.gov/data/2027GS/HB0069.json",
-            "path": "data/catalog-raw/229a3a04440ba144357a4f24d466a2dbefd57e0b30580242028fb460c29179e2.json",
-            "sha256": "229a3a04440ba144357a4f24d466a2dbefd57e0b30580242028fb460c29179e2",
-            "retrievedAt": "2026-12-15T10:07:08.681320+00:00",
-            "updatetime": "2026-12-09 11:19:14.773",
-            "lastActionTime": "2026-12-09 11:19:15.433"
-          }
-        },
-        "lastResponse": {
-          "path": "data/text-2027-raw/d84d00a9bd7bdb1e4a22d8b6b3e2f436f3b13e1d0e05e940ed39b1a061bfef2b.xml",
-          "sha256": "d84d00a9bd7bdb1e4a22d8b6b3e2f436f3b13e1d0e05e940ed39b1a061bfef2b",
-          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0069.xml",
-          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
-          "session": "2027GS",
-          "bill": "HB0069",
-          "version": "HB0069",
-          "fileType": "Introduced",
-          "metadataSource": {
-            "url": "https://le.utah.gov/data/2027GS/HB0069.json",
-            "path": "data/catalog-raw/229a3a04440ba144357a4f24d466a2dbefd57e0b30580242028fb460c29179e2.json",
-            "sha256": "229a3a04440ba144357a4f24d466a2dbefd57e0b30580242028fb460c29179e2",
-            "retrievedAt": "2026-12-15T10:07:08.681320+00:00",
-            "updatetime": "2026-12-09 11:19:14.773",
-            "lastActionTime": "2026-12-09 11:19:15.433"
-          }
-        }
-      },
-      {
-        "lastOutcome": "verified",
-        "lastError": null,
-        "key": "2027/HB0070/4e62c8649728f6be2bcf",
-        "status": "verified",
-        "availability": "verified",
-        "reason": null,
-        "source": {
-          "path": "data/text-2027-raw/e70a5e837752fdafee3186731c98acf035893bf228720bab9734848845d0ea21.xml",
-          "sha256": "e70a5e837752fdafee3186731c98acf035893bf228720bab9734848845d0ea21",
-          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0070.xml",
-          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
-          "session": "2027GS",
-          "bill": "HB0070",
-          "version": "HB0070",
-          "fileType": "Introduced",
-          "metadataSource": {
-            "url": "https://le.utah.gov/data/2027GS/HB0070.json",
-            "path": "data/catalog-raw/7959b7ef9bc45b247298bd19b7fffe9bd00cfa82d8c631f777281736c7108cf3.json",
-            "sha256": "7959b7ef9bc45b247298bd19b7fffe9bd00cfa82d8c631f777281736c7108cf3",
-            "retrievedAt": "2026-12-15T10:07:09.104579+00:00",
-            "updatetime": "2026-12-09 11:39:00.963",
-            "lastActionTime": "2026-12-09 11:39:00.96"
-          }
-        },
-        "lastResponse": {
-          "path": "data/text-2027-raw/e70a5e837752fdafee3186731c98acf035893bf228720bab9734848845d0ea21.xml",
-          "sha256": "e70a5e837752fdafee3186731c98acf035893bf228720bab9734848845d0ea21",
-          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0070.xml",
-          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
-          "session": "2027GS",
-          "bill": "HB0070",
-          "version": "HB0070",
-          "fileType": "Introduced",
-          "metadataSource": {
-            "url": "https://le.utah.gov/data/2027GS/HB0070.json",
-            "path": "data/catalog-raw/7959b7ef9bc45b247298bd19b7fffe9bd00cfa82d8c631f777281736c7108cf3.json",
-            "sha256": "7959b7ef9bc45b247298bd19b7fffe9bd00cfa82d8c631f777281736c7108cf3",
-            "retrievedAt": "2026-12-15T10:07:09.104579+00:00",
-            "updatetime": "2026-12-09 11:39:00.963",
-            "lastActionTime": "2026-12-09 11:39:00.96"
-          }
-        }
-      },
-      {
-        "lastOutcome": null,
-        "lastError": null,
-        "key": "2027/HB0071/4bfd4ca31ead957fb449",
-        "status": "deferred",
-        "availability": "not_retrieved",
-        "reason": "Per-run acquisition budget reached",
-        "source": null,
-        "lastResponse": null
-      },
-      {
-        "lastOutcome": null,
-        "lastError": null,
-        "key": "2027/HB0072/523787dbd9365843aa46",
-        "status": "deferred",
-        "availability": "not_retrieved",
-        "reason": "Per-run acquisition budget reached",
-        "source": null,
-        "lastResponse": null
-      },
-      {
-        "lastOutcome": null,
-        "lastError": null,
-        "key": "2027/HB0073/9f7ade15972ed3679e2e",
-        "status": "deferred",
-        "availability": "not_retrieved",
-        "reason": "Per-run acquisition budget reached",
-        "source": null,
-        "lastResponse": null
-      },
-      {
-        "lastOutcome": null,
         "lastError": null,
         "key": "2027/HB0074/0424c01098e1bfa018c4",
-        "status": "deferred",
-        "availability": "not_retrieved",
-        "reason": "Per-run acquisition budget reached",
-        "source": null,
-        "lastResponse": null
+        "status": "verified",
+        "availability": "verified",
+        "reason": null,
+        "source": {
+          "path": "data/text-2027-raw/e027b50d0512255d9b75763b56d036ab70c6fedc4b07cb25ee6136c0d0650910.xml",
+          "sha256": "e027b50d0512255d9b75763b56d036ab70c6fedc4b07cb25ee6136c0d0650910",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0074.xml",
+          "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+          "session": "2027GS",
+          "bill": "HB0074",
+          "version": "HB0074",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0074.json",
+            "path": "data/catalog-raw/20f17450bff062d802240466596647e4a69df8d6c6062f4d19523b1eb72bbb92.json",
+            "sha256": "20f17450bff062d802240466596647e4a69df8d6c6062f4d19523b1eb72bbb92",
+            "retrievedAt": "2026-12-15T10:07:10.750815+00:00",
+            "updatetime": "2026-12-09 12:05:51.66",
+            "lastActionTime": "2026-12-09 12:05:53.483"
+          }
+        },
+        "lastResponse": {
+          "path": "data/text-2027-raw/e027b50d0512255d9b75763b56d036ab70c6fedc4b07cb25ee6136c0d0650910.xml",
+          "sha256": "e027b50d0512255d9b75763b56d036ab70c6fedc4b07cb25ee6136c0d0650910",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0074.xml",
+          "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+          "session": "2027GS",
+          "bill": "HB0074",
+          "version": "HB0074",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0074.json",
+            "path": "data/catalog-raw/20f17450bff062d802240466596647e4a69df8d6c6062f4d19523b1eb72bbb92.json",
+            "sha256": "20f17450bff062d802240466596647e4a69df8d6c6062f4d19523b1eb72bbb92",
+            "retrievedAt": "2026-12-15T10:07:10.750815+00:00",
+            "updatetime": "2026-12-09 12:05:51.66",
+            "lastActionTime": "2026-12-09 12:05:53.483"
+          }
+        }
       },
       {
-        "lastOutcome": null,
+        "lastOutcome": "verified",
         "lastError": null,
         "key": "2027/HB0075/cfb395158dcd879565b6",
-        "status": "deferred",
-        "availability": "not_retrieved",
-        "reason": "Per-run acquisition budget reached",
-        "source": null,
-        "lastResponse": null
+        "status": "verified",
+        "availability": "verified",
+        "reason": null,
+        "source": {
+          "path": "data/text-2027-raw/5b2c34af2bb6ab27cf9b7c8da54de98d8be614de9bc3f98fee7d330d75ed2aca.xml",
+          "sha256": "5b2c34af2bb6ab27cf9b7c8da54de98d8be614de9bc3f98fee7d330d75ed2aca",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0075.xml",
+          "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+          "session": "2027GS",
+          "bill": "HB0075",
+          "version": "HB0075",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0075.json",
+            "path": "data/catalog-raw/af6317a42e5408269368e06d5f980bfdfe0ee24ed540b891f5a0db80e28d8b97.json",
+            "sha256": "af6317a42e5408269368e06d5f980bfdfe0ee24ed540b891f5a0db80e28d8b97",
+            "retrievedAt": "2026-12-15T10:07:11.161027+00:00",
+            "updatetime": "2026-12-09 15:33:39.363",
+            "lastActionTime": "2026-12-09 15:33:40.63"
+          }
+        },
+        "lastResponse": {
+          "path": "data/text-2027-raw/5b2c34af2bb6ab27cf9b7c8da54de98d8be614de9bc3f98fee7d330d75ed2aca.xml",
+          "sha256": "5b2c34af2bb6ab27cf9b7c8da54de98d8be614de9bc3f98fee7d330d75ed2aca",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0075.xml",
+          "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+          "session": "2027GS",
+          "bill": "HB0075",
+          "version": "HB0075",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0075.json",
+            "path": "data/catalog-raw/af6317a42e5408269368e06d5f980bfdfe0ee24ed540b891f5a0db80e28d8b97.json",
+            "sha256": "af6317a42e5408269368e06d5f980bfdfe0ee24ed540b891f5a0db80e28d8b97",
+            "retrievedAt": "2026-12-15T10:07:11.161027+00:00",
+            "updatetime": "2026-12-09 15:33:39.363",
+            "lastActionTime": "2026-12-09 15:33:40.63"
+          }
+        }
       },
       {
-        "lastOutcome": null,
+        "lastOutcome": "verified",
         "lastError": null,
         "key": "2027/HB0076/9d7a9c5092db454badea",
-        "status": "deferred",
-        "availability": "not_retrieved",
-        "reason": "Per-run acquisition budget reached",
-        "source": null,
-        "lastResponse": null
+        "status": "verified",
+        "availability": "verified",
+        "reason": null,
+        "source": {
+          "path": "data/text-2027-raw/ad06a2899b25e905c5f46830675f8147a777e63662fa74ccdcda312a572a7203.xml",
+          "sha256": "ad06a2899b25e905c5f46830675f8147a777e63662fa74ccdcda312a572a7203",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0076.xml",
+          "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+          "session": "2027GS",
+          "bill": "HB0076",
+          "version": "HB0076",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0076.json",
+            "path": "data/catalog-raw/6b6b5827440c9a86d83da385380885797635b5d1e703b7d3d2d5fb6f67db427d.json",
+            "sha256": "6b6b5827440c9a86d83da385380885797635b5d1e703b7d3d2d5fb6f67db427d",
+            "retrievedAt": "2026-12-15T10:07:11.571022+00:00",
+            "updatetime": "2026-12-10 11:49:46.36",
+            "lastActionTime": "2026-12-10 11:49:46.947"
+          }
+        },
+        "lastResponse": {
+          "path": "data/text-2027-raw/ad06a2899b25e905c5f46830675f8147a777e63662fa74ccdcda312a572a7203.xml",
+          "sha256": "ad06a2899b25e905c5f46830675f8147a777e63662fa74ccdcda312a572a7203",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0076.xml",
+          "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+          "session": "2027GS",
+          "bill": "HB0076",
+          "version": "HB0076",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0076.json",
+            "path": "data/catalog-raw/6b6b5827440c9a86d83da385380885797635b5d1e703b7d3d2d5fb6f67db427d.json",
+            "sha256": "6b6b5827440c9a86d83da385380885797635b5d1e703b7d3d2d5fb6f67db427d",
+            "retrievedAt": "2026-12-15T10:07:11.571022+00:00",
+            "updatetime": "2026-12-10 11:49:46.36",
+            "lastActionTime": "2026-12-10 11:49:46.947"
+          }
+        }
       },
       {
-        "lastOutcome": null,
+        "lastOutcome": "verified",
         "lastError": null,
         "key": "2027/HB0077/109a98da1fe02c42b2ce",
-        "status": "deferred",
-        "availability": "not_retrieved",
-        "reason": "Per-run acquisition budget reached",
-        "source": null,
-        "lastResponse": null
+        "status": "verified",
+        "availability": "verified",
+        "reason": null,
+        "source": {
+          "path": "data/text-2027-raw/6480a3d8ffd996bbde08c648badcd46c992110881986d4be193a4e89df7d479e.xml",
+          "sha256": "6480a3d8ffd996bbde08c648badcd46c992110881986d4be193a4e89df7d479e",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0077.xml",
+          "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+          "session": "2027GS",
+          "bill": "HB0077",
+          "version": "HB0077",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0077.json",
+            "path": "data/catalog-raw/69ee4062c6ea992e3d64ea9ba794a7af344666ed6d47779d50594835b0b3bee2.json",
+            "sha256": "69ee4062c6ea992e3d64ea9ba794a7af344666ed6d47779d50594835b0b3bee2",
+            "retrievedAt": "2026-12-15T10:07:11.983944+00:00",
+            "updatetime": "2026-12-10 13:21:29.91",
+            "lastActionTime": "2026-12-10 13:21:29.907"
+          }
+        },
+        "lastResponse": {
+          "path": "data/text-2027-raw/6480a3d8ffd996bbde08c648badcd46c992110881986d4be193a4e89df7d479e.xml",
+          "sha256": "6480a3d8ffd996bbde08c648badcd46c992110881986d4be193a4e89df7d479e",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0077.xml",
+          "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+          "session": "2027GS",
+          "bill": "HB0077",
+          "version": "HB0077",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0077.json",
+            "path": "data/catalog-raw/69ee4062c6ea992e3d64ea9ba794a7af344666ed6d47779d50594835b0b3bee2.json",
+            "sha256": "69ee4062c6ea992e3d64ea9ba794a7af344666ed6d47779d50594835b0b3bee2",
+            "retrievedAt": "2026-12-15T10:07:11.983944+00:00",
+            "updatetime": "2026-12-10 13:21:29.91",
+            "lastActionTime": "2026-12-10 13:21:29.907"
+          }
+        }
       },
       {
-        "lastOutcome": null,
+        "lastOutcome": "verified",
         "lastError": null,
         "key": "2027/HB0078/bb36bfbcace5de51a28b",
-        "status": "deferred",
-        "availability": "not_retrieved",
-        "reason": "Per-run acquisition budget reached",
-        "source": null,
-        "lastResponse": null
+        "status": "verified",
+        "availability": "verified",
+        "reason": null,
+        "source": {
+          "path": "data/text-2027-raw/9e1eb15144b0dda61d14bb3d038daaf742e1b005d329974bc98cf0a3e7c22def.xml",
+          "sha256": "9e1eb15144b0dda61d14bb3d038daaf742e1b005d329974bc98cf0a3e7c22def",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0078.xml",
+          "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+          "session": "2027GS",
+          "bill": "HB0078",
+          "version": "HB0078",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0078.json",
+            "path": "data/catalog-raw/d8479d1e2d92c0cdca29720f92ee8766cce3c0e27a7f484c624757a9791342b8.json",
+            "sha256": "d8479d1e2d92c0cdca29720f92ee8766cce3c0e27a7f484c624757a9791342b8",
+            "retrievedAt": "2026-12-15T10:07:12.404059+00:00",
+            "updatetime": "2026-12-10 13:39:30.51",
+            "lastActionTime": "2026-12-10 13:39:28.947"
+          }
+        },
+        "lastResponse": {
+          "path": "data/text-2027-raw/9e1eb15144b0dda61d14bb3d038daaf742e1b005d329974bc98cf0a3e7c22def.xml",
+          "sha256": "9e1eb15144b0dda61d14bb3d038daaf742e1b005d329974bc98cf0a3e7c22def",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0078.xml",
+          "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+          "session": "2027GS",
+          "bill": "HB0078",
+          "version": "HB0078",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0078.json",
+            "path": "data/catalog-raw/d8479d1e2d92c0cdca29720f92ee8766cce3c0e27a7f484c624757a9791342b8.json",
+            "sha256": "d8479d1e2d92c0cdca29720f92ee8766cce3c0e27a7f484c624757a9791342b8",
+            "retrievedAt": "2026-12-15T10:07:12.404059+00:00",
+            "updatetime": "2026-12-10 13:39:30.51",
+            "lastActionTime": "2026-12-10 13:39:28.947"
+          }
+        }
       },
       {
-        "lastOutcome": null,
+        "lastOutcome": "verified",
         "lastError": null,
         "key": "2027/HB0079/ecdf59a1986aee8f8980",
-        "status": "deferred",
-        "availability": "not_retrieved",
-        "reason": "Per-run acquisition budget reached",
-        "source": null,
-        "lastResponse": null
+        "status": "verified",
+        "availability": "verified",
+        "reason": null,
+        "source": {
+          "path": "data/text-2027-raw/c5b058fd4ea96062bb90f44130b662158c1efcd839e806b6121b32f993ffcc5f.xml",
+          "sha256": "c5b058fd4ea96062bb90f44130b662158c1efcd839e806b6121b32f993ffcc5f",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0079.xml",
+          "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+          "session": "2027GS",
+          "bill": "HB0079",
+          "version": "HB0079",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0079.json",
+            "path": "data/catalog-raw/d4cc974870f2d1168c88977c457626e5c86e9c425e9dc733b89f0b6d5f4a3603.json",
+            "sha256": "d4cc974870f2d1168c88977c457626e5c86e9c425e9dc733b89f0b6d5f4a3603",
+            "retrievedAt": "2026-12-15T10:07:12.819629+00:00",
+            "updatetime": "2026-12-10 13:45:32.91",
+            "lastActionTime": "2026-12-10 13:45:34.687"
+          }
+        },
+        "lastResponse": {
+          "path": "data/text-2027-raw/c5b058fd4ea96062bb90f44130b662158c1efcd839e806b6121b32f993ffcc5f.xml",
+          "sha256": "c5b058fd4ea96062bb90f44130b662158c1efcd839e806b6121b32f993ffcc5f",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0079.xml",
+          "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+          "session": "2027GS",
+          "bill": "HB0079",
+          "version": "HB0079",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0079.json",
+            "path": "data/catalog-raw/d4cc974870f2d1168c88977c457626e5c86e9c425e9dc733b89f0b6d5f4a3603.json",
+            "sha256": "d4cc974870f2d1168c88977c457626e5c86e9c425e9dc733b89f0b6d5f4a3603",
+            "retrievedAt": "2026-12-15T10:07:12.819629+00:00",
+            "updatetime": "2026-12-10 13:45:32.91",
+            "lastActionTime": "2026-12-10 13:45:34.687"
+          }
+        }
       },
       {
-        "lastOutcome": null,
+        "lastOutcome": "verified",
         "lastError": null,
         "key": "2027/HB0080/3a7d3ea085b369f1c6ca",
-        "status": "deferred",
-        "availability": "not_retrieved",
-        "reason": "Per-run acquisition budget reached",
-        "source": null,
-        "lastResponse": null
+        "status": "verified",
+        "availability": "verified",
+        "reason": null,
+        "source": {
+          "path": "data/text-2027-raw/e29e6efd3e5a0aca2ccfb6e3decdd8873fe0513015a5b0fbfc57169dba312e2a.xml",
+          "sha256": "e29e6efd3e5a0aca2ccfb6e3decdd8873fe0513015a5b0fbfc57169dba312e2a",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0080.xml",
+          "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+          "session": "2027GS",
+          "bill": "HB0080",
+          "version": "HB0080",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0080.json",
+            "path": "data/catalog-raw/1f3b800626f81a83bd94d4c49ddb3fb4bc37af4bd5c5ac6fe6aab528967dc5cd.json",
+            "sha256": "1f3b800626f81a83bd94d4c49ddb3fb4bc37af4bd5c5ac6fe6aab528967dc5cd",
+            "retrievedAt": "2026-12-15T10:07:13.227720+00:00",
+            "updatetime": "2026-12-10 13:57:17.77",
+            "lastActionTime": "2026-12-10 13:57:14.183"
+          }
+        },
+        "lastResponse": {
+          "path": "data/text-2027-raw/e29e6efd3e5a0aca2ccfb6e3decdd8873fe0513015a5b0fbfc57169dba312e2a.xml",
+          "sha256": "e29e6efd3e5a0aca2ccfb6e3decdd8873fe0513015a5b0fbfc57169dba312e2a",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0080.xml",
+          "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+          "session": "2027GS",
+          "bill": "HB0080",
+          "version": "HB0080",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0080.json",
+            "path": "data/catalog-raw/1f3b800626f81a83bd94d4c49ddb3fb4bc37af4bd5c5ac6fe6aab528967dc5cd.json",
+            "sha256": "1f3b800626f81a83bd94d4c49ddb3fb4bc37af4bd5c5ac6fe6aab528967dc5cd",
+            "retrievedAt": "2026-12-15T10:07:13.227720+00:00",
+            "updatetime": "2026-12-10 13:57:17.77",
+            "lastActionTime": "2026-12-10 13:57:14.183"
+          }
+        }
       },
       {
-        "lastOutcome": null,
+        "lastOutcome": "verified",
         "lastError": null,
         "key": "2027/HB0081/69f16f62798d241ce378",
-        "status": "deferred",
-        "availability": "not_retrieved",
-        "reason": "Per-run acquisition budget reached",
-        "source": null,
-        "lastResponse": null
+        "status": "verified",
+        "availability": "verified",
+        "reason": null,
+        "source": {
+          "path": "data/text-2027-raw/4298444969ff4845a644a08b41d1e8680131015d0e42f9993a4710fcc5bd943b.xml",
+          "sha256": "4298444969ff4845a644a08b41d1e8680131015d0e42f9993a4710fcc5bd943b",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0081.xml",
+          "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+          "session": "2027GS",
+          "bill": "HB0081",
+          "version": "HB0081",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0081.json",
+            "path": "data/catalog-raw/2c2d5351ed28226fb334dca6313d12798a957d504c877173b9f163dc43c9f049.json",
+            "sha256": "2c2d5351ed28226fb334dca6313d12798a957d504c877173b9f163dc43c9f049",
+            "retrievedAt": "2026-12-15T10:07:13.646906+00:00",
+            "updatetime": "2026-12-10 14:07:46.53",
+            "lastActionTime": "2026-12-10 14:07:46.527"
+          }
+        },
+        "lastResponse": {
+          "path": "data/text-2027-raw/4298444969ff4845a644a08b41d1e8680131015d0e42f9993a4710fcc5bd943b.xml",
+          "sha256": "4298444969ff4845a644a08b41d1e8680131015d0e42f9993a4710fcc5bd943b",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0081.xml",
+          "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+          "session": "2027GS",
+          "bill": "HB0081",
+          "version": "HB0081",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0081.json",
+            "path": "data/catalog-raw/2c2d5351ed28226fb334dca6313d12798a957d504c877173b9f163dc43c9f049.json",
+            "sha256": "2c2d5351ed28226fb334dca6313d12798a957d504c877173b9f163dc43c9f049",
+            "retrievedAt": "2026-12-15T10:07:13.646906+00:00",
+            "updatetime": "2026-12-10 14:07:46.53",
+            "lastActionTime": "2026-12-10 14:07:46.527"
+          }
+        }
       },
       {
-        "lastOutcome": null,
-        "lastError": null,
+        "lastOutcome": "rejected",
+        "lastError": "Unsupported section structure",
         "key": "2027/HB0082/62199b78a552e54ddf82",
-        "status": "deferred",
+        "status": "rejected",
         "availability": "not_retrieved",
-        "reason": "Per-run acquisition budget reached",
+        "reason": "Unsupported section structure",
         "source": null,
-        "lastResponse": null
+        "lastResponse": {
+          "path": "data/text-2027-raw/8e50469902fd23e65486ab7088eede6f771bea456e50cbf9779518055a0454bc.xml",
+          "sha256": "8e50469902fd23e65486ab7088eede6f771bea456e50cbf9779518055a0454bc",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0082.xml",
+          "retrievedAt": "2026-12-19T17:10:10.115571+00:00",
+          "session": "2027GS",
+          "bill": "HB0082",
+          "version": "HB0082",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0082.json",
+            "path": "data/catalog-raw/5cea5e91c2130882e3baf26424ef6ef2260bc0662d26f6d247a718611df712b2.json",
+            "sha256": "5cea5e91c2130882e3baf26424ef6ef2260bc0662d26f6d247a718611df712b2",
+            "retrievedAt": "2026-12-15T10:07:14.058459+00:00",
+            "updatetime": "2026-12-10 14:26:05.623",
+            "lastActionTime": "2026-12-10 14:26:05.62"
+          }
+        }
       },
       {
         "lastOutcome": null,
@@ -8737,6 +9452,76 @@
         "lastOutcome": null,
         "lastError": null,
         "key": "2027/HB0135/cbaadebf449e77fdf97c",
+        "status": "deferred",
+        "availability": "not_retrieved",
+        "reason": "Per-run acquisition budget reached",
+        "source": null,
+        "lastResponse": null
+      },
+      {
+        "lastOutcome": null,
+        "lastError": null,
+        "key": "2027/HB0136/c9d24d001898ff6b1aee",
+        "status": "deferred",
+        "availability": "not_retrieved",
+        "reason": "Per-run acquisition budget reached",
+        "source": null,
+        "lastResponse": null
+      },
+      {
+        "lastOutcome": null,
+        "lastError": null,
+        "key": "2027/HB0137/661f1f5893fc223715eb",
+        "status": "deferred",
+        "availability": "not_retrieved",
+        "reason": "Per-run acquisition budget reached",
+        "source": null,
+        "lastResponse": null
+      },
+      {
+        "lastOutcome": null,
+        "lastError": null,
+        "key": "2027/HB0138/a422f33f7ae47669bc97",
+        "status": "deferred",
+        "availability": "not_retrieved",
+        "reason": "Per-run acquisition budget reached",
+        "source": null,
+        "lastResponse": null
+      },
+      {
+        "lastOutcome": null,
+        "lastError": null,
+        "key": "2027/HB0139/387a389d0078ffe54de2",
+        "status": "deferred",
+        "availability": "not_retrieved",
+        "reason": "Per-run acquisition budget reached",
+        "source": null,
+        "lastResponse": null
+      },
+      {
+        "lastOutcome": null,
+        "lastError": null,
+        "key": "2027/HB0140/42ce170ba3ef6588baaf",
+        "status": "deferred",
+        "availability": "not_retrieved",
+        "reason": "Per-run acquisition budget reached",
+        "source": null,
+        "lastResponse": null
+      },
+      {
+        "lastOutcome": null,
+        "lastError": null,
+        "key": "2027/HB0141/95948071b3e93792e957",
+        "status": "deferred",
+        "availability": "not_retrieved",
+        "reason": "Per-run acquisition budget reached",
+        "source": null,
+        "lastResponse": null
+      },
+      {
+        "lastOutcome": null,
+        "lastError": null,
+        "key": "2027/HB0142/fe9a70725ba60b5f0739",
         "status": "deferred",
         "availability": "not_retrieved",
         "reason": "Per-run acquisition budget reached",
@@ -9546,6 +10331,36 @@
       {
         "lastOutcome": null,
         "lastError": null,
+        "key": "2027/SB0084/e03a053de9d660d1d6b1",
+        "status": "deferred",
+        "availability": "not_retrieved",
+        "reason": "Per-run acquisition budget reached",
+        "source": null,
+        "lastResponse": null
+      },
+      {
+        "lastOutcome": null,
+        "lastError": null,
+        "key": "2027/SB0085/f3a67e81eb977b90d683",
+        "status": "deferred",
+        "availability": "not_retrieved",
+        "reason": "Per-run acquisition budget reached",
+        "source": null,
+        "lastResponse": null
+      },
+      {
+        "lastOutcome": null,
+        "lastError": null,
+        "key": "2027/SB0086/8f3cdea4924128026b16",
+        "status": "deferred",
+        "availability": "not_retrieved",
+        "reason": "Per-run acquisition budget reached",
+        "source": null,
+        "lastResponse": null
+      },
+      {
+        "lastOutcome": null,
+        "lastError": null,
         "key": "2027/SCR001/1e9cfdcf3198806d1a24",
         "status": "deferred",
         "availability": "not_retrieved",
@@ -9779,6 +10594,33 @@
             "retrievedAt": "2026-12-15T10:06:58.721427+00:00",
             "updatetime": "2026-12-07 16:15:51.47",
             "lastActionTime": "2026-12-07 16:15:52.917"
+          }
+        }
+      },
+      {
+        "lastOutcome": "rejected",
+        "lastError": "Unsupported section structure",
+        "key": "2027/HB0065/88e8a4345f74bb1dbbf3",
+        "status": "deferred",
+        "availability": "not_retrieved",
+        "reason": "Per-run acquisition budget reached",
+        "source": null,
+        "lastResponse": {
+          "path": "data/text-2027-raw/7204ffe39b0522a60d4ac69d58cb7488c82dff054618a619d369d61930bd6922.xml",
+          "sha256": "7204ffe39b0522a60d4ac69d58cb7488c82dff054618a619d369d61930bd6922",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0065.xml",
+          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
+          "session": "2027GS",
+          "bill": "HB0065",
+          "version": "HB0065",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0065.json",
+            "path": "data/catalog-raw/9c90e8d3678390eec732e99ab77a336275e121151b4add2ffe2b7baabf524bc3.json",
+            "sha256": "9c90e8d3678390eec732e99ab77a336275e121151b4add2ffe2b7baabf524bc3",
+            "retrievedAt": "2026-12-15T10:07:07.019619+00:00",
+            "updatetime": "2026-12-09 10:17:37.813",
+            "lastActionTime": "2026-12-09 10:17:39.51"
           }
         }
       },
@@ -11583,6 +12425,490 @@
             "retrievedAt": "2026-12-15T10:07:04.104527+00:00",
             "updatetime": "2026-12-14 12:12:32.907",
             "lastActionTime": "2026-12-08 12:32:40.48"
+          }
+        }
+      },
+      {
+        "lastOutcome": "verified",
+        "lastError": null,
+        "key": "2027/HB0059/211129702e6dcb3ac71c",
+        "status": "verified",
+        "availability": "verified",
+        "reason": null,
+        "source": {
+          "path": "data/text-2027-raw/3491bd0afaa5f20b7f458e743385b083e46429df7965932aa5807e9192d45a11.xml",
+          "sha256": "3491bd0afaa5f20b7f458e743385b083e46429df7965932aa5807e9192d45a11",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0059.xml",
+          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
+          "session": "2027GS",
+          "bill": "HB0059",
+          "version": "HB0059",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0059.json",
+            "path": "data/catalog-raw/df631fa5e679c2c175d25a3684bcffda564cc471ec917bf2b4301c3eee964e8a.json",
+            "sha256": "df631fa5e679c2c175d25a3684bcffda564cc471ec917bf2b4301c3eee964e8a",
+            "retrievedAt": "2026-12-15T10:07:04.515875+00:00",
+            "updatetime": "2026-12-14 12:07:45.51",
+            "lastActionTime": "2026-12-08 12:37:58.043"
+          }
+        },
+        "lastResponse": {
+          "path": "data/text-2027-raw/3491bd0afaa5f20b7f458e743385b083e46429df7965932aa5807e9192d45a11.xml",
+          "sha256": "3491bd0afaa5f20b7f458e743385b083e46429df7965932aa5807e9192d45a11",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0059.xml",
+          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
+          "session": "2027GS",
+          "bill": "HB0059",
+          "version": "HB0059",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0059.json",
+            "path": "data/catalog-raw/df631fa5e679c2c175d25a3684bcffda564cc471ec917bf2b4301c3eee964e8a.json",
+            "sha256": "df631fa5e679c2c175d25a3684bcffda564cc471ec917bf2b4301c3eee964e8a",
+            "retrievedAt": "2026-12-15T10:07:04.515875+00:00",
+            "updatetime": "2026-12-14 12:07:45.51",
+            "lastActionTime": "2026-12-08 12:37:58.043"
+          }
+        }
+      },
+      {
+        "lastOutcome": "verified",
+        "lastError": null,
+        "key": "2027/HB0060/c756db184b70ec2b76e4",
+        "status": "verified",
+        "availability": "verified",
+        "reason": null,
+        "source": {
+          "path": "data/text-2027-raw/d2c65ecbfb2e902ea7ce92d7b793af1e63bbf508243be85df7141ce2b991d7d4.xml",
+          "sha256": "d2c65ecbfb2e902ea7ce92d7b793af1e63bbf508243be85df7141ce2b991d7d4",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0060.xml",
+          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
+          "session": "2027GS",
+          "bill": "HB0060",
+          "version": "HB0060",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0060.json",
+            "path": "data/catalog-raw/b9c7749b67cf926d49ca2a2b47ae51a1a9eb2d323e099f98301a05e09d98f3e9.json",
+            "sha256": "b9c7749b67cf926d49ca2a2b47ae51a1a9eb2d323e099f98301a05e09d98f3e9",
+            "retrievedAt": "2026-12-15T10:07:04.927194+00:00",
+            "updatetime": "2026-12-08 13:43:35.03",
+            "lastActionTime": "2026-12-08 13:43:35.027"
+          }
+        },
+        "lastResponse": {
+          "path": "data/text-2027-raw/d2c65ecbfb2e902ea7ce92d7b793af1e63bbf508243be85df7141ce2b991d7d4.xml",
+          "sha256": "d2c65ecbfb2e902ea7ce92d7b793af1e63bbf508243be85df7141ce2b991d7d4",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0060.xml",
+          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
+          "session": "2027GS",
+          "bill": "HB0060",
+          "version": "HB0060",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0060.json",
+            "path": "data/catalog-raw/b9c7749b67cf926d49ca2a2b47ae51a1a9eb2d323e099f98301a05e09d98f3e9.json",
+            "sha256": "b9c7749b67cf926d49ca2a2b47ae51a1a9eb2d323e099f98301a05e09d98f3e9",
+            "retrievedAt": "2026-12-15T10:07:04.927194+00:00",
+            "updatetime": "2026-12-08 13:43:35.03",
+            "lastActionTime": "2026-12-08 13:43:35.027"
+          }
+        }
+      },
+      {
+        "lastOutcome": "verified",
+        "lastError": null,
+        "key": "2027/HB0061/c2caf551df7c5f999955",
+        "status": "verified",
+        "availability": "verified",
+        "reason": null,
+        "source": {
+          "path": "data/text-2027-raw/f7d2359811472575d42be3f7a4ba9008693b0eba9e96ed571b5cb8ebe8bef6b1.xml",
+          "sha256": "f7d2359811472575d42be3f7a4ba9008693b0eba9e96ed571b5cb8ebe8bef6b1",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0061.xml",
+          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
+          "session": "2027GS",
+          "bill": "HB0061",
+          "version": "HB0061",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0061.json",
+            "path": "data/catalog-raw/1ed3ef52d252fadd48b4481374329e816df5c5ea916bb3e1f28ed6419ed331f2.json",
+            "sha256": "1ed3ef52d252fadd48b4481374329e816df5c5ea916bb3e1f28ed6419ed331f2",
+            "retrievedAt": "2026-12-15T10:07:05.349366+00:00",
+            "updatetime": "2026-12-09 20:12:49.757",
+            "lastActionTime": "2026-12-08 13:47:13.187"
+          }
+        },
+        "lastResponse": {
+          "path": "data/text-2027-raw/f7d2359811472575d42be3f7a4ba9008693b0eba9e96ed571b5cb8ebe8bef6b1.xml",
+          "sha256": "f7d2359811472575d42be3f7a4ba9008693b0eba9e96ed571b5cb8ebe8bef6b1",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0061.xml",
+          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
+          "session": "2027GS",
+          "bill": "HB0061",
+          "version": "HB0061",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0061.json",
+            "path": "data/catalog-raw/1ed3ef52d252fadd48b4481374329e816df5c5ea916bb3e1f28ed6419ed331f2.json",
+            "sha256": "1ed3ef52d252fadd48b4481374329e816df5c5ea916bb3e1f28ed6419ed331f2",
+            "retrievedAt": "2026-12-15T10:07:05.349366+00:00",
+            "updatetime": "2026-12-09 20:12:49.757",
+            "lastActionTime": "2026-12-08 13:47:13.187"
+          }
+        }
+      },
+      {
+        "lastOutcome": "verified",
+        "lastError": null,
+        "key": "2027/HB0062/45ef97a7aec8f2ac66ec",
+        "status": "verified",
+        "availability": "verified",
+        "reason": null,
+        "source": {
+          "path": "data/text-2027-raw/c1c9b00a87852dbf7b6e333587d26c5f0a83c54d78b82308fa333df146d8261d.xml",
+          "sha256": "c1c9b00a87852dbf7b6e333587d26c5f0a83c54d78b82308fa333df146d8261d",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0062.xml",
+          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
+          "session": "2027GS",
+          "bill": "HB0062",
+          "version": "HB0062",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0062.json",
+            "path": "data/catalog-raw/76deefbace7ca97d373859f938c163e5701807fd3b9e6cb397fc9220af760ee7.json",
+            "sha256": "76deefbace7ca97d373859f938c163e5701807fd3b9e6cb397fc9220af760ee7",
+            "retrievedAt": "2026-12-15T10:07:05.767327+00:00",
+            "updatetime": "2026-12-08 13:53:03.88",
+            "lastActionTime": "2026-12-08 13:53:04.46"
+          }
+        },
+        "lastResponse": {
+          "path": "data/text-2027-raw/c1c9b00a87852dbf7b6e333587d26c5f0a83c54d78b82308fa333df146d8261d.xml",
+          "sha256": "c1c9b00a87852dbf7b6e333587d26c5f0a83c54d78b82308fa333df146d8261d",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0062.xml",
+          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
+          "session": "2027GS",
+          "bill": "HB0062",
+          "version": "HB0062",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0062.json",
+            "path": "data/catalog-raw/76deefbace7ca97d373859f938c163e5701807fd3b9e6cb397fc9220af760ee7.json",
+            "sha256": "76deefbace7ca97d373859f938c163e5701807fd3b9e6cb397fc9220af760ee7",
+            "retrievedAt": "2026-12-15T10:07:05.767327+00:00",
+            "updatetime": "2026-12-08 13:53:03.88",
+            "lastActionTime": "2026-12-08 13:53:04.46"
+          }
+        }
+      },
+      {
+        "lastOutcome": "verified",
+        "lastError": null,
+        "key": "2027/HB0063/a681d92c8bd4f940dc5d",
+        "status": "verified",
+        "availability": "verified",
+        "reason": null,
+        "source": {
+          "path": "data/text-2027-raw/cb00eeb77f572ac76c3d75608017a846747bbdaf421192555946337f20058cb9.xml",
+          "sha256": "cb00eeb77f572ac76c3d75608017a846747bbdaf421192555946337f20058cb9",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0063.xml",
+          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
+          "session": "2027GS",
+          "bill": "HB0063",
+          "version": "HB0063",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0063.json",
+            "path": "data/catalog-raw/e65507d9b502bf011fef370bed350da1488d5f2deb25b5cff811ec0a4241e71d.json",
+            "sha256": "e65507d9b502bf011fef370bed350da1488d5f2deb25b5cff811ec0a4241e71d",
+            "retrievedAt": "2026-12-15T10:07:06.187534+00:00",
+            "updatetime": "2026-12-09 09:37:50.357",
+            "lastActionTime": "2026-12-09 09:37:50.353"
+          }
+        },
+        "lastResponse": {
+          "path": "data/text-2027-raw/cb00eeb77f572ac76c3d75608017a846747bbdaf421192555946337f20058cb9.xml",
+          "sha256": "cb00eeb77f572ac76c3d75608017a846747bbdaf421192555946337f20058cb9",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0063.xml",
+          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
+          "session": "2027GS",
+          "bill": "HB0063",
+          "version": "HB0063",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0063.json",
+            "path": "data/catalog-raw/e65507d9b502bf011fef370bed350da1488d5f2deb25b5cff811ec0a4241e71d.json",
+            "sha256": "e65507d9b502bf011fef370bed350da1488d5f2deb25b5cff811ec0a4241e71d",
+            "retrievedAt": "2026-12-15T10:07:06.187534+00:00",
+            "updatetime": "2026-12-09 09:37:50.357",
+            "lastActionTime": "2026-12-09 09:37:50.353"
+          }
+        }
+      },
+      {
+        "lastOutcome": "verified",
+        "lastError": null,
+        "key": "2027/HB0064/21b0a657b66248c9cf66",
+        "status": "verified",
+        "availability": "verified",
+        "reason": null,
+        "source": {
+          "path": "data/text-2027-raw/92f816f98cbb101bdbabe7e28dec1e6b2ddf8d371ae2050fc585390e501d14ab.xml",
+          "sha256": "92f816f98cbb101bdbabe7e28dec1e6b2ddf8d371ae2050fc585390e501d14ab",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0064.xml",
+          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
+          "session": "2027GS",
+          "bill": "HB0064",
+          "version": "HB0064",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0064.json",
+            "path": "data/catalog-raw/439f737a0f2f7ef580e620cab1c13d87b4f97b392a039fe23638051bb554e67f.json",
+            "sha256": "439f737a0f2f7ef580e620cab1c13d87b4f97b392a039fe23638051bb554e67f",
+            "retrievedAt": "2026-12-15T10:07:06.609193+00:00",
+            "updatetime": "2026-12-09 09:46:44.267",
+            "lastActionTime": "2026-12-09 09:46:45.7"
+          }
+        },
+        "lastResponse": {
+          "path": "data/text-2027-raw/92f816f98cbb101bdbabe7e28dec1e6b2ddf8d371ae2050fc585390e501d14ab.xml",
+          "sha256": "92f816f98cbb101bdbabe7e28dec1e6b2ddf8d371ae2050fc585390e501d14ab",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0064.xml",
+          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
+          "session": "2027GS",
+          "bill": "HB0064",
+          "version": "HB0064",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0064.json",
+            "path": "data/catalog-raw/439f737a0f2f7ef580e620cab1c13d87b4f97b392a039fe23638051bb554e67f.json",
+            "sha256": "439f737a0f2f7ef580e620cab1c13d87b4f97b392a039fe23638051bb554e67f",
+            "retrievedAt": "2026-12-15T10:07:06.609193+00:00",
+            "updatetime": "2026-12-09 09:46:44.267",
+            "lastActionTime": "2026-12-09 09:46:45.7"
+          }
+        }
+      },
+      {
+        "lastOutcome": "verified",
+        "lastError": null,
+        "key": "2027/HB0066/bfabc16d5230209de5ac",
+        "status": "verified",
+        "availability": "verified",
+        "reason": null,
+        "source": {
+          "path": "data/text-2027-raw/57acbde964709ffb5b0d38d8d1b25e580f3bab4fa722fe460474afa7ced60499.xml",
+          "sha256": "57acbde964709ffb5b0d38d8d1b25e580f3bab4fa722fe460474afa7ced60499",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0066.xml",
+          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
+          "session": "2027GS",
+          "bill": "HB0066",
+          "version": "HB0066",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0066.json",
+            "path": "data/catalog-raw/323baee2fb5f5f81d1497f2701a07ef46e81125ec5d85ef059d1e181b474ad5f.json",
+            "sha256": "323baee2fb5f5f81d1497f2701a07ef46e81125ec5d85ef059d1e181b474ad5f",
+            "retrievedAt": "2026-12-15T10:07:07.428871+00:00",
+            "updatetime": "2026-12-09 10:51:24.12",
+            "lastActionTime": "2026-12-09 10:51:24.787"
+          }
+        },
+        "lastResponse": {
+          "path": "data/text-2027-raw/57acbde964709ffb5b0d38d8d1b25e580f3bab4fa722fe460474afa7ced60499.xml",
+          "sha256": "57acbde964709ffb5b0d38d8d1b25e580f3bab4fa722fe460474afa7ced60499",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0066.xml",
+          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
+          "session": "2027GS",
+          "bill": "HB0066",
+          "version": "HB0066",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0066.json",
+            "path": "data/catalog-raw/323baee2fb5f5f81d1497f2701a07ef46e81125ec5d85ef059d1e181b474ad5f.json",
+            "sha256": "323baee2fb5f5f81d1497f2701a07ef46e81125ec5d85ef059d1e181b474ad5f",
+            "retrievedAt": "2026-12-15T10:07:07.428871+00:00",
+            "updatetime": "2026-12-09 10:51:24.12",
+            "lastActionTime": "2026-12-09 10:51:24.787"
+          }
+        }
+      },
+      {
+        "lastOutcome": "verified",
+        "lastError": null,
+        "key": "2027/HB0067/3f93726fa1e7e162f666",
+        "status": "verified",
+        "availability": "verified",
+        "reason": null,
+        "source": {
+          "path": "data/text-2027-raw/fdad2e337128ec084c6e78920d73a420286305faa19021c40de928b7f4bf477f.xml",
+          "sha256": "fdad2e337128ec084c6e78920d73a420286305faa19021c40de928b7f4bf477f",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0067.xml",
+          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
+          "session": "2027GS",
+          "bill": "HB0067",
+          "version": "HB0067",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0067.json",
+            "path": "data/catalog-raw/eabb09b8a64722357899e4c22253d588172e7d222ae7472f6dcd13a9c6495972.json",
+            "sha256": "eabb09b8a64722357899e4c22253d588172e7d222ae7472f6dcd13a9c6495972",
+            "retrievedAt": "2026-12-15T10:07:07.846398+00:00",
+            "updatetime": "2026-12-14 11:14:28.513",
+            "lastActionTime": "2026-12-09 11:02:37.83"
+          }
+        },
+        "lastResponse": {
+          "path": "data/text-2027-raw/fdad2e337128ec084c6e78920d73a420286305faa19021c40de928b7f4bf477f.xml",
+          "sha256": "fdad2e337128ec084c6e78920d73a420286305faa19021c40de928b7f4bf477f",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0067.xml",
+          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
+          "session": "2027GS",
+          "bill": "HB0067",
+          "version": "HB0067",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0067.json",
+            "path": "data/catalog-raw/eabb09b8a64722357899e4c22253d588172e7d222ae7472f6dcd13a9c6495972.json",
+            "sha256": "eabb09b8a64722357899e4c22253d588172e7d222ae7472f6dcd13a9c6495972",
+            "retrievedAt": "2026-12-15T10:07:07.846398+00:00",
+            "updatetime": "2026-12-14 11:14:28.513",
+            "lastActionTime": "2026-12-09 11:02:37.83"
+          }
+        }
+      },
+      {
+        "lastOutcome": "verified",
+        "lastError": null,
+        "key": "2027/HB0068/cf214e58e0574b8bc452",
+        "status": "verified",
+        "availability": "verified",
+        "reason": null,
+        "source": {
+          "path": "data/text-2027-raw/ba67164de1ea9e591fbe122bf2b8be7ff2f4e975bda1e28b9ed515b984fc8815.xml",
+          "sha256": "ba67164de1ea9e591fbe122bf2b8be7ff2f4e975bda1e28b9ed515b984fc8815",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0068.xml",
+          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
+          "session": "2027GS",
+          "bill": "HB0068",
+          "version": "HB0068",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0068.json",
+            "path": "data/catalog-raw/cb39a87ba362a2dced6c54b70a98d1612ce866d118f12964b2160b4b57360140.json",
+            "sha256": "cb39a87ba362a2dced6c54b70a98d1612ce866d118f12964b2160b4b57360140",
+            "retrievedAt": "2026-12-15T10:07:08.264449+00:00",
+            "updatetime": "2026-12-09 11:05:56.827",
+            "lastActionTime": "2026-12-09 11:05:58.027"
+          }
+        },
+        "lastResponse": {
+          "path": "data/text-2027-raw/ba67164de1ea9e591fbe122bf2b8be7ff2f4e975bda1e28b9ed515b984fc8815.xml",
+          "sha256": "ba67164de1ea9e591fbe122bf2b8be7ff2f4e975bda1e28b9ed515b984fc8815",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0068.xml",
+          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
+          "session": "2027GS",
+          "bill": "HB0068",
+          "version": "HB0068",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0068.json",
+            "path": "data/catalog-raw/cb39a87ba362a2dced6c54b70a98d1612ce866d118f12964b2160b4b57360140.json",
+            "sha256": "cb39a87ba362a2dced6c54b70a98d1612ce866d118f12964b2160b4b57360140",
+            "retrievedAt": "2026-12-15T10:07:08.264449+00:00",
+            "updatetime": "2026-12-09 11:05:56.827",
+            "lastActionTime": "2026-12-09 11:05:58.027"
+          }
+        }
+      },
+      {
+        "lastOutcome": "verified",
+        "lastError": null,
+        "key": "2027/HB0069/995944959b127a178a47",
+        "status": "verified",
+        "availability": "verified",
+        "reason": null,
+        "source": {
+          "path": "data/text-2027-raw/d84d00a9bd7bdb1e4a22d8b6b3e2f436f3b13e1d0e05e940ed39b1a061bfef2b.xml",
+          "sha256": "d84d00a9bd7bdb1e4a22d8b6b3e2f436f3b13e1d0e05e940ed39b1a061bfef2b",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0069.xml",
+          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
+          "session": "2027GS",
+          "bill": "HB0069",
+          "version": "HB0069",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0069.json",
+            "path": "data/catalog-raw/229a3a04440ba144357a4f24d466a2dbefd57e0b30580242028fb460c29179e2.json",
+            "sha256": "229a3a04440ba144357a4f24d466a2dbefd57e0b30580242028fb460c29179e2",
+            "retrievedAt": "2026-12-15T10:07:08.681320+00:00",
+            "updatetime": "2026-12-09 11:19:14.773",
+            "lastActionTime": "2026-12-09 11:19:15.433"
+          }
+        },
+        "lastResponse": {
+          "path": "data/text-2027-raw/d84d00a9bd7bdb1e4a22d8b6b3e2f436f3b13e1d0e05e940ed39b1a061bfef2b.xml",
+          "sha256": "d84d00a9bd7bdb1e4a22d8b6b3e2f436f3b13e1d0e05e940ed39b1a061bfef2b",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0069.xml",
+          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
+          "session": "2027GS",
+          "bill": "HB0069",
+          "version": "HB0069",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0069.json",
+            "path": "data/catalog-raw/229a3a04440ba144357a4f24d466a2dbefd57e0b30580242028fb460c29179e2.json",
+            "sha256": "229a3a04440ba144357a4f24d466a2dbefd57e0b30580242028fb460c29179e2",
+            "retrievedAt": "2026-12-15T10:07:08.681320+00:00",
+            "updatetime": "2026-12-09 11:19:14.773",
+            "lastActionTime": "2026-12-09 11:19:15.433"
+          }
+        }
+      },
+      {
+        "lastOutcome": "verified",
+        "lastError": null,
+        "key": "2027/HB0070/4e62c8649728f6be2bcf",
+        "status": "verified",
+        "availability": "verified",
+        "reason": null,
+        "source": {
+          "path": "data/text-2027-raw/e70a5e837752fdafee3186731c98acf035893bf228720bab9734848845d0ea21.xml",
+          "sha256": "e70a5e837752fdafee3186731c98acf035893bf228720bab9734848845d0ea21",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0070.xml",
+          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
+          "session": "2027GS",
+          "bill": "HB0070",
+          "version": "HB0070",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0070.json",
+            "path": "data/catalog-raw/7959b7ef9bc45b247298bd19b7fffe9bd00cfa82d8c631f777281736c7108cf3.json",
+            "sha256": "7959b7ef9bc45b247298bd19b7fffe9bd00cfa82d8c631f777281736c7108cf3",
+            "retrievedAt": "2026-12-15T10:07:09.104579+00:00",
+            "updatetime": "2026-12-09 11:39:00.963",
+            "lastActionTime": "2026-12-09 11:39:00.96"
+          }
+        },
+        "lastResponse": {
+          "path": "data/text-2027-raw/e70a5e837752fdafee3186731c98acf035893bf228720bab9734848845d0ea21.xml",
+          "sha256": "e70a5e837752fdafee3186731c98acf035893bf228720bab9734848845d0ea21",
+          "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0070.xml",
+          "retrievedAt": "2026-12-16T21:08:45.026507+00:00",
+          "session": "2027GS",
+          "bill": "HB0070",
+          "version": "HB0070",
+          "fileType": "Introduced",
+          "metadataSource": {
+            "url": "https://le.utah.gov/data/2027GS/HB0070.json",
+            "path": "data/catalog-raw/7959b7ef9bc45b247298bd19b7fffe9bd00cfa82d8c631f777281736c7108cf3.json",
+            "sha256": "7959b7ef9bc45b247298bd19b7fffe9bd00cfa82d8c631f777281736c7108cf3",
+            "retrievedAt": "2026-12-15T10:07:09.104579+00:00",
+            "updatetime": "2026-12-09 11:39:00.963",
+            "lastActionTime": "2026-12-09 11:39:00.96"
           }
         }
       }
