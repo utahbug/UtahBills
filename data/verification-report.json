@@ -15,8 +15,8 @@
       "retrievedAt": "2026-10-21T15:44:19.925740+00:00"
     }
   },
-  "catalogCheckedAt": "2026-12-19T17:08:48.367965+00:00",
-  "voteAcquisitionCheckedAt": "2026-12-19T17:10:14.771948+00:00",
+  "catalogCheckedAt": "2026-12-20T17:21:46.029139+00:00",
+  "voteAcquisitionCheckedAt": "2026-12-20T17:22:24.978667+00:00",
   "sessions": {
     "2026": {
       "expected": 1016,
@@ -38,7 +38,7 @@
       "emptyIndex": false,
       "missing": [],
       "sourceUrl": "https://le.utah.gov/data/2027GS/billlist.json",
-      "checkedAt": "2026-12-19T17:08:37.215872+00:00",
+      "checkedAt": "2026-12-20T17:21:40.751406+00:00",
       "publicRequests": 216,
       "verifiedPublicRequests": 216,
       "sourceObservedRequests": 2,
@@ -59,7 +59,7 @@
           }
         ]
       },
-      "requestsCheckedAt": "2026-12-19T17:08:37.771821+00:00",
+      "requestsCheckedAt": "2026-12-20T17:21:41.126186+00:00",
       "humanListingIntroducedCount": 220,
       "listingMissingFromIndex": [],
       "indexMissingFromListing": []
