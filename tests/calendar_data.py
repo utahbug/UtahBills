@@ -29,6 +29,30 @@ class CalendarTests(unittest.TestCase):
             e['bills']=next((a['bills'] for a in self.data['agendas'] if a['url']==e['agenda']),[])
         self.assertEqual(sorted(actual,key=lambda e:(e['date'],e['start'],e['name'])),self.data['events'])
         guard(self.data,self.data)
+    def test_distinct_floor_sittings_and_ambiguous_duplicates(self):
+        source = next(s for s in self.data['sources'] if 'month=1&year=2027' in s['url'])
+        raw = json.loads(source['body'])
+        day = raw['days'][18]
+        def rows(events):
+            day['events'] = events
+            return [e for e in normalize(raw, 2027, 1, source['url']) if e['date'] == '2027-01-19']
+        for chamber, code in [('House', 'H'), ('Senate', 'S')]:
+            am = dict(description=chamber+' Floor', type=chamber.lower()+'floor',
+                      itemType=code, mtgID=-1, status='S', time='10:00 AM',
+                      itemtime='2027-01-19T17:00:00.000+00:00')
+            pm = dict(am, time='2:50 PM', itemtime='2027-01-19T21:50:00.000+00:00')
+            pair = rows([am, pm])
+            self.assertNotEqual(pair[0]['id'], pair[1]['id'])
+            self.assertEqual(rows([pm, am]), pair[::-1])
+            self.assertEqual(rows([pm]), pair[1:])
+            revised = dict(am, status='R', location='Other room')
+            self.assertEqual(rows([revised])[0]['id'], pair[0]['id'])
+            for ambiguous in ([am, revised], [dict(am, mtgID=999999), dict(pm, mtgID=999999)]):
+                bad = copy.deepcopy(self.data)
+                bad['events'].extend(rows(ambiguous))
+                with self.assertRaisesRegex(AssertionError, 'Duplicate event IDs'):
+                    guard(self.data, bad)
+
     def test_fail_closed(self):
         for mutation in ['missing','duplicate','room']:
             bad=copy.deepcopy(self.data)

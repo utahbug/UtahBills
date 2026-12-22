@@ -39,7 +39,15 @@ def normalize(raw, year, month, source):
             name=e['description'].strip()
             category='deadline' if e['itemType']=='D' else 'floor' if 'floor' in e['type'] else 'caucus' if 'caucus' in name.lower() else 'meeting' if e['type'] in ('meeting','concom') else 'other'
             if name.startswith(('First day of the annual General Session','Last day of the annual General Session')): category='session'
-            ident='meeting-'+str(e['mtgID']) if e['mtgID']>0 else hashlib.sha256((date+e['type']+name).encode()).hexdigest()[:20]
+            if e['mtgID'] > 0:
+                ident = 'meeting-' + str(e['mtgID'])
+            else:
+                # Regular chamber sittings can recur on the same day without a meeting ID.
+                # Key every timed sitting independently of row order or sibling count.
+                key = date + e['type'] + name
+                if (e['type'], name) in {('housefloor', 'House Floor'), ('senatefloor', 'Senate Floor')} and e['time']:
+                    key += '|' + stamp
+                ident = hashlib.sha256(key.encode()).hexdigest()[:20]
             official=url(e.get('itemUrl')) or source
             if 'committee.jsp' in official and e['mtgID']>0: official+='&mtgid='+str(e['mtgID'])
             out.append(dict(id=ident,date=date,start=stamp if e['time'] else '',time=e['time'],name=name,category=category,location=e.get('location',''),status={'R':'Revised','C':'Canceled'}.get(e['status'],''),sourceUrl=source,officialUrl=official,agenda=url(e.get('agenda')),documentType=e.get('docType',''),media=url(e.get('mediaUrl')),participation=url(e.get('elecMtgLink')),map=url(e.get('mapurl')),end=e.get('endTime','')))
