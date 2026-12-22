@@ -15,7 +15,7 @@ for(const engine of [chromium,webkit]){
    for(const [route,ready] of [['requests','.bill-row'],['activity','#activity-results'],['calendar','.calendar-controls'],['legislators','.legislator-row']]){
     await p.goto(base+'review/#'+route);await p.locator(ready).first().waitFor();
     if(route==='activity')await p.locator('#activity-period').selectOption('thirty');
-    const expected=theme==='dark'?'rgb(24, 33, 43)':'rgb(245, 245, 247)';
+    const expected=theme==='dark'?'rgb(24, 33, 43)':'rgb(237, 245, 252)';
     assert.equal(await p.locator('html').evaluate(e=>getComputedStyle(e).backgroundColor),expected,route+' '+viewport.width+' '+theme);
     assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1),false);
     const link=p.locator('header nav a[href="#activity"]');assert.equal((await link.innerText()).trim(),'Recent');
@@ -26,7 +26,7 @@ for(const engine of [chromium,webkit]){
    const trigger=p.getByRole('button',{name:'Settings',exact:true});await trigger.focus();await p.keyboard.press('Enter');await p.waitForFunction(()=>document.querySelector('#review-settings-trigger').getAttribute('aria-expanded')==='true');
    assert.equal(await p.locator('#review-settings h2,#review-settings details').count(),0);
    const icon=p.locator('#review-settings a[href="#contact"] svg');assert.equal(await icon.count(),1);assert.equal(await p.locator('header .header-contact svg').count(),0);assert.equal(await p.locator('header .header-contact').isVisible(),false);
-   assert.deepEqual(await icon.evaluate(e=>{const s=getComputedStyle(e);return {markup:e.outerHTML,width:s.width,height:s.height,padding:s.padding,border:s.border,borderRadius:s.borderRadius,strokeWidth:s.strokeWidth,color:s.color}}),{...icons[theme],width:'12px',height:'12px'});
+   assert.deepEqual(await icon.evaluate(e=>{const s=getComputedStyle(e);return {markup:e.outerHTML,width:s.width,height:s.height,padding:s.padding,border:s.border,borderRadius:s.borderRadius,strokeWidth:s.strokeWidth,color:s.color}}),{...icons[theme],color:theme==='light'?'rgb(83, 101, 115)':'rgb(178, 194, 208)',border:theme==='light'?'1px solid rgb(83, 101, 115)':'1px solid rgb(178, 194, 208)',width:'12px',height:'12px'});
    const typography=await p.locator('#review-settings>.review-menu-item').evaluateAll(es=>es.map(e=>{const s=getComputedStyle(e);return {family:s.fontFamily,size:s.fontSize,weight:s.fontWeight,decoration:s.textDecorationLine}}));
    assert.ok(typography.every(t=>JSON.stringify(t)===JSON.stringify(typography[0])),'Uniform menu typography');assert.equal(typography[0].weight,'400');assert.equal(typography[0].size,'15px');assert.equal(typography[0].decoration,'none');
    const rows=await p.locator('#review-settings>.review-menu-item').evaluateAll(es=>es.map(e=>{const r=e.getBoundingClientRect();return {y:r.y,height:r.height,width:r.width}}));assert.ok(rows.every(r=>r.height>=44&&r.width>=44));assert.ok(rows.every(r=>Math.abs(r.height-rows[0].height)<1),JSON.stringify({engine:engine.name(),viewport,theme,rows}));
@@ -52,4 +52,4 @@ for(const engine of [chromium,webkit]){
   await p.goto(base+'review/');await p.locator('.bill-row').first().waitFor();await p.getByRole('button',{name:'Settings',exact:true}).click();await p.locator('#review-theme-toggle').click();assert.equal(await p.locator('html').getAttribute('data-theme'),'dark');assert.match(await p.locator('#review-theme-status').innerText(),/could not save/);await p.close();
  }finally{await browser.close()}
 }
-console.log('Review refinement: phone/desktop route-specific backgrounds, unchanged dark palette, Recent destination/icon/history, aligned compact Settings, keyboard order/Escape/light dismissal, blocked storage, screenshots and axe passed in Chromium/WebKit.');
+console.log('Review refinement: phone/desktop route-specific backgrounds, dark surface continuity, Recent destination/icon/history, aligned compact Settings, keyboard order/Escape/light dismissal, blocked storage, screenshots and axe passed in Chromium/WebKit.');
