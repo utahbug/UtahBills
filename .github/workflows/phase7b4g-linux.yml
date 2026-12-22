@@ -18,7 +18,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 5e0b6dbaccf6060528ea6fa7542730b86414a7f0
+          ref: b2c7f3b58dee77e732d6fe241cb45502bd9c52bc
           fetch-depth: 0
           persist-credentials: false
       - uses: actions/setup-node@v4
@@ -28,7 +28,7 @@ jobs:
       - name: Verify exact correction and unchanged accepted data
         run: |
           mkdir -p test-results
-          test "$(git rev-parse HEAD)" = "5e0b6dbaccf6060528ea6fa7542730b86414a7f0"
+          test "$(git rev-parse HEAD)" = "b2c7f3b58dee77e732d6fe241cb45502bd9c52bc"
           git diff --exit-code 7f3611fce3c45503ad45362825650b03e0535444 HEAD -- data
           git rev-parse HEAD > test-results/head.txt
       - uses: actions/download-artifact@v4
@@ -46,7 +46,7 @@ jobs:
           python3 - <<'PY' | tee test-results/replay-identity.log
           import pathlib,json,hashlib,subprocess,platform
           head=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
-          assert head=='5e0b6dbaccf6060528ea6fa7542730b86414a7f0',head
+          assert head=='b2c7f3b58dee77e732d6fe241cb45502bd9c52bc',head
           source=pathlib.Path('.replay-source/acquired-snapshot')
           raw=(source/'manifest.json').read_bytes()
           assert hashlib.sha256(raw).hexdigest()=='7a3ca6d772f72b94e8947fb21ba61b1d7f5f2e9bc2e25c614773eba801dd046b'
