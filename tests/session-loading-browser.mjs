@@ -6,9 +6,9 @@ for(const engine of [chromium,webkit]){const browser=await engine.launch({headle
  function measureEntry(resources,route,session){
   const label=JSON.stringify({engine:engine.name(),name,route});
   assertRequiredResources(resources,base);
-  const sessions=resources.filter(r=>r.url.includes('/catalog-sessions/'));
-  assert.equal(sessions.length,1,label);
-  assert.ok(sessions[0].url.includes('/'+session+'-'),label);
+  const sessions=resources.filter(r=>r.url.includes('/catalog-sessions/')).map(r=>r.url);
+  const expected=session==='2027GS'?[session,'@requests']:[session];
+  assert.deepEqual(sessions.sort(),expected.map(id=>new URL('data/'+manifest.parts[id].file,base).href).sort(),label);
   const synthetic=name==='synthetic combined'||name==='synthetic empty';
   const check=synthetic?warnSyntheticBudget:assertInitialBudget;
   const size=check(resources,label);
