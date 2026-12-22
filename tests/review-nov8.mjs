@@ -9,8 +9,16 @@ for(const engine of [chromium,webkit]){const b=await engine.launch();try{
  await p.goto(base+'review/#'+route);await p.locator(ready).first().waitFor();if(route==='activity')await p.locator('#activity-period').selectOption('thirty');if(route==='calendar')await p.locator('#calendar-toggle').click();
  assert.equal((await p.locator('header nav a[href="#activity"]').innerText()).trim(),'Recent');
  const compact=await p.locator('html').evaluate(e=>e.classList.contains('phone-navigation'));
- assert.equal(await p.locator('html').evaluate(e=>getComputedStyle(e).backgroundColor),theme==='dark'?'rgb(24, 33, 43)':'rgb(245, 245, 247)');
- const accent=await p.locator('header').evaluate(e=>({image:getComputedStyle(e).backgroundImage,size:getComputedStyle(e).backgroundSize}));if(theme==='light'){assert.match(accent.image,/linear-gradient/);assert.equal(accent.size,'100% 2px')}else assert.equal(accent.image,'none');
+ assert.equal(await p.locator('html').evaluate(e=>getComputedStyle(e).backgroundColor),theme==='dark'?'rgb(24, 33, 43)':'rgb(237, 245, 252)');
+ const masthead=await p.locator('header').evaluate(e=>[getComputedStyle(e).backgroundImage,getComputedStyle(e).backgroundColor]);
+ assert.deepEqual(masthead,['none','rgb(37, 79, 120)']);
+ if(compact&&route==='calendar'){
+  const current=p.locator('header nav a[aria-current]');
+  await p.keyboard.press('Tab');
+  await current.focus();
+  const ring=await current.evaluate(e=>{const s=getComputedStyle(e);return [s.outlineColor,s.outlineStyle,s.outlineOffset]});
+  assert.deepEqual(ring,['rgb(37, 79, 120)','solid','-3px'],'Selected phone tab needs a dark inset focus ring');
+ }
  if(theme==='light')assert.equal(await p.locator(surface).first().evaluate(e=>getComputedStyle(e).backgroundColor),'rgb(255, 255, 255)');
  assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1),false);
  if(route==='requests')assert.equal(await p.locator('main h1').textContent(),'2027 Utah Bill Tracking');

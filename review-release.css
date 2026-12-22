@@ -1,5 +1,4 @@
 /* November 13 Review experiment. Shared typography, density and dark palette remain intact. */
-:root:not([data-theme="dark"]){--appearance-page:#f5f5f7;--line:#d8dce2}
 #review-settings-trigger{position:absolute;right:4px;top:50%;transform:translateY(-50%);width:44px;height:44px;min-width:44px;padding:10px;border:0;background:transparent;color:var(--appearance-link,#155c79)}
 header .header-inner:has(#review-settings-trigger){padding-right:72px}
 header:has(#review-settings-trigger) .header-contact{right:48px}
@@ -13,7 +12,7 @@ header:has(#review-settings-trigger) #appearance-trigger{left:auto;right:92px}
 #review-settings .review-menu-icon svg{width:20px;height:20px}
 /* Neutral blank calendar cells; dark palette remains unchanged. */
 
-:root.phone-navigation:not([data-theme="dark"]) main .month-grid .calendar-blank{background:#f5f5f7}
+:root.phone-navigation:not([data-theme="dark"]) main .month-grid .calendar-blank{background:var(--stripe)}
 @media(max-width:700px){header .header-inner:has(#review-settings-trigger){padding-right:16px;padding-bottom:60px}#review-settings-trigger{top:auto;bottom:8px;transform:none}header:has(#review-settings-trigger) .header-contact{right:48px}header:has(#review-settings-trigger) #appearance-trigger{right:92px}.phone-navigation #review-settings-trigger{top:50%;bottom:auto;transform:translateY(-50%)}}
 @container site-header (max-width:280px){.phone-navigation header .header-inner:has(#review-settings-trigger){padding-right:16px!important;padding-bottom:60px!important}.phone-navigation #review-settings-trigger,.phone-navigation header:has(#review-settings-trigger) .header-contact,.phone-navigation header:has(#review-settings-trigger) #appearance-trigger{top:auto;bottom:4px;transform:none}}
 
@@ -57,7 +56,6 @@ header:has(#review-settings-trigger) #appearance-trigger{left:auto;right:92px}
 
 /* November 8: bounded spacing/color adjustments and source-qualified Key Dates. */
 main{padding-top:10px}
-:root:not(.phone-navigation):not([data-theme="dark"]){--appearance-page:#f5f5f7}
 .header-inner.review-hide-tagline .independent{display:none!important}
 .header-inner .independent{white-space:nowrap}
 .review-selected-range{display:inline-flex;align-items:center;gap:5px;padding:0 7px;border:1px solid var(--appearance-control-border,#8295a2);border-radius:4px;background:var(--appearance-hover,#eaf1f3)}
@@ -83,7 +81,6 @@ main{padding-top:10px}
 :root:not(.phone-navigation) header nav[aria-label="Main navigation"] .phone-nav-icon{display:block;width:18px;height:18px;flex-shrink:0}
 
 /* The gradient is a non-semantic two-pixel banner accent, never a text surface. */
-:root:not([data-theme="dark"]) header{background-image:linear-gradient(90deg,#35658a,#70618a,#a45e67);background-size:100% 2px;background-position:left bottom;background-repeat:no-repeat}
 :root:not(.phone-navigation) header nav[aria-label="Main navigation"] a[aria-current]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
 #review-key-dates:focus{text-decoration:underline}
 @media(hover:hover){#review-key-dates:hover{text-decoration:underline}}
@@ -128,3 +125,68 @@ main{padding-top:10px}
 /* Keep narrow desktop Review header padding stable when the shared observer
    toggles navigation-wrapped; changing its measured height feeds back in WebKit. */
 @media(max-width:700px){:root:not(.phone-navigation) header .header-inner:has(#review-settings-trigger){padding-top:8px!important}}
+
+/* Review palette. Keep historical parchment, party and status colors independent. */
+:root {
+  --masthead: #254f78;
+  --blue: #508ec5;
+  --accent: #9e3045;
+  --band: #dfedfa;
+  --stripe: #f2f5f8;
+  --active-nav: var(--band);
+  --nav-ink: var(--masthead);
+}
+:root[data-theme="light"] {
+  --appearance-page: #edf5fc;
+  --appearance-surface: #fff;
+  --appearance-heading: var(--masthead);
+  --appearance-link: #196195;
+  --appearance-muted: #435c71;
+  --appearance-control-border: #54738f;
+  --appearance-hover: #d8e8f6;
+  --appearance-selected: #c9dff2;
+  --appearance-subtle: var(--band);
+  --appearance-focus: var(--accent);
+  --line: #b9cddd;
+  --muted: var(--appearance-muted);
+}
+:root[data-theme="dark"] {
+  --accent: #ffacb9;
+  --band: #273e53;
+  --stripe: #223446;
+  --active-nav: #c9e4fa;
+  --appearance-focus: #ffbfca;
+  --appearance-hover: #314a61;
+}
+:root header, .phone-navigation header nav {
+  background: var(--masthead);
+  border-color: var(--blue);
+}
+:root header :is(.brand,.brand small,.independent),
+:root header nav a, :root header #review-settings-trigger {color: #fff}
+:root header .independent, :root header .brand small {color: #dfedfa}
+:root header .brand:active, :root header nav a:not([aria-current]):active {background-color: transparent}
+:root header nav a[aria-current] {color: var(--nav-ink)}
+:root:not(.phone-navigation) header nav[aria-label="Main navigation"] a[aria-current]::before {background: var(--active-nav)}
+.phone-navigation header nav a[aria-current] {background: var(--active-nav)}
+@media (hover:hover) and (pointer:fine) {
+  :root:not(.phone-navigation) header nav[aria-label="Main navigation"] a:hover::before,
+  :root header #review-settings-trigger:hover {background: #35648e}
+  :root:not(.phone-navigation) header nav[aria-label="Main navigation"] a[aria-current]:hover::before {background: #bddaf3}
+  :root main a[href]:hover {text-decoration-color: var(--accent)}
+}
+:root header :where(.brand,nav a,#review-settings-trigger):focus-visible {outline-color: #fff}
+.phone-navigation header nav a[aria-current]:focus-visible {outline-color: var(--nav-ink)}
+:root main :is(input,textarea)::placeholder {color: var(--muted);opacity: 1}
+:root main :is(input,select,textarea):focus-visible {outline-color: var(--appearance-focus)}
+:root main :is(input,select) {accent-color: var(--appearance-link)}
+:root main :is(.results-toolbar,.directory-columns,.weekday,th,.review-selected-range) {background-color: var(--band)}
+:root main :is(.directory-columns,.weekday,th) {color: var(--ink)}
+:root main :is(.bill-row,.legislator-row,.activity-row,.calendar-event):nth-child(even):not(.historical-row):not(:hover,:focus-within) {background-color: var(--stripe)}
+:root main :is(.bill-row,.legislator-row,.activity-row,.calendar-event):not(.historical-row):focus-within {background-color: var(--appearance-hover)}
+:root main :is(.bill-detail,.profile-legislation) h2,
+:root :is(#review-news,#review-key-dates-dialog) h2 {color: var(--ink)}
+:root main .bill-detail .eyebrow, :root #review-key-dates-dialog li::marker,
+:root main #review-key-dates {color: var(--accent)}
+:root #review-key-dates-dialog::backdrop, :root #review-news::backdrop {background: #0b223a99}
+:root[data-theme="light"] #review-settings .header-contact {--muted: #536573;--appearance-muted: #536573}
