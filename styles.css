@@ -294,7 +294,7 @@ header.navigation-compact .brand small,header.navigation-compact .independent{di
 
 .version-transparency details{padding:6px 0}.version-transparency summary{min-height:44px;align-content:center}.version-transparency a{overflow-wrap:anywhere}.version-transparency .compare-controls select{width:100%;min-width:0}.version-transparency .version-diff{max-height:460px}
 
-.version-record{display:flex;flex-wrap:wrap;align-items:center;gap:0 8px;border-top:1px solid var(--line)}.version-document{display:inline-flex;align-items:center;min-height:44px;padding:4px 0;flex:1;min-width:0}.version-record>details{border:0;padding:0}.version-record>details[open]{flex-basis:100%}
+.version-record{display:flex;flex-wrap:wrap;align-items:center;gap:0 8px;border-top:1px solid var(--line)}.version-document{display:block;align-content:center;min-height:44px;padding:4px 0;flex:1;min-width:0}.version-record>details{border:0;padding:0}.version-record>details[open]{flex-basis:100%}
 
 .source-discrepancy{color:var(--appearance-muted,#496579);font-weight:400}.source-discrepancy svg{vertical-align:-2px;flex-shrink:0}.source-discrepancy-details{font-size:.875rem}.source-discrepancy-details summary{min-height:24px}.source-hash{overflow-wrap:anywhere}
 
@@ -843,3 +843,46 @@ main:has(>#results) .records-search{max-width:none}
 :root main :is(.bill-row,.legislator-row,.activity-row,.calendar-event):nth-child(even):not(.historical-row):not(:hover,:focus-within) {background-color: var(--stripe)}
 :root main :is(.bill-row,.legislator-row,.activity-row,.calendar-event):not(.historical-row):focus-within {background-color: var(--appearance-hover)}
 :root main .bill-detail .eyebrow {color: var(--accent)}
+
+/* Reading first, with a shared disclosure hierarchy for all measure types. */
+.bill-detail .description-block,.bill-detail>.major-detail{position:relative}
+#main .bill-detail>.major-detail{
+  margin:0;padding:0;border:0;border-top:1px solid var(--line);border-radius:0;
+  background:transparent;min-width:0
+}
+#main .bill-detail>.major-detail>summary{
+  display:flex;align-items:center;min-height:48px;padding:8px 8px 8px 28px;
+  color:var(--appearance-heading);cursor:pointer;font-size:1.0625rem;line-height:1.4
+}
+#main .bill-detail>.major-detail>summary::before{
+  content:"";left:6px;inset-inline-start:6px;width:8px;height:8px;
+  border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(-45deg)
+}
+#main .bill-detail>.major-detail[open]>summary::before{transform:rotate(45deg)}
+#main .bill-detail>.major-detail[open]>summary{background:var(--band);margin-bottom:6px}
+#main .bill-detail>.major-detail>summary>h2{font:inherit;font-weight:700;margin:0;color:inherit}
+#main .bill-detail>.major-detail[open]:has(>.detail-info)>summary{padding-right:48px}
+.bill-detail .description-block>h2{padding-right:48px;min-height:44px;align-content:center;margin:0}
+.bill-detail .description-block>p,.bill-detail .key-actions>ol,.bill-detail .vote-record>h3{margin-top:0}
+#main .bill-detail .detail-info{position:static;border:0;padding:0;margin:0}
+#main .bill-detail .detail-info>summary{
+  position:absolute;right:0;top:1px;display:grid;place-items:center;
+  width:44px;height:44px;padding:0;margin:0;color:var(--appearance-link);cursor:pointer
+}
+#main .bill-detail .detail-info>summary::before{display:none}
+#main .bill-detail .detail-info>div{padding:8px 12px;margin:0 0 8px;background:var(--appearance-surface,white);border-left:3px solid var(--blue)}
+.bill-detail .detail-info p{margin:4px 0}
+#main .bill-detail .votes-section,#main .bill-detail .vote-overview,#main .bill-detail .key-actions{margin:0;padding:0;border:0;background:transparent}
+.bill-detail .official-description h2{margin:8px 0 4px}
+.bill-detail .official-description .bill-paragraph{margin:0}
+.bill-detail .summary-more>summary{min-height:44px;align-content:center}
+.bill-detail .summary-source{margin-block:4px}
+.bill-detail .bill-explanation>.open-reader{display:inline-flex;align-items:center;min-height:44px}
+#main .bill-detail>.major-detail[open]{padding-bottom:8px}
+.bill-detail .version-comparison>summary,.bill-detail .published-comparison>summary{min-height:44px;align-content:center}
+.bill-detail :is(.version-comparison,.published-comparison){position:relative}
+#main .bill-detail :is(.version-comparison,.published-comparison)[open]:has(>.detail-info)>summary{padding-right:48px}
+.bill-detail .version-document .external-tail{white-space:normal}
+@media(hover:hover){
+  #main .bill-detail>.major-detail>summary:hover,#main .bill-detail .detail-info>summary:hover{background:var(--appearance-hover)}
+}

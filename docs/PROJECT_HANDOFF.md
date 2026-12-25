@@ -242,3 +242,10 @@ Owner authorized bounded Review Party development, the redundant Request-label c
 ## November 9 — final domain decision (RELEASE-003 complete)
 
 The owner selected https://legislation.utahbug.com/ as permanent primary/canonical and configured https://bills.utahbug.com/ to 301-redirect there, preserving paths and queries. Retain bills.utahbug.com for publicity, social media and testers. [Read-only verification](DOMAIN_REDIRECT_VERIFICATION.md) passed actual HTTP/direct-link checks, fragment inheritance and live Calendar/request navigation in Chromium/WebKit with analytics blocked. Homepage canonical/og:url, the checked static canonical and all 283 sitemap URLs remain on the primary hostname. RELEASE-003 is complete; search-account outcomes remain separate. This supersedes historical short-alias treatment, not pages.dev/GitHub indexing restrictions. No DNS, Cloudflare settings or deployment was performed by the agent for this update; production runtime and rollback are preserved.
+
+
+## December 25, 2026 — Bill detail simplification for review
+
+Local branch `codex/detail-simplification` starts at `afc76a1`, including the approved colors and Record Type refinement. The default bill view keeps the official description, sponsors and status visible. Expand the technical sections or use their Info controls for methodology and provenance. Request status and the introduced measure link remain visible. The draft preserves the original action-history routes, vote data, comparison controls and document links.
+
+The local Main and Review pair reused the December 25 data. All 10,392 assets outside the rebuilt JS and CSS matched the prior Main manifest. Focused tests include keyboard, touch, axe, both appearances, historical and current examples, requests, source disclosures, comparisons, paired artifact and startup budgets. Peak actual startup was 241,235 compressed bytes. Synthetic growth warnings remain. The standalone owner comparison is in the local Bill Detail Review folder. No hosted publication, acquisition changes or news work. Owner review, whole-suite CI and physical device checks remain outstanding.

@@ -8,7 +8,7 @@ await mkdir('test-results/phase4l',{recursive:true});const errors=[];page.on('pa
 await page.clock.setFixedTime(new Date('2027-01-21T18:00:00Z'));
 try{
  for(const width of [320,390,768,1280])for(const mode of ['normal','text','zoom']){
-  await page.setViewportSize({width,height:1000});await page.goto(base+'?versions='+width+mode+'#bill/HB0117');await page.locator('.version-comparison>summary').click();
+  await page.setViewportSize({width,height:1000});await page.goto(base+'?versions='+width+mode+'#bill/HB0117');await page.locator('.version-transparency>summary').click();await page.locator('.version-comparison>summary').click();
   assert.equal(await page.locator('.version-from option').count(),4);assert.match(await page.locator('.version-transparency').innerText(),/Amendment document/);
   await page.locator('.version-to').selectOption('2');assert.ok(await page.locator('.version-diff ins').count());assert.ok(await page.locator('.version-diff del').count());assert.match(await page.locator('.version-diff').innerText(),/26B-1-436/);assert.equal(await page.locator('.version-sources a').count(),2);assert.match(await page.locator('.version-sources a').last().getAttribute('href'),/HB0117S01.xml$/);
   await page.locator('.version-from').selectOption('2');await page.locator('.version-to').selectOption('3');assert.match(await page.locator('.version-diff').innerText(),/No differences/);await page.locator('.version-from').selectOption('0');await page.locator('.version-to').selectOption('0');assert.match(await page.locator('.version-diff').innerText(),/No differences/);await page.locator('.version-to').selectOption('1');assert.ok(await page.locator('.version-diff ins,.version-diff del').count());assert.match(await page.locator('.version-sources').innerText(),/AV_HB0117_2026-02-02_11-30-13.xml/);
@@ -18,7 +18,7 @@ try{
   await page.evaluate(()=>scrollTo(0,0));await page.waitForFunction(()=>scrollY===0&&!document.querySelector('header.navigation-compact'));await page.evaluate(axe);assert.deepEqual((await page.evaluate(()=>axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa','wcag22aa']}}))).violations.map(v=>v.id),[]);
   if(mode==='normal'&&[390,1280].includes(width)){await page.locator('.version-comparison').scrollIntoViewIfNeeded();await page.screenshot({path:`test-results/phase4l/compare-${width}.png`})}
  }
- await page.goto(base+'?fallback#bill/HB0001');await page.locator('.version-comparison>summary').click();assert.match(await page.locator('.version-comparison').innerText(),/Comparison unavailable/);assert.equal(await page.locator('.version-from').count(),0);
+ await page.goto(base+'?fallback#bill/HB0001');await page.locator('.version-transparency>summary').click();await page.locator('.version-comparison>summary').click();assert.match(await page.locator('.version-comparison').innerText(),/Comparison unavailable/);assert.equal(await page.locator('.version-from').count(),0);
  await page.goto(base+'?enhanced#bill/SB0069');await openEnhancedSections(page);await page.locator('.published-comparison>summary').click();await page.locator('#from-version').waitFor();assert.equal(await page.locator('#from-version option').count(),4);assert.equal(await page.locator('#formatted-reader').count(),1);
  // Browser-only future document event; the linked detail is an independently saved record.
  const originalIndex=JSON.parse(await readFile('dist/data/activity/index.json','utf8')),detail=JSON.parse(await readFile('dist/data/measures/2026GS/HB0117.json','utf8'));
