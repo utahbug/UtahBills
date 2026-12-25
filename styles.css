@@ -886,3 +886,16 @@ main:has(>#results) .records-search{max-width:none}
 @media(hover:hover){
   #main .bill-detail>.major-detail>summary:hover,#main .bill-detail .detail-info>summary:hover{background:var(--appearance-hover)}
 }
+
+/* Version-specific explanations stay within the existing reading column. */
+.resident-guide,.official-highlights{margin-block:12px}
+.resident-guide>small,.bill-detail .evidence-line{color:var(--muted);font-size:.9rem}
+.resident-guide>p{margin-block:8px}
+.bill-delta{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,9.5rem),1fr));gap:6px;margin:12px 0}
+.bill-delta>div{background:var(--appearance-surface,#fff);border:1px solid var(--line);border-radius:6px;padding:10px 12px}
+.bill-delta>div+div{background:var(--band);border-color:var(--appearance-control-border)}
+.bill-delta dt{font-size:.875rem}
+.bill-delta dd{font-weight:700;font-size:1.25rem;margin:3px 0 0;color:var(--appearance-heading)}
+.bill-evidence p,.resident-guide p{overflow-wrap:anywhere}
+.bill-detail .official-highlights ul{margin-block:6px;padding-inline-start:1.3em}
+.bill-detail .evidence-line a,.bill-evidence a{display:inline-block;min-height:44px;align-content:center}

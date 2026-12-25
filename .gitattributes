@@ -37,3 +37,8 @@ docs/evidence/phase4u-scheduled-40109485828/** -text
 docs/evidence/phase7h/status-listing.txt -text -whitespace
 
 docs/evidence/FIRST_2027_PRODUCTION/*.raw -text
+
+# Preserve source bytes for the independent content audit.
+evidence/content-2027/*.html.txt -text -whitespace
+evidence/content-2027/*.pdf -text -whitespace
+evidence/content-2027/billlist -text -whitespace

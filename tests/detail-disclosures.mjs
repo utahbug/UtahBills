@@ -62,7 +62,10 @@ for(const engine of [chromium,webkit]){
     for(const title of ['Votes','Key actions','Supporting records'])assert.ok(names.includes(title));
     if(await page.locator('.basic-detail').count()){
      for(const title of ['Versions and amendments','Version records and statutory references'])assert.ok(names.includes(title));
-     if(record.generalProvisions)assert.equal(await page.locator('.description-block>p').textContent(),record.generalProvisions);
+     if(record.generalProvisions){
+      const description=page.locator('.description-block:not(.resident-guide)>p,.bill-evidence:has(>summary>h2:text-is("Official general description"))>p');
+      assert.equal(await description.textContent(),record.generalProvisions);
+     }
     }
     await check(page,label);
     for(const section of await sections.all()){
