@@ -135,7 +135,7 @@ jobs:
           npm start > /tmp/utahbills-preview.log 2>&1 &
           for i in {1..20}; do curl -fsS http://127.0.0.1:4173/UtahBills/ && break || sleep 1; done
           node tests/review-artifact.mjs
-          node tests/review-typography.mjs
+          timeout --kill-after=30s 20m node tests/review-typography.mjs
           npm test
       - name: Preserve tested snapshots
         if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || inputs.refresh_data == true)
