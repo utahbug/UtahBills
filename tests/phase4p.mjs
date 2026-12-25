@@ -1,5 +1,6 @@
 import {copyResults} from './fixtures/copy-results.mjs';
-import {showSavedActivity} from './fixtures/activity-navigation.mjs';
+import {savedRequestEvents,observedRequestRow} from './fixtures/request-activity.mjs';
+const events=await savedRequestEvents();
 import {chromium} from 'playwright';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
@@ -30,9 +31,10 @@ try {for(const record of saved.sourceObservedRequests2027)for(const width of [32
  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
  await page.evaluate(axe);assert.deepEqual((await page.evaluate(()=>axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa','wcag22aa']}}))).violations.map(v=>v.id),[]);
  }
- await page.goto(base+'?activity#activity');await showSavedActivity(page);await page.locator('#activity-category').selectOption('requests');
- const event=page.locator('.activity-row').filter({has:page.locator(`a[href="#request/${record.trackingID}"]`)});await event.waitFor();assert.match(await event.innerText(),/Retrieval observation date/);assert.match(await event.innerText(),/Official status not confirmed/);
+ await page.goto(base+'?activity#activity');
+ const event=await observedRequestRow(page,events,record.trackingID);assert.match(await event.innerText(),/Retrieval observation date/);assert.match(await event.innerText(),/Official status not confirmed/);
  await event.locator('h2 a').click();await page.locator('.request-heading').waitFor();
+ assert.equal(new URL(page.url()).hash,'#request/'+record.trackingID);
  if(width===390)await page.screenshot({path:'test-results/phase4p-phone.png',fullPage:true});
  if(width===1280)await page.screenshot({path:'test-results/phase4p-desktop.png',fullPage:true});
  await page.close();
