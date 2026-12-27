@@ -494,5 +494,61 @@
       "sha256": "cd022c5a132685ca7d7a0194eb23911ff9a34695692df1b599e5b4ae7d24c8c0",
       "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0093.xml"
     }
+  ],
+  "2027/HB0136/c9d24d001898ff6b1aee": [
+    {
+      "metadata": "4d4334f405abe9d76d40f17bcb169dde23ed03f6bab1399f32761dbbe9f05d32",
+      "retrievedAt": "2026-12-27T22:53:22.325003+00:00",
+      "sha256": "087b4a9d03024b2f35eff74061fd191c3626f361eda77a6997e9b594de50e807",
+      "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0136.xml"
+    }
+  ],
+  "2027/HB0138/a422f33f7ae47669bc97": [
+    {
+      "metadata": "cb488ba7b19ab53c1e6fdb4e306bf9464d48d25eccee40bf502f3790fa72c1ef",
+      "retrievedAt": "2026-12-27T22:53:23.366413+00:00",
+      "sha256": "3da5557f819961e23b41a5e6215e176bffdcbfdcacee281284081f4199df8e49",
+      "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0138.xml"
+    }
+  ],
+  "2027/HB0139/387a389d0078ffe54de2": [
+    {
+      "metadata": "17f2ab8b9948b806eac96cbcf38e2a37b253faee4e3f87c621a8f8e0b489560b",
+      "retrievedAt": "2026-12-27T22:53:24.426674+00:00",
+      "sha256": "63b086e8741da0c3274ba7b29ef0ac8e15f6860f47ddea09ca7de71723d10f18",
+      "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0139.xml"
+    }
+  ],
+  "2027/HB0140/42ce170ba3ef6588baaf": [
+    {
+      "metadata": "ae91f7fcd607bf5f1c5d9f3d70b1722f4ea6dc0c9991759c3d191d5ed82db252",
+      "retrievedAt": "2026-12-27T22:53:25.502748+00:00",
+      "sha256": "99d138ef2cfb7b888ad341c69372ed18a939e09ebd97b10e3ed1ca2301715987",
+      "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0140.xml"
+    }
+  ],
+  "2027/HB0141/95948071b3e93792e957": [
+    {
+      "metadata": "23ef0f39c8b00861c599afaced69b6a6347054ae3e98020c04fa962023a3ccfd",
+      "retrievedAt": "2026-12-27T22:53:26.580773+00:00",
+      "sha256": "0eeb30328a74321e4cf09f2d7eafb1830b0d7a32d94d1bf568857a9af29f9f66",
+      "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0141.xml"
+    }
+  ],
+  "2027/HB0142/fe9a70725ba60b5f0739": [
+    {
+      "metadata": "f3b356772c7c5085e3a48b5900075c8436c251d6429ff943c2409ad4c24b41ae",
+      "retrievedAt": "2026-12-27T22:53:27.646079+00:00",
+      "sha256": "abca3468dff2e3091381cc869f8946ef1cdc1480bdc2b0c15fe3b022dce9ef98",
+      "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0142.xml"
+    }
+  ],
+  "2027/SB0085/f3a67e81eb977b90d683": [
+    {
+      "metadata": "ca3e28d6c20462116e905737b6bc465f65a007f13d9da18edc3a517823f8ba69",
+      "retrievedAt": "2026-12-27T22:53:28.753180+00:00",
+      "sha256": "c59fab7bf8afaff521872c06aaa1e55505a33e3c296e0c89a6720bd3ed19f4da",
+      "url": "https://le.utah.gov/Session/2027/bills/introduced/SB0085.xml"
+    }
   ]
 }

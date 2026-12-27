@@ -253,3 +253,9 @@ The local Main and Review pair reused the December 25 data. All 10,392 assets ou
 ## 2026-12-25 • 2027 official content for owner review
 
 Local branch `codex/official-content-2027` builds on detail simplification at `df09845`. The paired local artifact passed focused accessibility, source, version, disclosure, browser and payload checks. All 232 official highlights and introduced texts are available, with eight independent explanations for review. See [the coverage report](2027_CONTENT_REVIEW.md) and the local 2027 Content Review folder. Actual peak gzip was 243,150 bytes. Synthetic growth still warns. No hosted change, scheduled workflow edit or NEWS-002 development. Editorial review, hosted CI, physical checks and publication approval remain pending.
+
+## 2026-12-27 • Consolidated GitHub Main and Review candidate
+
+Branch codex/consolidated-review combines PR #62, the compact detail pages, verified highlighted provisions, eight draft explanations and banner 89caae0. The owner authorized paired GitHub publication after hosted checks. No Cloudflare release, news work or comparison relocation. Previous Main d915005 and the December 25 local baseline 89caae0 remain available.
+
+December 27 run 320 acquisition evidence was checked against the artifact manifest and reconciled with December 25 history. Preserve 232 verified introduced XML documents, including seven metadata changes rechecked against matching XML. Of 217 listed requests, 215 have matching status records. INIJBMCMXS and QBKXDHTEWT remain observations only. Confirm hosted CI and actual deployment before reporting either website as updated.
