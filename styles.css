@@ -819,7 +819,8 @@ main:has(>#results) .records-search{max-width:none}
   --appearance-hover: #314a61;
 }
 :root header, :root.phone-navigation header nav {
-  background: var(--masthead);
+  background-color: var(--masthead);
+  background-image: linear-gradient(90deg, #315D88 0%, #505879 50%, #854C5D 100%);
   border-color: var(--blue);
 }
 :root header :is(.brand,.brand small,.independent),
