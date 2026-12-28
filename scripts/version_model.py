@@ -36,7 +36,19 @@ def extract(source,b,group):
  assert source['url'] in [d['url'] for d in group['documents']],'Text URL is not linked to this document'
  sections=[]
  for sec in root.findall('./bdy/bsec'):
-  node=sec.find('section');assert node is not None,'Unsupported section structure'
+  node=sec.find('section')
+  if sec.get('type')=='repealer' and node is None:
+   # Utah lists repealed identifiers directly. Never substitute reconstructed code.
+   assert [c.tag for c in sec]==['secline','rhead','sectionText'],'Unsupported repealer structure'
+   items=list(sec.find('sectionText'))
+   assert items and all(r.tag=='repsec' and r.get('src') in ('code','rule') and r.get('uid') and
+                        re.fullmatch(r'[A-Za-z0-9.-]+',r.get('num','')) and r.get('lineno','').isdigit()
+                        for r in items),'Incomplete repeal references'
+   for r in items:
+    sections.append(dict(number=r.get('num'),uid=r.get('uid'),line=r.get('lineno'),
+                         text='Repeal '+r.get('num')+' — '+' '.join(text(r,'after').split())))
+   continue
+  assert node is not None,'Unsupported section structure'
   value=' '.join(text(node,'after').split())
   sections.append(dict(number=sec.get('num') or 'Uncodified provision',uid=sec.get('uid'),line=sec.get('lineno'),text=value))
  assert sections and any(s['text'] for s in sections),'No comparable statutory sections'
@@ -99,7 +111,17 @@ def build():
   used.update(g['text']['source']['url'] for g in p['groups'] if g['text'])
   target=ROOT/'dist/data/measures'/b['sessionID']/(b['billNumber']+'.json')
   if target.exists():
-   detail=json.loads(target.read_text(encoding='utf-8'));detail['versionTransparency']=p;target.write_text(json.dumps(detail,ensure_ascii=False),encoding='utf-8')
+   detail=json.loads(target.read_text(encoding='utf-8'));detail['versionTransparency']=p
+   if year=='2027':
+    detail.pop('publicContent',None)
+    try:
+     from public_content import project as enrich
+     content=enrich(b,p)
+     json.dumps(content)
+     detail['publicContent']=content
+    except Exception as error:
+     print(key,'Optional public explanation withheld:',error)
+   target.write_text(json.dumps(detail,ensure_ascii=False),encoding='utf-8')
  assert set(available)<=used,'Text source no longer matches current official catalog; review required'
  report['textSources']+=sum(len(e.get('revisions',[])) for e in acquisition.values())
  report['acquisitionStatus']=load().get('lastRun',{}).get('status','not_run')

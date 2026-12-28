@@ -1,4 +1,5 @@
 import {showSavedActivity} from './fixtures/activity-navigation.mjs';
+import {showRequestWindow} from './fixtures/request-activity.mjs';
 import {range} from '../activity.js';
 import {chromium} from 'playwright';
 import assert from 'node:assert/strict';
@@ -31,6 +32,16 @@ try{
  const fresh=await browser.newPage({viewport:{width:390,height:844}});
  // Retain coverage of every request link on the latest visible activity page.
  await fresh.goto(base+'#activity');await showSavedActivity(fresh);await fresh.locator('.activity-row').first().waitFor();
+ const selected=await fresh.locator('#activity-period').inputValue();
+ const [from,to]=range(selected,new Date(await fresh.evaluate(()=>Date.now())));
+ const visible=events.filter(e=>e.date&&e.date>=from&&e.date<=to).slice(0,50);
+ const links=()=>fresh.locator('.activity-row h2 a').evaluateAll(es=>es.map(e=>e.getAttribute('href')));
+ assert.deepEqual(await links(),visible.map(e=>e.history));
+ // A full phone page of other categories may legitimately contain no requests.
+ if(!visible.some(e=>e.history.startsWith('#request/'))){
+  const requests=await showRequestWindow(fresh,events.filter(e=>e.date&&e.category==='requests'));
+  assert.deepEqual(await links(),requests.slice(0,50).map(e=>e.history));
+ }
  const latestHrefs=[...new Set(await fresh.locator('.activity-row h2 a[href^="#request/"]').evaluateAll(es=>es.map(e=>e.getAttribute('href'))))];assert.ok(latestHrefs.length);
  for(const href of latestHrefs){await fresh.locator(`.activity-row h2 a[href="${href}"]`).first().click();await detail(fresh,[...catalog.requestArchive2027,...(catalog.sourceObservedRequests2027||[])].find(r=>r.trackingID===href.split('/')[1]));await fresh.goBack();await fresh.locator('.activity-row').first().waitFor()}
  await locateActivity(fresh);

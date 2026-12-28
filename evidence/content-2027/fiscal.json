@@ -1,0 +1,335 @@
+{
+  "2027/HB0015": [
+    {
+      "metadataSHA": "a8817738658982c83032c5c115a847272c107674fc97c9bb1eba421a5c9758f1",
+      "retrievedAt": "2026-12-25T23:39:17.690077+00:00",
+      "sha256": "3e25f166ba7538fb818d26021c3351c92d7fa571f969a9c8a35982a53783f950",
+      "url": "https://pf.utleg.gov/public-web/sessions/2027GS/fiscal-notes/HB0015.fn.html",
+      "verified": true
+    }
+  ],
+  "2027/HB0016": [
+    {
+      "metadataSHA": "8e8f4506f983f6cafe2296d3ff5c5b045e4e9bc1395815742e812953fe29eb74",
+      "retrievedAt": "2026-12-25T23:39:18.747321+00:00",
+      "sha256": "3fadff5d6dacfacb32a6e8c3e5bdcc8357be5b692672bb791d6627097fee30e5",
+      "url": "https://pf.utleg.gov/public-web/sessions/2027GS/fiscal-notes/HB0016.fn.html",
+      "verified": true
+    }
+  ],
+  "2027/HB0017": [
+    {
+      "metadataSHA": "8163b3f077769c532196177bfc7ecf21ccd2ca0404cd9c0cd3b0e05d55c52adf",
+      "retrievedAt": "2026-12-25T23:39:19.789604+00:00",
+      "sha256": "72a4c58fe1ed193827fe75491cbc5929c0dc4ff938264c685f82844d8b39d245",
+      "url": "https://pf.utleg.gov/public-web/sessions/2027GS/fiscal-notes/HB0017.fn.html",
+      "verified": true
+    }
+  ],
+  "2027/HB0020": [
+    {
+      "metadataSHA": "3681ff77e931a1509c47dca66776762bdbf1477c34d9da96f7195ecdee14bff8",
+      "retrievedAt": "2026-12-25T23:39:20.864313+00:00",
+      "sha256": "041fff7b63adba55d7f68fc1e2e31680956af6cee5f9ad4002c33eebb2479056",
+      "url": "https://pf.utleg.gov/public-web/sessions/2027GS/fiscal-notes/HB0020.fn.html",
+      "verified": true
+    }
+  ],
+  "2027/HB0021": [
+    {
+      "metadataSHA": "d4cab1931b3f793498ca661a0170a0859e2d14fb612dcd43cbfc00da9a3a7c9c",
+      "retrievedAt": "2026-12-25T23:39:21.919898+00:00",
+      "sha256": "47b0707ce0e39b36f0f730df581d45561448a14877701c509c8be061f670cf75",
+      "url": "https://pf.utleg.gov/public-web/sessions/2027GS/fiscal-notes/HB0021.fn.html",
+      "verified": true
+    }
+  ],
+  "2027/HB0022": [
+    {
+      "metadataSHA": "450a7fc638fea5e44fe38497bd56f831ac00db2cdec4481fc2d4bf4028d59559",
+      "retrievedAt": "2026-12-25T23:39:23.011012+00:00",
+      "sha256": "df25578b1522496456e7062f312ddc6e4da79fdf3fada6b16f9c2bbd22e3fc4c",
+      "url": "https://pf.utleg.gov/public-web/sessions/2027GS/fiscal-notes/HB0022.fn.html",
+      "verified": true
+    }
+  ],
+  "2027/HB0023": [
+    {
+      "metadataSHA": "3e4efdd696ac50536b53d6b6408cdf7781f1b89e0cc64458b8766028a6eed344",
+      "retrievedAt": "2026-12-25T23:39:24.070859+00:00",
+      "sha256": "46d1015e7ac42d0342d5dd6de6eb35bf543a5544a2a71a99be7804ab365176f0",
+      "url": "https://pf.utleg.gov/public-web/sessions/2027GS/fiscal-notes/HB0023.fn.html",
+      "verified": true
+    }
+  ],
+  "2027/HB0025": [
+    {
+      "metadataSHA": "31cf1ba8a531f451aa8aa1e73ebb5bd14e59f8103f4285ab5dc4f21b00f2ce28",
+      "retrievedAt": "2026-12-25T23:39:25.120470+00:00",
+      "sha256": "11f63e78450dd5304b6816221630ab65920ad17fc21052bf18db8eec500d31c4",
+      "url": "https://pf.utleg.gov/public-web/sessions/2027GS/fiscal-notes/HB0025.fn.html",
+      "verified": true
+    }
+  ],
+  "2027/HB0027": [
+    {
+      "metadataSHA": "907b292672a2c63ca48b8a13cf0eab4669d33c654f365505dd30db43a1e090ed",
+      "retrievedAt": "2026-12-25T23:39:26.177289+00:00",
+      "sha256": "c3ef1141c42abd32bf107b5c2bf0d303f1cab73bdc36899ca5a22da05a078a2c",
+      "url": "https://pf.utleg.gov/public-web/sessions/2027GS/fiscal-notes/HB0027.fn.html",
+      "verified": true
+    }
+  ],
+  "2027/HB0028": [
+    {
+      "metadataSHA": "c8a8a40e27091148d107b0aa53d07e54f196fef427f6817a294611fd7921df0b",
+      "retrievedAt": "2026-12-25T23:39:27.225386+00:00",
+      "sha256": "24ee191b71e958f63749a7b74048d5f6aeb07eeb82d870c4d3e2b7d054b13f7c",
+      "url": "https://pf.utleg.gov/public-web/sessions/2027GS/fiscal-notes/HB0028.fn.html",
+      "verified": true
+    }
+  ],
+  "2027/HB0029": [
+    {
+      "metadataSHA": "742ce90818e26c26f1d19c2e6657fad9ca533a1673a7308367595c3fc174298e",
+      "retrievedAt": "2026-12-25T23:39:30.312899+00:00",
+      "sha256": "0f94add6480b9f7ae397ebfdcfd99126a2e8ea2fdb92b059e456e1f179bb002b",
+      "url": "https://pf.utleg.gov/public-web/sessions/2027GS/fiscal-notes/HB0029.fn.html",
+      "verified": true
+    }
+  ],
+  "2027/HB0055": [
+    {
+      "metadataSHA": "2c34ea7b812c49e177573ee3173d12f423f18d85e6789bb38d24fbd8f2bcd898",
+      "retrievedAt": "2026-12-25T23:39:35.630689+00:00",
+      "sha256": "293a5d7fa2df30ddb53a26f54a9cfc00ee50e21fd7c11d64a8631243a4b38fc9",
+      "url": "https://pf.utleg.gov/public-web/sessions/2027GS/fiscal-notes/HB0055.fn.html",
+      "verified": true
+    }
+  ],
+  "2027/HB0056": [
+    {
+      "metadataSHA": "d33d8d71eb2de45779ad7997b3879f672391ee238835459033baa301cdd6f27b",
+      "retrievedAt": "2026-12-25T23:39:36.690153+00:00",
+      "sha256": "d95a3fc9877c1e4c1f58cd53f522138f89997a41294ec1610a36df6d66be321c",
+      "url": "https://pf.utleg.gov/public-web/sessions/2027GS/fiscal-notes/HB0056.fn.html",
+      "verified": true
+    }
+  ],
+  "2027/HB0057": [
+    {
+      "metadataSHA": "48bac1303956e7776007605af92dca65417e61b812885c9fcb58c9544e7d0a08",
+      "retrievedAt": "2026-12-25T23:39:37.730140+00:00",
+      "sha256": "1b6366e2362a3cc5920814c370ef7bdf867b5066a4bce9e5915a8ba9189d200a",
+      "url": "https://pf.utleg.gov/public-web/sessions/2027GS/fiscal-notes/HB0057.fn.html",
+      "verified": true
+    }
+  ],
+  "2027/HB0058": [
+    {
+      "metadataSHA": "671c9372489a16fd75a48f9fd5ec4409fd8bee09cd624fef122a6c2b778996a2",
+      "retrievedAt": "2026-12-25T23:39:38.793646+00:00",
+      "sha256": "a54a5f240d8cd41c0bbc2968fbf5e044936a4ab881e0fd1ad50784be4048c754",
+      "url": "https://pf.utleg.gov/public-web/sessions/2027GS/fiscal-notes/HB0058.fn.html",
+      "verified": true
+    }
+  ],
+  "2027/HB0059": [
+    {
+      "metadataSHA": "df631fa5e679c2c175d25a3684bcffda564cc471ec917bf2b4301c3eee964e8a",
+      "retrievedAt": "2026-12-25T23:39:39.848122+00:00",
+      "sha256": "99a392d99b7d340ca2b373ca4762fcddb4039161d0324d44ac4c859d880996dd",
+      "url": "https://pf.utleg.gov/public-web/sessions/2027GS/fiscal-notes/HB0059.fn.html",
+      "verified": true
+    }
+  ],
+  "2027/HB0061": [
+    {
+      "metadataSHA": "f408992c53551241a52a3e1be14cd9698f4ad89d7b6399589aaa04718dcd3141",
+      "retrievedAt": "2026-12-25T23:39:42.899582+00:00",
+      "sha256": "5f6089012e1139f3637e8e151091a1a25226a12de1f1c756c55f571151dfd296",
+      "url": "https://pf.utleg.gov/public-web/sessions/2027GS/fiscal-notes/HB0061.fn.html",
+      "verified": true
+    }
+  ],
+  "2027/HB0067": [
+    {
+      "metadataSHA": "eabb09b8a64722357899e4c22253d588172e7d222ae7472f6dcd13a9c6495972",
+      "retrievedAt": "2026-12-25T23:39:43.955475+00:00",
+      "sha256": "f7794270a3f70381965c5c9b1c319c5933300e210122fb9133fefbcd5502dd8f",
+      "url": "https://pf.utleg.gov/public-web/sessions/2027GS/fiscal-notes/HB0067.fn.html",
+      "verified": true
+    }
+  ],
+  "2027/HB0072": [
+    {
+      "metadataSHA": "8a3b7c01105d92c4f8197433e0c01edf5ba56418e8bc0beb1ccc78c73c254930",
+      "retrievedAt": "2026-12-25T23:39:45.045191+00:00",
+      "sha256": "45276651fe1f657a4d4a6771f46551e5a57d21ac73fb7ba4b51d15cee8adab44",
+      "url": "https://pf.utleg.gov/public-web/sessions/2027GS/fiscal-notes/HB0072.fn.html",
+      "verified": true
+    }
+  ],
+  "2027/HB0078": [
+    {
+      "metadataSHA": "381f13ae87ac897f7cf317ec580c313dfd06660bde02bd82926b67c2cf98d570",
+      "retrievedAt": "2026-12-25T23:39:46.094928+00:00",
+      "sha256": "2699911eee28d0be94dbc2c9b9d40ab1aeed0bf0c8fbe354ad11263123c8dd41",
+      "url": "https://pf.utleg.gov/public-web/sessions/2027GS/fiscal-notes/HB0078.fn.html",
+      "verified": true
+    }
+  ],
+  "2027/HB0080": [
+    {
+      "metadataSHA": "1e3a5ee7731c8864812a6f9036d57a0c20613eb9f89afbd5af86e9027ecdbed3",
+      "retrievedAt": "2026-12-25T23:39:47.145160+00:00",
+      "sha256": "8e4ae2cad2d4a8ae552f1c1b0599483b4545fe68e82abb33afafba05c2d1ade6",
+      "url": "https://pf.utleg.gov/public-web/sessions/2027GS/fiscal-notes/HB0080.fn.html",
+      "verified": true
+    }
+  ],
+  "2027/HB0083": [
+    {
+      "metadataSHA": "9aa7df6f1524aaeda7f1ca9c5098e910581974a7278e41d39dd54429ebe19eee",
+      "retrievedAt": "2026-12-25T23:39:48.201174+00:00",
+      "sha256": "5364e9a6223c4f4e8a9012878c2cd58f939715fb08702d6bf459baa79ce0c722",
+      "url": "https://pf.utleg.gov/public-web/sessions/2027GS/fiscal-notes/HB0083.fn.html",
+      "verified": true
+    }
+  ],
+  "2027/HB0088": [
+    {
+      "metadataSHA": "159020b2e2186b9766049349f5e40367cce9284572ff52bb4383553376ccac49",
+      "retrievedAt": "2026-12-25T23:39:49.258907+00:00",
+      "sha256": "34674363ef7dbc6c0464747237f192fe74aa8172a1a185184619be82a6da6043",
+      "url": "https://pf.utleg.gov/public-web/sessions/2027GS/fiscal-notes/HB0088.fn.html",
+      "verified": true
+    }
+  ],
+  "2027/HB0089": [
+    {
+      "metadataSHA": "5f9f804720f75ee95d26645a74dd64e532957210049aaf2ec5c9a461c65bd70c",
+      "retrievedAt": "2026-12-25T23:39:50.330189+00:00",
+      "sha256": "06cd7ab535bc9e44ceff46598a312195635a75950e2619df55e9fc054b2dd9d3",
+      "url": "https://pf.utleg.gov/public-web/sessions/2027GS/fiscal-notes/HB0089.fn.html",
+      "verified": true
+    }
+  ],
+  "2027/HB0090": [
+    {
+      "metadataSHA": "32faa945fa171e6ac6e0539590170da155288799a07b0f4a19ccb4ce71ed18c2",
+      "retrievedAt": "2026-12-25T23:39:51.402814+00:00",
+      "sha256": "2eca09b98c5f871ccdfad57c6ed2ee6b8e3a339b95fbbc46b44e66e6a755abcf",
+      "url": "https://pf.utleg.gov/public-web/sessions/2027GS/fiscal-notes/HB0090.fn.html",
+      "verified": true
+    }
+  ],
+  "2027/HB0093": [
+    {
+      "metadataSHA": "d17707e8d57cc62585a2ce5be9298800f24566f007fba336cd11266a8d210d27",
+      "retrievedAt": "2026-12-25T23:39:52.464058+00:00",
+      "sha256": "91a0f8d435346a1fe92911f267b408cdbcd564d792a2191b05a8248740ea0dc5",
+      "url": "https://pf.utleg.gov/public-web/sessions/2027GS/fiscal-notes/HB0093.fn.html",
+      "verified": true
+    }
+  ],
+  "2027/HJR001": [
+    {
+      "metadataSHA": "9fa926f7af9a8b9b3519fb0e4d0abc1eaa93a4217bbd833ead24012a050a9d84",
+      "retrievedAt": "2026-12-25T23:39:55.555818+00:00",
+      "sha256": "b87924a4c5cdf4b8869e0edf57202ddf25608aaddadb54cd8c5fa09eafa9db64",
+      "url": "https://pf.utleg.gov/public-web/sessions/2027GS/fiscal-notes/HJR001.fn.html",
+      "verified": true
+    }
+  ],
+  "2027/SB0011": [
+    {
+      "metadataSHA": "5a83dd291620e71067afbd1a590631c945a3ae7bd81fcb97bc99591e66198192",
+      "retrievedAt": "2026-12-25T23:39:31.368368+00:00",
+      "sha256": "7d85251849dad3b368b275f857c9febebab86873824b1dc9fca633964c33b21c",
+      "url": "https://pf.utleg.gov/public-web/sessions/2027GS/fiscal-notes/SB0011.fn.html",
+      "verified": true
+    }
+  ],
+  "2027/SB0012": [
+    {
+      "metadataSHA": "120ab4f981ce6fd45bc10690d1c67dabd0d135918fceec51cf4423a2a3f6d232",
+      "retrievedAt": "2026-12-25T23:39:32.425095+00:00",
+      "sha256": "4c23f83bd6a6c5e899b67b302fdcb77ed6a735c40dd6b4b6015ad43231fad6ad",
+      "url": "https://pf.utleg.gov/public-web/sessions/2027GS/fiscal-notes/SB0012.fn.html",
+      "verified": true
+    }
+  ],
+  "2027/SB0014": [
+    {
+      "metadataSHA": "83a1d19dcbbc5d350e4044165c19b1ce7e7e69543b31094cd1a9c7fcd8ffddf5",
+      "retrievedAt": "2026-12-25T23:39:33.481849+00:00",
+      "sha256": "eeea4368eaea78cd200256c8f70a5b23a601e6315c74d1f54ea29883ef2f3cca",
+      "url": "https://pf.utleg.gov/public-web/sessions/2027GS/fiscal-notes/SB0014.fn.html",
+      "verified": true
+    }
+  ],
+  "2027/SB0015": [
+    {
+      "metadataSHA": "ef0cfaded28ab4c36ce9d5e230baad3457cc12247941697436131a04f2acf177",
+      "retrievedAt": "2026-12-25T23:39:34.573963+00:00",
+      "sha256": "de0203328a33b995acc57cbadc08ddf2e943a46ad696ae0f74e6a95d8354258c",
+      "url": "https://pf.utleg.gov/public-web/sessions/2027GS/fiscal-notes/SB0015.fn.html",
+      "verified": true
+    }
+  ],
+  "2027/SB0041": [
+    {
+      "metadataSHA": "88489914292cfbe9f1f44230c3f725d32bd190acb026a3f7809b20cdfeabedb9",
+      "retrievedAt": "2026-12-25T23:39:56.625241+00:00",
+      "sha256": "111a21f8968e5f1d7e73f6b9e6c6f74072c2ae7fd396a8fe9a7b8808d94f458d",
+      "url": "https://pf.utleg.gov/public-web/sessions/2027GS/fiscal-notes/SB0041.fn.html",
+      "verified": true
+    }
+  ],
+  "2027/SB0042": [
+    {
+      "metadataSHA": "5130de38c160e2030138be016cb95590bbcdc25d500f3811335b81f76bec7336",
+      "retrievedAt": "2026-12-25T23:39:57.676163+00:00",
+      "sha256": "92ab4b23518c49d109ec807ff44b7f1d613ba09663a87ec7978d21482994ebcc",
+      "url": "https://pf.utleg.gov/public-web/sessions/2027GS/fiscal-notes/SB0042.fn.html",
+      "verified": true
+    }
+  ],
+  "2027/SB0043": [
+    {
+      "metadataSHA": "757acb13b4ab6c9311f5a3b6098a5a960d2adc382e2a23e77cc9ea17add24f9d",
+      "retrievedAt": "2026-12-25T23:39:58.723465+00:00",
+      "sha256": "5fae8656237faf1923f4f662d1fa259ddc4d23168b4e52960e8174e5f316b2f9",
+      "url": "https://pf.utleg.gov/public-web/sessions/2027GS/fiscal-notes/SB0043.fn.html",
+      "verified": true
+    }
+  ],
+  "2027/SB0047": [
+    {
+      "metadataSHA": "baaf7e673c2111ebce5a28b8a336e5455c70b94da4aaccced7b00ef2e2ddf4fa",
+      "retrievedAt": "2026-12-25T23:39:59.785072+00:00",
+      "sha256": "dbc781211e79cb9533a5451c2a8d3cb6fdf23d324e439ea745f527616def4b12",
+      "url": "https://pf.utleg.gov/public-web/sessions/2027GS/fiscal-notes/SB0047.fn.html",
+      "verified": true
+    }
+  ],
+  "2027/SB0055": [
+    {
+      "metadataSHA": "d808c3202d0a04193699a9cfc0a9de663c212f498c3f5a58f3f51a724b7b2138",
+      "retrievedAt": "2026-12-25T23:40:00.857709+00:00",
+      "sha256": "8277537756895098d2fea9bb43536bdf2bf198ea842c8a66b7679fc1a6a3a877",
+      "url": "https://pf.utleg.gov/public-web/sessions/2027GS/fiscal-notes/SB0055.fn.html",
+      "verified": true
+    }
+  ],
+  "2027/SCR001": [
+    {
+      "metadataSHA": "d0ee1880b65d06ef2c3127ddce65c1c3a7494034f1b26a10c6c6d113b841c3d6",
+      "retrievedAt": "2026-12-25T23:40:01.913089+00:00",
+      "sha256": "d6e2079e24d2f2fd4b98fb93cd5b2bdfa0b45c8b33b35152e3e0c1f54e5d5385",
+      "url": "https://pf.utleg.gov/public-web/sessions/2027GS/fiscal-notes/SCR001.fn.html",
+      "verified": true
+    }
+  ]
+}

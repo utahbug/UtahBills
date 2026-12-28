@@ -1,5 +1,5 @@
 import {copyResults} from './fixtures/copy-results.mjs';
-import {showSavedActivity} from './fixtures/activity-navigation.mjs';
+import {observedRequestRow} from './fixtures/request-activity.mjs';
 import {chromium} from 'playwright';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
@@ -28,8 +28,8 @@ try{for(const width of [320,1280]){
   await page.getByRole('button',{name:'Source details',exact:true}).click();assert.ok((await page.getByRole('dialog',{name:'Source details'}).textContent()).includes(record.history[0].source.sha256));await page.keyboard.press('Escape');
   await page.goto(base+'#requests');await page.locator('#search').waitFor();
  }
- await page.goto(base+'#activity');await showSavedActivity(page);await page.locator('#activity-category').selectOption('requests');
- for(const record of data.sourceObservedRequests2027){const row=page.locator('.activity-row').filter({has:page.locator(`a[href="#request/${record.trackingID}"]`)});await row.waitFor();assert.match(await row.innerText(),/Official status not confirmed/);assert.match(await row.innerText(),/Retrieval observation date/)}
+ await page.goto(base+'#activity');
+ for(const record of data.sourceObservedRequests2027){const row=await observedRequestRow(page,events.filter(e=>e.category==='requests'&&e.date),record.trackingID);assert.match(await row.innerText(),/Official status not confirmed/);assert.match(await row.innerText(),/Retrieval observation date/)}
  for(const mode of ['normal','text','zoom']){if(mode==='text')await page.evaluate(()=>document.documentElement.style.fontSize='200%');if(mode==='zoom')await page.evaluate(()=>{document.documentElement.style.fontSize='';document.documentElement.style.zoom='2'});assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);await page.evaluate(axe);assert.deepEqual((await page.evaluate(()=>axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa','wcag22aa']}}))).violations.map(v=>v.id),[])}
  if(width===320){
   const pending=structuredClone(data);pending.sourceObservedRequests2027[0].pendingCatalogReconciliation=true;

@@ -16,7 +16,7 @@ assert.match(highlightedProvisions('<ltbullet><script>alert(1)</script>'),/&lt;s
 const browser=await chromium.launch(process.env.CI?{headless:true}:{channel:'msedge',headless:true}),page=await browser.newPage({reducedMotion:'reduce'}),errors=[];page.on('pageerror',e=>errors.push(e.message));await mkdir('test-results/phase5d',{recursive:true});
 try {
  for(const b of bills){
-  await page.goto(base+'?phase5d='+b.billNumber+'#bill/'+b.billNumber);await openEnhancedSections(page);await page.locator('#law-text').waitFor();await openEnhancedSections(page);await page.locator('.votes-section small').waitFor();
+  await page.goto(base+'?phase5d='+b.billNumber+'#bill/'+b.billNumber);await openEnhancedSections(page);await page.locator('#law-text').waitFor();await openEnhancedSections(page);await page.locator('#detailed-votes .detail-info>summary').waitFor();
   assert.equal(await page.locator('.pinned-summary').textContent(),b.summary);assert.equal(await page.locator('.pinned-extra').textContent(),b.extra);
   assert.equal(await page.locator('#law-version').inputValue(),b.summaryVersion);
   assert.equal(await page.locator('[data-law="diff"]').getAttribute('aria-pressed'),'true');

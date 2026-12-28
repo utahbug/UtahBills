@@ -10,6 +10,12 @@ const browser=await chromium.launch(process.env.CI?{headless:true}:{channel:'mse
 page.setDefaultTimeout(15000);page.on('pageerror',e=>errors.push(e.message));const axe=await readFile('node_modules/axe-core/axe.min.js','utf8');
 const ready=()=>page.waitForFunction(()=>document.querySelector('#activity-count')&&!document.querySelector('#activity-count').textContent.includes('Loading'));
 await mkdir('test-results/phase4g',{recursive:true});
+// Check the original title exactly, then model normal HTML whitespace only for rendered text.
+async function assertRequestTitle(link, sourceTitle){
+ assert.equal(await link.textContent(),sourceTitle,'Request title must retain the exact source text');
+ const visible=sourceTitle.replace(/[ \t\n\r]+/g,' ').replace(/^ | $/g,'');
+ assert.equal(await link.innerText(),visible,'Visible request title must match the source wording');
+}
 try{
  // Install before CSV schedules object-URL cleanup; do not replace live timers mid-test.
  await page.clock.setFixedTime(new Date('2027-01-03T18:00:00Z'));
@@ -29,7 +35,7 @@ try{
  for(let i=0;i<Math.min(25,saved.length);i++){
   const event=saved[i],row=page.locator('.activity-row').nth(i);
   if(event.category==='requests'){
-   assert.equal(await row.locator('h2 a').innerText(),event.title);
+   await assertRequestTitle(row.locator('h2 a'),event.title);
    assert.equal(await row.locator('.activity-tracking').innerText(),event.trackingID);
    assert.match(await row.locator('.activity-metadata').innerText(),new RegExp('Bill number: '+(event.introducedBill||'Not assigned')));
    assert.equal(await row.getByRole('link',{name:'Official record',exact:true}).getAttribute('href'),event.url);
@@ -40,11 +46,17 @@ try{
  await page.goto(base+'#activity');await showSavedActivity(page);await ready();
  // Isolated browser fixtures are never written to production data.
  const events=Array.from({length:130},(_,i)=>({id:'fixture-'+i,session:'2027',bill:i===128?'HJR0001':'TEST '+i,trackingID:i<100||i===128?'FIXTUREID'+i:undefined,introducedBill:i===0?'HJR0001':null,title:'Fixture activity',category:i<100?'requests':i<128?'documents':i===128?'introduced':'actions',kind:i<100?'Request title change observed':i<128?'Substitute document':i===128?'Introduced legislation first observed':'Recorded legislative action',text:'Fixture previous → revised '+i,body:'',date:i<100?'2027-01-03':i<128?'2026-12-30':i===128?'2026-12-29':null,dateLabel:'Retrieval observation date; official change/publication date unknown',retrievedAt:'2027-01-03T18:00:00Z',history:'#request/DXYQRODBBU',url:'https://le.utah.gov/Session/2027/bills/static/HB0001.html'}));
+ events[0].title='Wildfire Economic Impact Mitigation Funding ';
+ events[1].title='  Fixture  activity: Phase II  ';
  const fixture={sessions:{'2027':{count:130,undated:1,checkedAt:'2027-01-03T18:00:00Z',pages:[{file:'fixture-0.json',first:'2027-01-03',last:'2027-01-03'},{file:'fixture-1.json',first:'2026-12-30',last:'2026-12-29'}]}},requestCoverage:index.requestCoverage};
  for (const [i,p] of fixture.sessions['2027'].pages.entries()){const rows=i===0?events.slice(0,100):events.slice(100);p.count=rows.length;p.groups=Object.values(rows.reduce((a,e)=>{const k=e.date+'|'+e.category;a[k]??={date:e.date,category:e.category,count:0};a[k].count++;return a},{}))}
  await page.route('**/data/activity/index.json',r=>r.fulfill({json:fixture}));await page.route('**/data/activity/fixture-*.json',r=>r.fulfill({json:r.request().url().includes('fixture-0')?events.slice(0,100):events.slice(100)}));
  await page.reload();await showSavedActivity(page);await ready();
- assert.equal(await page.locator('.activity-row h2 a').first().innerText(),'Fixture activity');
+ const headings=page.locator('.activity-row h2 a');
+ await assertRequestTitle(headings.first(),events[0].title);
+ await assertRequestTitle(headings.nth(1),events[1].title);
+ assert.equal(await headings.nth(1).innerText(),'Fixture activity: Phase II');
+ await assert.rejects(assertRequestTitle(headings.nth(1),'  Fixture  activity: Phase I  '),{code:'ERR_ASSERTION'});
  const assigned=page.locator('.activity-row').first().locator('.activity-metadata a[href="#bill/2027/HJR0001"]');assert.equal(await assigned.innerText(),'HJR0001');
  assert.match(await page.locator('.activity-row').nth(1).locator('.activity-metadata').innerText(),/Bill number: Not assigned/);
  await page.locator('#activity-category').selectOption('documents');await ready();assert.equal(await page.locator('.activity-row').count(),25);assert.match(await page.locator('#activity-count').innerText(),/28 recorded events/);

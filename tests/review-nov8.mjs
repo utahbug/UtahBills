@@ -11,7 +11,9 @@ for(const engine of [chromium,webkit]){const b=await engine.launch();try{
  const compact=await p.locator('html').evaluate(e=>e.classList.contains('phone-navigation'));
  assert.equal(await p.locator('html').evaluate(e=>getComputedStyle(e).backgroundColor),theme==='dark'?'rgb(24, 33, 43)':'rgb(237, 245, 252)');
  const masthead=await p.locator('header').evaluate(e=>[getComputedStyle(e).backgroundImage,getComputedStyle(e).backgroundColor]);
- assert.deepEqual(masthead,['none','rgb(37, 79, 120)']);
+ const gradient='linear-gradient(90deg, rgb(49, 93, 136) 0%, rgb(80, 88, 121) 50%, rgb(133, 76, 93) 100%)';
+ assert.deepEqual(masthead,[gradient,'rgb(37, 79, 120)']);
+ if(compact)assert.equal(await p.locator('header nav').evaluate(e=>getComputedStyle(e).backgroundImage),gradient);
  if(compact&&route==='calendar'){
   const current=p.locator('header nav a[aria-current]');
   await p.keyboard.press('Tab');

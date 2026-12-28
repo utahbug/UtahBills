@@ -52,7 +52,7 @@ try {
    if(count>25){await page.locator('#next-page').click();assert.match(await page.locator('.pagination').innerText(),/Page 2/);await page.locator('#previous-page').click();}
    await page.locator('#search').fill('HB0001');assert.equal(await page.locator('.bill-row').count(),1);
    await page.locator('.bill-row h2 a').click();await page.getByRole('heading',{name:'Official general description',exact:true}).waitFor();
-   await page.locator('.votes-section').getByText(/No verified final-passage/).waitFor();
+   await page.locator('#detailed-votes>summary').click();await page.locator('.votes-section').getByText(/No verified final-passage/).waitFor();
    await page.locator('main>.back').click();assert.equal(await page.locator('#session').inputValue(),'2027');assert.equal(await page.locator('#search').inputValue(),'HB0001');
    await page.goto(base+'#request/ZZZZZZZZAA');await page.locator('.request-source-trigger').waitFor();
    assert.match(await page.locator('.note').innerText(),/Introduced as HB0001/);

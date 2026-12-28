@@ -1,0 +1,154 @@
+<!DOCTYPE HTML><html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><META HTTP-EQUIV="EXPIRES" CONTENT="0"><META HTTP-EQUIV="CACHE-CONTROL" CONTENT="NO-CACHE"><META HTTP-EQUIV="Pragma" CONTENT="no-cache"><meta name="description" content="Fiscal Note"><title>Fiscal Note for Domestic Violence Prevention Public Awareness</title><style>
+                    .content {
+                    margin: 2%;
+                    }
+
+                    .subHeadline {
+                    margin-top:5px;
+                    margin-bottom:5px;
+                    }
+
+                    .sectionHeader {
+                    font-family: serif;
+                    font-style:italic;
+                    font-weight:bold;
+                    font-size: 1.1em;
+                    }
+
+                    .code {
+                    float: right;
+                    font-size: small;
+                    margin-top: -35px;
+                    }
+
+                    .borderTable {
+                    border: 1px solid black;
+                    margin-bottom: 1%;
+                    table-layout: auto;
+                    width: 100%;
+                    font-size: 1em;
+                    }
+
+                    .noBorderTable {
+                    margin-bottom: 1%;
+                    table-layout: auto;
+                    width: 100%;
+                    font-size: 1em;
+                    }
+
+                    td.col1{
+                    width: 40%;
+                    }
+
+                    td.col2 {
+                    width: 20%;
+                    }
+
+                    tr:nth-child(even) {
+                    background: #dbdbdb;
+                    }
+
+                    tr:nth-child(odd) {
+                    background: #FFF;
+                    }
+
+                    .currencyTotal {
+                    border-bottom:2px solid #000000;
+                    border-top:2px solid #000000;
+                    text-align: right;
+                    width: 20%;
+                    }
+
+                    .wrapper {
+                    border: 1px solid black;
+                    margin-bottom: 1%;
+                    padding: 2px;
+                    }
+
+                    .tableTotal {
+                    font-weight:bold;
+                    width: 40%;
+                    }
+
+                    .GenEdFunds {
+                    margin-bottom:3%;
+                    }
+
+                    .content > header {
+                    -webkit-box-shadow: none;
+                    box-shadow: none;
+                    position: static;
+                    z-index: auto;
+                    top: auto;
+                    }
+
+                    .content > footer {
+                    background-color: transparent;
+                    margin-top: 0;
+                    }
+                </style></head><body><div class="content"><header role="banner"><div class="header" style="margin-bottom: 2%;"><table style="margin-left:auto; margin-right:auto;"><tr style="background-color: white;"><td style="width: auto; text-align: right;"><img src="/images/lfa_house2.jpeg" alt="Representatives Seal" height="102" width="111"></td><td style="padding-left: 15px; padding-right: 15px;"><h2 style="margin-bottom:1%;">
+                            Fiscal Note
+                        </h2><p class="subHeadline">H.B. 89</p><p>2027 General Session</p><p class="subHeadline">Domestic Violence Prevention Public Awareness</p><p class="subHeadline">by&nbsp;Elison, Joseph</p></td><td style="width: auto; align: center;"><img src="/images/lfa_senateheavyborder2.jpeg" height="102" width="111" alt="Senate Seal"></td></tr></table></div></header><main role="main"><div class="GenEdFunds"><h3 class="sectionHeader">General, Income Tax, and Uniform School Funds</h3><span class="code">JR4-4-101</span><table class="borderTable" style="border: 3px solid black"><tr><td></td><th style="text-align:right;">Ongoing</th><th style="text-align:right;">One-time</th><th style="text-align:right;">Total</th></tr><tr><td class="col1" style="text-align:left;"><span class="tableTotal">Net&nbsp;GF/ITF/USF</span>
+                        (rev.-exp.)
+                    </td><td class="col2" style="text-align:right; background:#bdd6ee;"> 
+                $(150,000)</td><td class="col3" style="text-align:right; background:#bdd6ee;"> 
+                $(300,000)</td><td class="col4" style="text-align:right; background:#bdd6ee;"> 
+                $(450,000)</td></tr></table></div><hr><hr><div class="StateGov"><h3 class="sectionHeader">State&nbsp;Government</h3><span class="code">UCA&nbsp;36-12-13(2)(c)</span><div class="wrapper"><table class="noBorderTable"><tr><th class="col1" style="font-weight: bold;">Revenues</th><th class="col2" style="text-align:right;"><span style="font-style: italic;">
+            FY2027</span></th><th class="col3" style="text-align:right;"><span style="font-style: italic;">
+            FY2028</span></th><th class="col4" style="text-align:right;"><span style="font-style: italic;">
+            FY2029</span></th></tr><tr><td class="col1" style="font-weight: bold;">Revenues</td><td class="col2" style="text-align:right;"><span style="font-style: italic;">
+            FY2027</span></td><td class="col3" style="text-align:right;"><span style="font-style: italic;">
+            FY2028</span></td><td class="col4" style="text-align:right;"><span style="font-style: italic;">
+            FY2029</span></td></tr><tr><td class="col1" style="text-align:left;" background-color="#dbdbdb">Total Revenues</td><td class="col2" style="text-align:right;" background-color="#dbdbdb"> 
+                $0</td><td class="col3" style="text-align:right;" background-color="#dbdbdb"> 
+                $0</td><td class="col4" style="text-align:right;" background-color="#dbdbdb"> 
+                $0</td></tr></table><hr><p style="margin:2px; font-size:1em;">
+                    Enactment of this legislation likely will not materially impact state revenue.
+                </p><hr><table class="noBorderTable"><tr><th class="col1" style="font-weight: bold;">Expenditures</th><th class="col2" style="text-align:right;"><span style="font-style: italic;">
+            FY2027</span></th><th class="col3" style="text-align:right;"><span style="font-style: italic;">
+            FY2028</span></th><th class="col4" style="text-align:right;"><span style="font-style: italic;">
+            FY2029</span></th></tr><tr><td class="col1" style="font-weight: bold;">Expenditures</td><td class="col2" style="text-align:right;"><span style="font-style: italic;">
+            FY2027</span></td><td class="col3" style="text-align:right;"><span style="font-style: italic;">
+            FY2028</span></td><td class="col4" style="text-align:right;"><span style="font-style: italic;">
+            FY2029</span></td></tr><tr><td class="col1" style="text-align:left;">General Fund</td><td class="col2" style="text-align:right;"> 
+                $0</td><td class="col3" style="text-align:right;"> 
+                $150,000</td><td class="col4" style="text-align:right;"> 
+                $150,000</td></tr><tr><td class="col1" style="text-align:left;">General Fund, One-time</td><td class="col2" style="text-align:right;"> 
+                $300,000</td><td class="col3" style="text-align:right;"> 
+                $0</td><td class="col4" style="text-align:right;"> 
+                $0</td></tr><tr><td class="col1" style="text-align:left;" background-color="#dbdbdb">Total Expenditures</td><td class="col2" style="text-align:right;" background-color="#dbdbdb"> 
+                $300,000</td><td class="col3" style="text-align:right;" background-color="#dbdbdb"> 
+                $150,000</td><td class="col4" style="text-align:right;" background-color="#dbdbdb"> 
+                $150,000</td></tr></table><hr><p style="margin:2px; font-size:1em;"><span style="white-space: pre-line;">Enactment of this legislation could cost the Department of Public Safety $150,000 ongoing beginning in FY 2028 and $300,000 one-time from the General Fund in FY 2027 to develop and provide a Domestic Violence Prevention Campaign.</span></p><hr><table class="noBorderTable"><tr><td style="font-weight: bold;"></td><td style="text-align:right;"><span style="font-style: italic;">
+            FY2027</span></td><td style="text-align:right;"><span style="font-style: italic;">
+            FY2028</span></td><td style="text-align:right;"><span style="font-style: italic;">
+            FY2029</span></td></tr><tr><td class="tableTotal" style="text-align:left;">
+                    Net&nbsp;All&nbsp;Funds&nbsp;(rev-exp)
+                </td><td style="text-align:right;"> 
+                $(300,000)</td><td style="text-align:right;"> 
+                $(150,000)</td><td style="text-align:right;"> 
+                $(150,000)</td></tr></table></div></div><div class="localGov"><h3 class="sectionHeader">Local&nbsp;Government</h3><span class="code">UCA&nbsp;36-12-13(2)(c)</span><div class="wrapper"><p style="margin:2px; font-size:1em;">
+                            Enactment of this legislation likely will not result in direct, measurable costs for local
+                            governments.
+                        </p></div></div><div class="localGov"><h3 class="sectionHeader">Individuals&nbsp;&amp;&nbsp;Businesses</h3><span class="code">UCA&nbsp;36-12-13(2)(c)</span><div class="wrapper"><p style="margin:2px; font-size:1em;">
+                            Enactment of this legislation likely will not result in direct expenditures from tax or fee
+                            changes for Utah residents and businesses.
+                        </p></div></div><div class="regBurden"><h3 class="sectionHeader">Regulatory&nbsp;Impact</h3><span class="code">UCA&nbsp;36-12-13(2)(d)</span><div class="wrapper"><p style="margin:2px; font-size:1em;">
+                            Enactment of this legislation likely will not change the regulatory burden for Utah
+                            residents or
+                            businesses.
+                        </p></div></div><div class="performanceEvaluation"><h3 class="sectionHeader">Performance&nbsp;Evaluation</h3><span class="code">JR1-4-601</span><div class="wrapper"><p style="margin:2px; font-size:1em;">
+                            This bill creates a new program or significantly expands an existing program.
+                            <br>
+                            For a list of questions lawmakers might ask to improve accountability for the proposed
+                            program, please see:
+                            <a href="https://budget.utah.gov/newprogram">
+                                https://budget.utah.gov/newprogram
+                            </a></p></div></div></main><footer role="contentinfo"><div class="footer" style="margin-bottom:1%"><span class="sectionHeader" style="font-size:.9em">Notes&nbsp;on&nbsp;Notes</span><p style="margin:2px; font-size:small;">Fiscal notes estimate the direct costs or revenues of enacting a
+                bill. The Legislature uses them to balance the budget.
+                They do not measure a bill's benefits or non-fiscal impacts like opportunity costs, wait times, or
+                inconvenience.
+                A fiscal note is not an appropriation. The Legislature decides appropriations separately.
+            </p><p style="font-size:0.875em; margin-top:3%;">2026/12/10 16:31,
+                Lead Analyst&nbsp;Joseph Fitzgerald,
+                Attorney:&nbsp;Larson, S.</p></div></footer></div></body></html>

@@ -1,0 +1,148 @@
+[
+  {
+    "bill": "HB0031",
+    "session": "2027GS",
+    "trackingID": "AWVPHIRLEC",
+    "version": "HB0031",
+    "group": "f850c3450202d4dccb1d",
+    "sha256": "c472819e7a743406e6a2af49d4790158fb189e01967196bbd9bdf7719565f817",
+    "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0031.xml",
+    "sourceSection": "§ 81-2-302(4)–(5), lines 46 and 53–56",
+    "paragraphs": [
+      "Couples would have 60 days instead of 32 to use a Utah marriage license. The count starts the day after the clerk issues it. An unused license would still expire."
+    ],
+    "comparison": [
+      "32 days",
+      "60 days"
+    ],
+    "check": "within 60 days",
+    "side": "after",
+    "technical": "The bill also replaces a pronoun in the marriage declaration provision. That wording edit is separate from the deadline change."
+  },
+  {
+    "bill": "HB0024",
+    "session": "2027GS",
+    "trackingID": "RQTBAXTKDP",
+    "version": "HB0024",
+    "group": "fd3aac8314c42e27c4b8",
+    "sha256": "acd905b70bc997c7ad79b1bfe83f755c457c3f095fe8fe159cc08473817fdc8a",
+    "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0024.xml",
+    "sourceSection": "§ 63I-1-263(17), lines 51–52 and section 2",
+    "paragraphs": [
+      "The state’s Resource Development Coordinating Committee would remain authorized for ten more years. The bill moves the scheduled repeal of the provisions establishing the committee from July 1, 2027 to July 1, 2037."
+    ],
+    "comparison": [
+      "July 1, 2027",
+      "July 1, 2037"
+    ],
+    "check": "July 1, 2037",
+    "side": "after"
+  },
+  {
+    "bill": "HB0042",
+    "session": "2027GS",
+    "trackingID": "FBOVWXNYJC",
+    "version": "HB0042",
+    "group": "f60168f49316dd7a9b64",
+    "sha256": "e3eb6e46b4021b3e299df30d226081773df2fb862f9b1f15a4a1f85caec4e0f2",
+    "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0042.xml",
+    "sourceSection": "§ 63O-2-301(1)(l) and (2), section 2",
+    "paragraphs": [
+      "The State Capitol Preservation Board would have to put up and maintain a permanent display of the official flags of the eight tribes listed in the bill in the Capitol’s Hall of Governors. The board would consult Utah’s Division of Indian Affairs about each flag and how to display it.",
+      "The bill also makes technical and conforming edits."
+    ],
+    "comparison": null,
+    "check": "Hall of Governors",
+    "side": "after"
+  },
+  {
+    "bill": "HB0053",
+    "session": "2027GS",
+    "trackingID": "XUGPQNLXYD",
+    "version": "HB0053",
+    "group": "b4e418994eb8af8eafa2",
+    "sha256": "45e85c2af5c112f5b14612f2a488e0cd54fc0536e6e6a77d7b058b7b0e3fe38b",
+    "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0053.xml",
+    "sourceSection": "§ 26B-5-326(7) and sections 2–3",
+    "paragraphs": [
+      "Utah’s Department of Health and Human Services would have to complete a project plan for additional adult beds at the Utah State Hospital, including its forensic mental health facility.",
+      "The bill proposes $450,000 in one-time General Fund money for fiscal year 2028 for the planning work. That amount is not a construction budget."
+    ],
+    "comparison": null,
+    "check": "additional adult beds",
+    "side": "after"
+  },
+  {
+    "bill": "HB0020",
+    "session": "2027GS",
+    "trackingID": "WJBCAUWMWD",
+    "version": "HB0020",
+    "group": "1515fa59c81fd10dbbc2",
+    "sha256": "11fcb51abc8d28ae629a675e376513bcb8c658ca873ec2bf977edcc754234628",
+    "url": "https://le.utah.gov/Session/2027/bills/introduced/HB0020.xml",
+    "sourceSection": "Sections 1–5, especially lines 91–96, 140–160",
+    "paragraphs": [
+      "Motorcyclists could filter past stopped traffic on qualifying roads with posted limits up to 55 mph, up from 45 mph. The rider’s own limit while filtering would stay at 15 mph. Other conditions still apply.",
+      "The bill would remove the July 2027 sunset, allow steady amber side lights under specified conditions and let courts order rider education for certain motorcycle traffic convictions. The rider would pay unless the court orders otherwise. The bill also makes technical edits."
+    ],
+    "comparison": [
+      "45 mph road limit",
+      "55 mph road limit"
+    ],
+    "check": "55 miles per hour",
+    "side": "after"
+  },
+  {
+    "bill": "SB0011",
+    "session": "2027GS",
+    "trackingID": "SOBLKBPKJP",
+    "version": "SB0011",
+    "group": "9be65678edca7e86230c",
+    "sha256": "3ccea49d747572b49137af37cbbd1fee3805b4f3b23774320649d4bd7c4c4a75",
+    "url": "https://le.utah.gov/Session/2027/bills/introduced/SB0011.xml",
+    "sourceSection": "§ 63I-1-279, line 31 and section 2",
+    "paragraphs": [
+      "The provisions establishing Utah’s Nuclear Energy Consortium are scheduled for repeal on July 1, 2027. The bill would remove that deadline without setting another one, so the provisions would continue beyond that date unless changed separately."
+    ],
+    "comparison": [
+      "Repeal July 1, 2027",
+      "No scheduled repeal"
+    ],
+    "check": "Nuclear Energy Consortium",
+    "side": "before"
+  },
+  {
+    "bill": "HCR001",
+    "session": "2027GS",
+    "trackingID": "JNAUIKTYPJ",
+    "version": "HCR001",
+    "group": "c2a7501a142696381df4",
+    "sha256": "3be1396d253b1cf2f72b0362b29cdeba7a2447896a0c175b6636f6cbabaabec1",
+    "url": "https://le.utah.gov/Session/2027/bills/introduced/HCR001.xml",
+    "sourceSection": "Resolving clauses on page 2",
+    "paragraphs": [
+      "With the governor’s concurrence, legislators would authorize two sets of recommendations from the Utah Sentencing Commission. One guides adult sentencing and supervision length. The other guides decisions in juvenile cases.",
+      "The resolution identifies the October 14 and October 28, 2026 submissions. The guidelines would take effect May 5, 2027."
+    ],
+    "comparison": null,
+    "check": "October 14, 2026",
+    "side": "after"
+  },
+  {
+    "bill": "HJR005",
+    "session": "2027GS",
+    "trackingID": "LEKMVWIULJ",
+    "version": "HJR005",
+    "group": "bfd7ae7d8f3bee13ada5",
+    "sha256": "492aafcbed2304628a210cec3c65d6ffb73e66d559a72adec5d2c5c2a070c7d3",
+    "url": "https://le.utah.gov/Session/2027/bills/introduced/HJR005.xml",
+    "sourceSection": "Sections 1–8, especially lines 144–158",
+    "paragraphs": [
+      "Utah voters would decide at the next regular general election whether to create an elected secretary of state. The new office would oversee elections and have other duties set out in the proposed constitutional amendment.",
+      "The resolution directs the lieutenant governor to submit the amendment to voters. It would take effect January 1, 2029 only if a majority voting on the amendment approves it."
+    ],
+    "comparison": null,
+    "check": "all elections",
+    "side": "after"
+  }
+]
