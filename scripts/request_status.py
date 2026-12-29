@@ -40,9 +40,13 @@ def parse_statuses(body,session='2027GS'):
  assert parser.tables and parser.rows,'No official status rows; reject empty/failed listing'
  return parser.rows
 
+class RequestTitleConflict(AssertionError):
+ pass
+
 def validate_statuses(body,requests):
  rows=parse_statuses(body)
  for request in requests:
   row=rows.get(request['trackingID']);assert row,'Official status listing missing request '+request['trackingID']
-  assert normalized(row['shortTitle'])==normalized(request['shortTitle']),'Request/status title mismatch for '+request['trackingID']
+  if normalized(row['shortTitle'])!=normalized(request['shortTitle']):
+   raise RequestTitleConflict('Request/status title mismatch for '+request['trackingID'])
  return rows

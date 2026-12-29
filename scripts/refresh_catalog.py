@@ -99,7 +99,19 @@ def refresh():
 def run():
     report={'attemptedAt':now(),'status':'failed'}
     try:
-        report.update(refresh());report['status']=report['reconciliation']['status']
+        from request_status import RequestTitleConflict
+        try:
+            result=refresh()
+        except RequestTitleConflict as conflict:
+            # The official feeds can roll over separately. Preserve the first acquisition
+            # and require the entire second catalog to pass the same publication checks.
+            attempt=REPORT.with_name('catalog-sources.json')
+            evidence=REPORT.parent/'catalog-attempt-raw'/'first-title-conflict.json'
+            evidence.write_bytes(attempt.read_bytes())
+            report['firstTitleConflict']=str(conflict)
+            print('::warning::'+str(conflict)+'; rechecking complete official feeds once',flush=True)
+            result=refresh()
+        report.update(result);report['status']=report['reconciliation']['status']
         if report['status']=='partial':print('::warning::Partial request reconciliation; independently verified records published, withheld identities remain unresolved. See catalog-refresh.json.',flush=True)
     except Exception as error:
         report['error']=str(error);raise
