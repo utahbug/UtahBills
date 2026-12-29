@@ -1,3 +1,5 @@
+// A bare visit has no selected route. Keep saved history entries and explicit links.
+if(!location.hash && !location.search && !history.state?.billListing)history.replaceState(history.state,'','#activity');
 import {installParty} from './review-party.js';
 installParty();
 import {installReviewContent} from './review-content.js';

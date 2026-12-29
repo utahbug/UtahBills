@@ -1,5 +1,5 @@
 // News is optional, external reporting. No title/sponsor matching creates associations.
-export const outlets = Object.freeze({dispatch:{name:'Utah News Dispatch',host:'utahnewsdispatch.com'},ksl:{name:'KSL',host:'www.ksl.com'},deseret:{name:'Deseret News',host:'www.deseret.com'},tribune:{name:'The Salt Lake Tribune',host:'www.sltrib.com'},fox13:{name:'FOX 13 Utah',host:'www.fox13now.com'},kuer:{name:'KUER',host:'www.kuer.org'}});
+export const outlets = Object.freeze({policy:{name:'Utah Policy',host:'utahpolicy.com'},dispatch:{name:'Utah News Dispatch',host:'utahnewsdispatch.com'},ksl:{name:'KSL',host:'www.ksl.com'},deseret:{name:'Deseret News',host:'www.deseret.com'},tribune:{name:'The Salt Lake Tribune',host:'www.sltrib.com'},fox13:{name:'FOX 13 Utah',host:'www.fox13now.com'},kuer:{name:'KUER',host:'www.kuer.org'}});
 export function articleURL(value,source){
  const url=new URL(value),outlet=outlets[source];
  if(!outlet||url.protocol!=='https:'||url.hostname!==outlet.host||url.port||url.username||url.password)throw Error('Unapproved article destination');

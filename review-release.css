@@ -142,3 +142,7 @@ main{padding-top:10px}
 :root main #review-key-dates {color: var(--accent)}
 :root #review-key-dates-dialog::backdrop, :root #review-news::backdrop {background: #0b223a99}
 :root[data-theme="light"] #review-settings .header-contact {--muted: #536573;--appearance-muted: #536573}
+
+/* Keep all five destinations reachable at phone widths and larger text settings. */
+:root.phone-navigation:not(.phone-navigation-wrap) header nav{grid-template-columns:repeat(5,minmax(0,1fr))}
+:root main .legislator-row h2,:root main .legislator-row h2 a,:root main:has(a.back[href="#legislators"]) h1{font-weight:500}

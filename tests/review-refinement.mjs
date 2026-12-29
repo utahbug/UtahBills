@@ -19,7 +19,7 @@ for(const engine of [chromium,webkit]){
     assert.equal(await p.locator('html').evaluate(e=>getComputedStyle(e).backgroundColor),expected,route+' '+viewport.width+' '+theme);
     assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1),false);
     const link=p.locator('header nav a[href="#activity"]');assert.equal((await link.innerText()).trim(),'Recent');
-    assert.equal(await link.locator('svg').count(),1);assert.equal(await p.locator('header nav a').count(),4);
+    assert.equal(await link.locator('svg').count(),1);assert.equal(await p.locator('header nav a').count(),5);
     await p.evaluate(axe);assert.deepEqual((await p.evaluate(()=>axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa','wcag22aa']}}))).violations.map(v=>({id:v.id,targets:v.nodes.map(n=>n.target)})),[]);
     if(viewport.width===390)await p.screenshot({path:`test-results/review-refinement/${engine.name()}-${route}-${theme}.png`});
    }
@@ -49,7 +49,7 @@ for(const engine of [chromium,webkit]){
   }
   const p=await browser.newPage({viewport:{width:390,height:844},hasTouch:true,isMobile:true});
   await p.addInitScript(()=>{Storage.prototype.setItem=function(){throw Error('blocked storage')}});
-  await p.goto(base+'review/');await p.locator('.bill-row').first().waitFor();await p.getByRole('button',{name:'Settings',exact:true}).click();await p.locator('#review-theme-toggle').click();assert.equal(await p.locator('html').getAttribute('data-theme'),'dark');assert.match(await p.locator('#review-theme-status').innerText(),/could not save/);await p.close();
+  await p.goto(base+'review/#bills');await p.locator('.bill-row').first().waitFor();await p.getByRole('button',{name:'Settings',exact:true}).click();await p.locator('#review-theme-toggle').click();assert.equal(await p.locator('html').getAttribute('data-theme'),'dark');assert.match(await p.locator('#review-theme-status').innerText(),/could not save/);await p.close();
  }finally{await browser.close()}
 }
 console.log('Review refinement: phone/desktop route-specific backgrounds, dark surface continuity, Recent destination/icon/history, aligned compact Settings, keyboard order/Escape/light dismissal, blocked storage, screenshots and axe passed in Chromium/WebKit.');
