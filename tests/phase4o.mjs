@@ -14,6 +14,7 @@ try {
  for(const width of [320,1280])for(const mode of ['normal','text','zoom']){
   const page=await browser.newPage({viewport:{width,height:900}});
   await page.goto(base+'#requests');await page.locator('.bill-row').first().waitFor();
+  assert.ok((await page.locator('#count-info').textContent()).includes(`${(saved.requestObservationCoverage||partial).withheld.length} awaiting status verification`));
   if(partial.status==='partial')assert.ok((await page.locator('#count-info').textContent()).includes(`${partial.officialTotal} source requests · ${partial.verifiedTotal} statuses verified`));
   for(const item of partial.withheld){await page.locator('#search').fill(item.trackingID);assert.equal(await page.locator('.bill-row').count(),1);assert.match(await page.locator('.bill-row').innerText(),/Official status not confirmed/)}
   await page.locator('#search').fill('');
