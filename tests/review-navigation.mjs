@@ -11,7 +11,7 @@ for(const [name,engine] of Object.entries({chromium,webkit})){
  await p.goto(base+'review/#requests');await p.locator('.bill-row').first().waitFor();
  const active=viewport.width<=700||viewport.height<=500;
  assert.equal(await p.locator('html').evaluate(e=>e.classList.contains('phone-navigation')),active);
- const nav=p.locator('header nav');assert.equal(await nav.locator('a').count(),4);
+ const nav=p.locator('header nav');assert.equal(await nav.locator('a').count(),5);
  if(active){
  assert.equal(await p.locator('header').evaluate(e=>getComputedStyle(e).position),top?'sticky':'static');
  for(const a of await nav.locator('a').all()){const box=await a.boundingBox();assert.ok(box.width>=44&&box.height>=44)}

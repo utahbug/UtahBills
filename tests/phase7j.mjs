@@ -6,7 +6,7 @@ for(const [engine,type]of Object.entries({chromium,webkit})){
  const p=await b.newPage({viewport:{width:390,height:844},hasTouch:true,isMobile:true});p.setDefaultTimeout(15000);const errors=[];p.on('pageerror',e=>errors.push(e.message));
  const visit=async route=>{await p.goto(base+env+'#'+route);await p.locator(route==='legislators'?'.legislator-row':route==='activity'?'#activity-results':'.bill-row').first().waitFor()};
  await p.addInitScript(()=>Object.defineProperty(navigator,'clipboard',{configurable:true,value:{write:async()=>{},writeText:async()=>{}}}));
- await visit('requests');assert.equal(await p.getByLabel('Record type',{exact:true}).inputValue(),'2027-requests');assert.equal(await p.locator('header').evaluate(e=>getComputedStyle(e).position),'static');assert.equal(await p.locator('header nav a').count(),4);
+ await visit('requests');assert.equal(await p.getByLabel('Record type',{exact:true}).inputValue(),'2027-requests');assert.equal(await p.locator('header').evaluate(e=>getComputedStyle(e).position),'static');assert.equal(await p.locator('header nav a').count(),env?5:4);
  assert.equal(await p.locator('.bill-row h2').first().evaluate(e=>getComputedStyle(e).fontWeight),env?'600':'700');
  assert.equal(await p.locator('#count').innerText(),total+' requests');assert.equal(await p.locator('#count').evaluate(e=>!!e.closest('.records-heading')),true);assert.equal(await p.locator('#count').count(),1);assert.doesNotMatch(await p.locator('#session option:checked').innerText(),/\(\d+\)/);
  await p.locator('#search').fill('At-Home Parent');assert.equal(await p.locator('#count').innerText(),'1 of '+total+' requests');await p.locator('#search').blur();
@@ -25,4 +25,3 @@ for(const [engine,type]of Object.entries({chromium,webkit})){
  await p.emulateMedia({colorScheme:'dark'});await p.waitForFunction(()=>document.documentElement.dataset.theme==='dark');assert.equal(await p.locator('html').getAttribute('data-theme'),'dark');assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1),false);assert.deepEqual(errors,[]);await p.close();
  }console.log(engine+': shared phone navigation, typography isolation, dynamic counts, selection/focus, sharing/bookmarks, six-width directory and enlarged text passed');}finally{await b.close()}
 }
-

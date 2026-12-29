@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "mode": "curated-prototype",
-  "reviewedOn": "2026-11-23",
+  "reviewedOn": "2026-12-29",
   "articles": [
     {
       "id": "dispatch-municipality-20261120",
@@ -34,6 +34,46 @@
       "author": "Carter Williams",
       "headline": "What are digital license plates? Utah to consider a bill that would allow them",
       "url": "https://www.ksl.com/article/51647172/what-are-digital-license-plates-utah-to-consider-a-bill-that-would-allow-them"
+    },
+    {
+      "id": "utah-changes",
+      "outlet": "fox13",
+      "publishedDate": "2026-12-27",
+      "author": "FOX 13 Utah",
+      "headline": "2027 effective dates and a proposed review of data centers",
+      "url": "https://www.fox13now.com/news/local-news/new-utah-laws-and-changes-coming-in-2027-what-you-need-to-know"
+    },
+    {
+      "id": "renters",
+      "outlet": "dispatch",
+      "publishedDate": "2026-12-18",
+      "author": "Annie Knox",
+      "headline": "Rental costs and access to lease terms",
+      "url": "https://utahnewsdispatch.com/2026/12/18/utah-bills-for-renters-costs-and-terms-of-leases/"
+    },
+    {
+      "id": "campus",
+      "outlet": "dispatch",
+      "publishedDate": "2026-12-14",
+      "author": "Alixel Cabrera",
+      "headline": "Nuclear campus and state oversight",
+      "url": "https://utahnewsdispatch.com/2026/12/14/utah-is-on-the-homestretch-to-host-nuclear-campus-but-legislation-must-come-first/"
+    },
+    {
+      "id": "tobacco",
+      "outlet": "policy",
+      "publishedDate": "2026-01-31",
+      "author": "News release",
+      "headline": "Nicotine product taxes",
+      "url": "https://utahpolicy.com/news-release/76591-utah-leaders-unite-behind-tobacco-tax"
+    },
+    {
+      "id": "signings",
+      "outlet": "policy",
+      "publishedDate": "2026-01-31",
+      "author": "News release",
+      "headline": "First ten measures signed in the 2026 session",
+      "url": "https://utahpolicy.com/news-release/76583-gov-cox-signs-first-bills-of-the-2026-general-legislative-session"
     }
   ]
 }
