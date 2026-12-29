@@ -44,7 +44,14 @@ def validate(sources,baseline,previous=None):
     assert not missing&introduced.keys(),'Unverified request-to-bill relationship'
     assert len(missing)<=MAX_MISSING and len(missing)*100<=len(rows)*MAX_PERCENT,'Supplemental observation bound exceeded'
     assert not statuses.keys()-byid.keys()-introduced.keys(),'Unexpected status identity'
-    validate_statuses(read(sources['statuses']),[r for r in rows if r['trackingID'] not in missing])
+    from request_publication import conflicts
+    current=baseline['sources']
+    disputed=conflicts(current['requests2027'].get('requestVerification',{}))
+    if disputed:
+        # Only mirror a validated quarantine for exactly the same acquisition.
+        descriptor={k:v for k,v in current['requests2027'].items() if k!='requestVerification'}
+        assert sources['requests']==descriptor and sources['statuses']==current['requestStatuses2027'], 'Reconcile disputed requests in the catalog first'
+    validate_statuses(read(sources['statuses']),[r for r in rows if r['trackingID'] not in missing|disputed])
     for ident,row in statuses.items():
         if row['officialNumber']=='Not Numbered':
             assert ident not in introduced,'Introduced status number disappeared'
@@ -53,7 +60,9 @@ def validate(sources,baseline,previous=None):
         bill=introduced.get(ident)
         assert bill and bill['billNumber']==number and normalized(bill['shortTitle'])==normalized(row['shortTitle']),'Contradictory introduced listing relationship'
     for ident in introduced:assert ident in statuses,'Introduced listing identity missing'
-    return dict(officialTotal=len(rows),matchedStatuses=len(byid.keys()&statuses.keys()),missingIDs=sorted(missing))
+    facts=dict(officialTotal=len(rows),matchedStatuses=len((byid.keys()&statuses.keys())-disputed),missingIDs=sorted(missing))
+    if disputed:facts['conflictingIDs']=sorted(disputed)
+    return facts
 
 def validated_snapshots(manifest):
     from catalog_model import read

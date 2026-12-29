@@ -37,8 +37,79 @@ class PartialPublication(Updates):
   before=self.target.read_bytes()
   self.statuses(self.base)
   with patch.object(r,'get',side_effect=lambda url:self.feeds[url]) as calls:
-   with self.assertRaisesRegex(AssertionError,'title mismatch'):r.run()
+   r.run()
    self.assertEqual(calls.call_count,6)
+  self.assertNotEqual(self.target.read_bytes(),before)
+  data=m.derive(self.current())
+  retained=next(x for x in data['requestArchive2027'] if x['trackingID']==original['trackingID'])
+  self.assertEqual(retained['verificationState'],'stale-retained')
+  self.assertEqual(retained['shortTitle'],changed['shortTitle'])
+  self.assertNotIn(retained,data['requests2027'])
+ def test_two_conflicts_stale_history_and_recovery(self):
+  original=m.derive(self.current())
+  before=self.events()
+  revised=[{**row,'shortTitle':'Revised '+str(n),'officialStatus':'Revised status'} if n<2 else row for n,row in enumerate(self.base)]
+  unrelated={**self.base[2],'shortTitle':'Independent revision'}
+  self.requests([*self.base[:2],unrelated,*self.base[3:]])
+  revised[2]=unrelated
+  self.statuses(revised)
+  r.run()
+  for _ in range(2):
+   projection=m.derive(self.current())
+   self.assertEqual(projection['requestPublication']['verifiedTotal'],198)
+   self.assertEqual(projection['requests2027'][0]['shortTitle'],'Independent revision')
+   self.assertEqual(projection['sourceObservedRequests2027'],[])
+   self.assertTrue(all(i['retained'] for i in projection['requestPublication']['withheld']))
+   for old,row in zip(original['requests2027'][:2],projection['requestArchive2027'][:2]):
+    self.assertEqual(row['verificationState'],'stale-retained')
+    for key in ['history','lastSeenAt','shortTitle','officialStatus','statusHistory','statusCheckedAt']:
+     self.assertEqual(row[key],old[key],key)
+   self.assertEqual([e for e in self.events() if e not in before and e['trackingID']!=unrelated['trackingID']],[])
+   r.run()
+  broken=copy.deepcopy(self.current())
+  broken['requestHistory'][-1]['requestVerification']['firstAttempt']['statuses']['sha256']='0'*64
+  with self.assertRaisesRegex(AssertionError,'Checksum'):m.derive(broken)
+  self.requests(revised)
+  r.run()
+  result=m.derive(self.current())
+  self.assertEqual(result['requestPublication']['status'],'success')
+  self.assertEqual(len(result['requests2027']),200)
+  for row in result['requests2027'][:2]:
+   self.assertEqual(len(row['history']),2)
+   self.assertEqual(len(row['statusHistory']),2)
+   self.assertEqual(row['officialStatus'],'Revised status')
+   self.assertEqual(row['verificationState'],'status-verified')
+ def test_combined_limit_and_new_disputed_identity(self):
+  self.partial()
+  rows=[{**self.base[0],'shortTitle':'Conflict'},*self.base[1:]]
+  self.statuses(rows)
+  r.run()
+  result=m.derive(self.current())
+  self.assertEqual(len(result['sourceObservedRequests2027']),1)
+  from supplemental_observations import validate
+  evidence=json.loads((r.REPORT.parent/'catalog-sources.json').read_bytes())['sources']
+  facts=validate(evidence,self.current())
+  self.assertEqual(facts['matchedStatuses'],199)
+  self.assertEqual(facts['conflictingIDs'],[self.base[0]['trackingID']])
+  self.assertEqual(facts['missingIDs'],[self.added['trackingID']])
+  self.assertEqual(len(result['requests2027']),199)
+  before=self.target.read_bytes()
+  self.statuses([rows[0],{**rows[1],'shortTitle':'Conflict two'},*rows[2:]])
+  with self.assertRaisesRegex(AssertionError,'limit'):r.run()
+  self.assertEqual(self.target.read_bytes(),before)
+  self.statuses([*self.base,{**self.added,'shortTitle':'Other title'}])
+  r.run()
+  result=m.derive(self.current())
+  self.assertFalse(result['requestPublication']['withheld'][0]['retained'])
+  self.assertFalse(result['sourceObservedRequests2027'])
+  self.assertEqual(len(result['requestArchive2027']),200)
+ def test_conflicting_number_or_wrong_session_never_quarantined(self):
+  before=self.target.read_bytes()
+  self.statuses([{**self.base[0],'shortTitle':'Conflict','officialNumber':'HB0001'},*self.base[1:]])
+  with self.assertRaisesRegex(AssertionError,'Introduced relationship'):r.run()
+  self.assertEqual(self.target.read_bytes(),before)
+  self.source(m.read(self.feeds[r.STATUS_URL]).replace(b'2027GS',b'2026GS'),r.STATUS_URL)
+  with self.assertRaisesRegex(AssertionError,'Wrong status session'):r.run()
   self.assertEqual(self.target.read_bytes(),before)
  def test_partial_recovery_and_idempotence(self):
   before=self.events();self.partial();r.run();current=self.current()
@@ -69,9 +140,9 @@ class PartialPublication(Updates):
   before=self.target.read_bytes();self.partial([{**self.added,'trackingID':x} for x in ['SECONDNEW','THIRDNEW','FOURTHNEW']])
   with self.assertRaisesRegex(AssertionError,'limit'):r.run()
   self.assertEqual(before,self.target.read_bytes())
- def test_previously_verified_missing_and_conflict_block(self):
+ def test_previously_verified_missing_and_identity_conflict_block(self):
   before=self.target.read_bytes()
-  for rows in [self.base[1:],[{**self.base[0],'shortTitle':'Contradictory title'}]+self.base[1:],[*self.base,{**self.base[0],'officialStatus':'Contradiction'}]]:
+  for rows in [self.base[1:],[*self.base,{**self.base[0],'officialStatus':'Contradiction'}]]:
    self.statuses(rows)
    with self.assertRaises(AssertionError):r.run()
    self.assertEqual(before,self.target.read_bytes())

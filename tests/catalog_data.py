@@ -41,7 +41,9 @@ class CatalogTests(unittest.TestCase):
   raw={r['trackingID'] for r in json.loads(model.read(self.manifest['sources']['requests2027']))};introduced={b['trackingID'] for b in self.data['measures'] if b['sessionID']=='2027GS'}
   withheld={r['trackingID'] for r in self.data['requestPublication']['withheld']}
   self.assertEqual({r['trackingID'] for r in self.data['requests2027']},raw-introduced-withheld)
-  self.assertFalse(withheld & {r['trackingID'] for r in self.data['requestArchive2027']})
+  retained={x['trackingID'] for x in self.data['requestPublication']['withheld'] if x.get('retained')}
+  self.assertEqual(withheld & {r['trackingID'] for r in self.data['requestArchive2027']},retained)
+  self.assertEqual({r['trackingID'] for r in self.data['requestArchive2027'] if r['verificationState']=='stale-retained' and not r['currentlyListed']},retained)
   self.assertEqual(self.data['requestPublication']['officialTotal'],len(raw))
   self.assertEqual(self.data['requestPublication']['verifiedTotal'],len(raw-withheld))
   self.assertTrue(all(p['session']=='2026GS' for p in self.data['legislators']))
@@ -77,9 +79,11 @@ class CatalogTests(unittest.TestCase):
  def test_official_request_status_coverage_and_example(self):
   from request_status import validate_statuses,parse_statuses
   source=self.manifest['sources']['requestStatuses2027'];rows=validate_statuses(model.read(source),self.data['requests2027'])
-  if self.data['requestPublication']['withheld']:
-   with self.assertRaisesRegex(AssertionError,'missing request'):
-    validate_statuses(model.read(source),json.loads(model.read(self.manifest['sources']['requests2027'])))
+  for item in self.data['requestPublication']['withheld']:
+   raw=next(x for x in json.loads(model.read(self.manifest['sources']['requests2027'])) if x['trackingID']==item['trackingID'])
+   error='title mismatch' if item.get('kind')=='title-conflict' else 'missing request'
+   with self.assertRaisesRegex(AssertionError,error):
+    validate_statuses(model.read(source),[raw])
   for request in self.data['requests2027']:
    self.assertEqual(request['officialStatus'],rows[request['trackingID']]['officialStatus']);self.assertEqual(request['statusCheckedAt'],source['retrievedAt'])
   # Preserved initial official fixture: 253 identities, including six abandoned requests.
