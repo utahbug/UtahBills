@@ -18,7 +18,23 @@ try{
  assert.ok(await disclosure.evaluate(e=>{const r=e.getBoundingClientRect(),header=document.querySelector('header').getBoundingClientRect(),hit=document.elementFromPoint(r.left+r.width/2,r.top+r.height/2);return r.height>=24&&r.width>=24&&r.top>=header.bottom-1&&r.bottom<=innerHeight+1&&(hit===e||e.contains(hit))}),JSON.stringify(await disclosure.evaluate(e=>({rect:e.getBoundingClientRect().toJSON(),header:document.querySelector('header').getBoundingClientRect().toJSON(),hit:document.elementFromPoint(e.getBoundingClientRect().left+e.getBoundingClientRect().width/2,e.getBoundingClientRect().top+e.getBoundingClientRect().height/2)?.outerHTML.slice(0,150)}))));
  await page.evaluate(()=>scrollTo(0,0));await page.waitForFunction(()=>scrollY===0&&!document.querySelector('header.navigation-compact'));await page.evaluate(axe);assert.deepEqual((await page.evaluate(()=>axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa','wcag22aa']}}))).violations.map(v=>({id:v.id,nodes:v.nodes.map(n=>({target:n.target,summary:n.failureSummary,checks:n.any.map(c=>({id:c.id,data:c.data}))}))})),[])}
  await page.setViewportSize({width:320,height:900});await page.evaluate(()=>document.documentElement.style.zoom='2');assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false,'Version metadata 200% reflow');
- await page.goto(base+'?foundation=profile#legislator/SHEPHL/2026');await page.locator('.history-search').waitFor();assert.ok(await page.locator('.voting-history .vote').count()<=25);await page.locator('.history-search').fill('HB');if(await page.locator('.more-votes').count()){await page.locator('.more-votes').focus();await page.keyboard.press('Enter');assert.ok(await page.locator('.voting-history .vote').count()<=50)}
+ const history=JSON.parse(await readFile('dist/data/voting-history/SHEPHL.json','utf8'));
+ const preview=JSON.parse(await readFile('dist/data/voting-history/SHEPHL.first.json','utf8'));
+ assert.deepEqual(preview,{scope:history.scope,records:history.records.slice(0,25),total:history.records.length});
+ const fullCount=()=>requested.filter(u=>u.endsWith('/voting-history/SHEPHL.json')).length,beforeHistory=fullCount();
+ await page.goto(base+'?foundation=profile#legislator/SHEPHL/2026');
+ const input=page.locator('.history-search'),entries=page.locator('.voting-history .vote');
+ await input.waitFor();assert.equal(await entries.count(),Math.min(history.records.length,25));assert.equal(fullCount(),beforeHistory);
+ assert.ok((await page.locator('.history-results [role=status]').textContent()).includes(' of '+history.records.length+' matching'));
+ if(history.records.length>25){
+  await page.locator('.more-votes').press('Enter');await entries.nth(25).waitFor();
+  assert.equal(fullCount(),beforeHistory+1);assert.equal(await entries.count(),Math.min(50,history.records.length));
+  assert.equal(await entries.nth(25).locator('h3 a').evaluate(a=>document.activeElement===a),true);
+  await input.fill(history.records.at(-1).bill);await entries.first().waitFor();
+  assert.ok((await entries.first().textContent()).includes(history.records.at(-1).bill));
+ }
+ await input.fill('HB');assert.ok(await entries.count()<=25);
+ if(await page.locator('.more-votes').count()){await page.locator('.more-votes').focus();await page.keyboard.press('Enter');assert.ok(await entries.count()<=50)}
  await page.goto(base+'?foundation=report#sources');await page.locator('.verification details').waitFor();assert.match(await page.locator('.verification').innerText(),/1,016 of 1,016/);assert.ok((await page.locator('.verification').innerText()).includes(report.verifiedVoteDetails.toLocaleString()));assert.match(await page.locator('.verification').innerText(),/missing or unparsed/);
  if(report.missingVoteDetails.some(v=>v.reason.includes('tally disagree'))){const conflict=report.missingVoteDetails.find(v=>v.reason.includes('tally disagree')),bill=conflict.id.split('/')[1];await page.goto(base+'?foundation=conflict#bill/'+bill);await page.locator('#detailed-votes>summary').click();await page.locator('.all-votes>summary').click();assert.ok(await page.locator('.all-votes .vote-record .note').count());assert.match(await page.locator('.all-votes .vote-record .note').first().innerText(),/individual votes are withheld/)}
  await page.goto(base+'?foundation=reader#bill/HB0011');await page.locator('#formatted-reader').waitFor({state:'attached'});assert.ok(requested.some(u=>u.includes('/examples/HB0011.json')));assert.deepEqual(errors,[]);

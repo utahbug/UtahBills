@@ -1,3 +1,4 @@
+import './empty-response.mjs';
 import assert from 'node:assert/strict';
 import {readFile,writeFile} from 'node:fs/promises';
 import {chromium,webkit} from 'playwright';

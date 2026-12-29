@@ -38,4 +38,50 @@ export async function attachVotes(main,b){
  host.querySelectorAll('.voter-search').forEach(input=>input.oninput=()=>{const box=input.closest('.roll-call'),q=input.value.trim().toLowerCase();let count=0;box.querySelectorAll('[data-voter]').forEach(row=>{row.hidden=!row.dataset.voter.includes(q);if(!row.hidden)count++});box.querySelector('.voter-count').textContent=`${count} matching recorded entries`});
  }catch{if(host.isConnected){host.innerHTML=heading+'<p>Saved roll calls unavailable. Use the official bill record below.</p>';const overview=main.querySelector('.vote-overview-content');if(overview)overview.innerHTML='<p>Saved voting evidence could not be loaded. No outcome is inferred. Consult the official bill record and retry.</p>'}}
 }
-export async function attachVotingHistory(main,id,catalog){const host=document.createElement('section');host.className='panel voting-history';host.innerHTML='<h2>Recorded voting history</h2>';main.append(host);try{const data=await load('voting-history/'+encodeURIComponent(id)+'.json');if(!host.isConnected)return;let shown=25,q='';host.innerHTML='<h2>Recorded voting history</h2><p>2026 General Session · imported official action-history references. This is not this legislator’s complete voting history; missing records and unresolved identities may remain. Voice votes have no individual attribution.</p><label>Filter voting history<input class="history-search voter-search" type="search" placeholder="Bill number, title or question"></label><div class="history-results"></div>';const box=host.querySelector('.history-results');const draw=()=>{const rows=data.records.filter(v=>!q||[v.bill,v.title,v.motion].join(' ').toLowerCase().includes(q));box.innerHTML=`<p role="status">${Math.min(shown,rows.length)} of ${rows.length} matching verified individual entries</p>${rows.slice(0,shown).map(v=>`<article class="vote"><h3><a href="#bill/${v.session==='2026GS'?'':v.session.slice(0,4)+'/'}${v.bill}">${esc(v.bill)} · ${esc(v.title)}</a></h3><p>${esc(v.actionDate.slice(0,10))} · ${esc(v.body)}<br>${esc(v.motion)}<br><strong>Recorded vote: ${esc(v.vote)}</strong> · <a href="${esc(v.sourceUrl)}">Official record</a></p></article>`).join('')||'<p>No individual votes matched this legislator in the imported records.</p>'}${shown<rows.length?'<button class="more-votes">Show 25 more votes</button>':''}`;const more=host.querySelector('.more-votes');if(more)more.onclick=()=>{shown+=25;draw();host.querySelectorAll('.vote')[Math.min(shown-25,rows.length-1)].querySelector('a').focus()}};host.querySelector('.history-search').oninput=e=>{q=e.target.value.trim().toLowerCase();shown=25;draw()};draw()}catch{host.innerHTML+='<p>Saved voting history unavailable.</p>'}}
+export async function attachVotingHistory(main,id,catalog){
+ const host=document.createElement('section');
+ host.className='panel voting-history';
+ host.innerHTML='<h2>Recorded voting history</h2>';
+ main.append(host);
+ const path='voting-history/'+encodeURIComponent(id);
+ const full=()=>load(path+'.json');
+ try{
+  let data;
+  try{
+   data=await load(path+'.first.json');
+   if(!Array.isArray(data.records)||!Number.isSafeInteger(data.total)||data.total<0||data.records.length!==Math.min(25,data.total))throw Error('Invalid voting history page');
+  }catch{data=await full()}
+  if(!host.isConnected)return;
+  let shown=25,q='',generation=0;
+  host.innerHTML='<h2>Recorded voting history</h2><p>2026 General Session · imported official action-history references. This is not this legislator’s complete voting history; missing records and unresolved identities may remain. Voice votes have no individual attribution.</p><label>Filter voting history<input class="history-search voter-search" type="search" placeholder="Bill number, title or question"></label><div class="history-results"></div>';
+  const box=host.querySelector('.history-results');
+  const draw=async(focusMore=false)=>{
+   const ticket=++generation;
+   if((q||shown>25)&&data.total>data.records.length){
+    box.setAttribute('aria-busy','true');
+    try{
+     const complete=await full();
+     if(ticket!==generation||!host.isConnected)return;
+     if(!Array.isArray(complete.records)||complete.scope!==data.scope||complete.records.length!==data.total||
+       JSON.stringify(complete.records.slice(0,25))!==JSON.stringify(data.records))throw Error('Voting history changed');
+     data=complete;
+    }catch{
+     if(ticket!==generation||!host.isConnected)return;
+     cache.delete(path+'.json');
+     box.innerHTML='<p role="alert">Full voting history unavailable. <button type="button">Retry</button></p>';
+     box.querySelector('button').onclick=()=>draw(focusMore);
+     return;
+    }finally{if(ticket===generation)box.removeAttribute('aria-busy')}
+   }
+   box.removeAttribute('aria-busy');
+   const rows=data.records.filter(v=>!q||[v.bill,v.title,v.motion].join(' ').toLowerCase().includes(q));
+   const total=data.total??rows.length;
+   box.innerHTML=`<p role="status">${Math.min(shown,total)} of ${total} matching verified individual entries</p>${rows.slice(0,shown).map(v=>`<article class="vote"><h3><a href="#bill/${v.session==='2026GS'?'':v.session.slice(0,4)+'/'}${v.bill}">${esc(v.bill)} · ${esc(v.title)}</a></h3><p>${esc(v.actionDate.slice(0,10))} · ${esc(v.body)}<br>${esc(v.motion)}<br><strong>Recorded vote: ${esc(v.vote)}</strong> · <a href="${esc(v.sourceUrl)}">Official record</a></p></article>`).join('')||'<p>No individual votes matched this legislator in the imported records.</p>'}${shown<total?'<button class="more-votes">Show 25 more votes</button>':''}`;
+   const more=host.querySelector('.more-votes');
+   if(more)more.onclick=()=>{if(!box.hasAttribute('aria-busy')){shown+=25;draw(true)}};
+   if(focusMore)box.querySelectorAll('.vote')[shown-25]?.querySelector('a').focus();
+  };
+  host.querySelector('.history-search').oninput=e=>{q=e.target.value.trim().toLowerCase();shown=25;draw()};
+  await draw();
+ }catch{host.innerHTML+='<p>Saved voting history unavailable.</p>'}
+}

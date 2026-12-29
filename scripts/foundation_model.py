@@ -84,7 +84,10 @@ def build(write=False):
   folder=out/'voting-history';folder.mkdir(exist_ok=True)
   for ident in sorted({p['id'] for p in data['legislators']+data.get('contactPeople',[])}):
    rows=sorted(histories[ident],key=lambda v:v['actionDate'],reverse=True)
-   (folder/(ident+'.json')).write_text(json.dumps(dict(scope='Retrieved 2026 session action-history vote references, not a complete account of every vote.',records=rows),ensure_ascii=False),encoding='utf-8')
+   full=dict(scope='Retrieved 2026 session action-history vote references, not a complete account of every vote.',records=rows)
+   (folder/(ident+'.json')).write_text(json.dumps(full,ensure_ascii=False),encoding='utf-8')
+   preview=dict(scope=full['scope'],total=len(rows),records=rows[:25])
+   (folder/(ident+'.first.json')).write_text(json.dumps(preview,ensure_ascii=False),encoding='utf-8')
   (out/'verification-summary.json').write_text(json.dumps({k:v for k,v in report.items() if k!='measures'},ensure_ascii=False),encoding='utf-8')
   (out/'verification-report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
  return report
