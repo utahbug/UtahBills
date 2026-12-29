@@ -652,6 +652,39 @@
           "QBKXDHTEWT"
         ]
       }
+    },
+    {
+      "sources": {
+        "requests": {
+          "url": "https://le.utah.gov/data/2027GS/filelist.json",
+          "path": "data/catalog-raw/2c943ca3f420c22441eabd2b0cb72923bf517af0317e769f326a8b61a5806138.json",
+          "sha256": "2c943ca3f420c22441eabd2b0cb72923bf517af0317e769f326a8b61a5806138",
+          "retrievedAt": "2026-12-29T00:56:51.288944+00:00"
+        },
+        "statuses": {
+          "url": "https://le.utah.gov/bills/billSearch.jsp?sess=2027GS&disp=all&sub=all",
+          "path": "data/catalog-raw/fe3b0fccd0fb25d2de4a642cb6c79e47b184b25f16ae3efc2c29147e9850be17.txt",
+          "sha256": "fe3b0fccd0fb25d2de4a642cb6c79e47b184b25f16ae3efc2c29147e9850be17",
+          "retrievedAt": "2026-12-29T00:56:51.825825+00:00"
+        },
+        "index": {
+          "url": "https://le.utah.gov/data/2027GS/billlist.json",
+          "path": "data/catalog-raw/360fae219f5f13b8637e3b5948ed28b6c25d9b53c688b98929f0e313ca5334a1.json",
+          "sha256": "360fae219f5f13b8637e3b5948ed28b6c25d9b53c688b98929f0e313ca5334a1",
+          "retrievedAt": "2026-12-29T00:56:51.004152+00:00"
+        }
+      },
+      "baseline": {
+        "path": "data/observation-baselines/3100c0c9b1a9ff08e416bd2474fe888195e0e9d215da642e8f29c3f0c8cee368.json",
+        "sha256": "3100c0c9b1a9ff08e416bd2474fe888195e0e9d215da642e8f29c3f0c8cee368"
+      },
+      "facts": {
+        "officialTotal": 217,
+        "matchedStatuses": 216,
+        "missingIDs": [
+          "QBKXDHTEWT"
+        ]
+      }
     }
   ]
 }

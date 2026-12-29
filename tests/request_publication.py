@@ -19,6 +19,27 @@ class PartialPublication(Updates):
   rows=self.base+[self.added]+(extra or [])
   self.requests(rows);self.statuses(self.base)
  def events(self):return [e for e in a.events(self.current())[0] if e['session']=='2027']
+ def test_title_rollover_requires_full_reconciliation(self):
+  original=self.base[0];changed={**original,'shortTitle':'Revised title'}
+  self.statuses([changed,*self.base[1:]])
+  first=self.feeds.copy()
+  self.requests([changed,*self.base[1:]])
+  seen=[]
+  def get(url):
+   seen.append(url)
+   return (first if seen.count(url)==1 else self.feeds)[url]
+  with patch.object(r,'get',side_effect=get):r.run()
+  self.assertEqual(len(seen),6)
+  saved=json.loads((r.REPORT.parent/'catalog-attempt-raw/first-title-conflict.json').read_bytes())
+  self.assertEqual(r.requests(saved['sources']['requests'])[0],original)
+  self.assertEqual(r.requests(self.current()['sources']['requests2027'])[0],changed)
+  self.assertIn(original['trackingID'],json.loads(r.REPORT.read_bytes())['firstTitleConflict'])
+  before=self.target.read_bytes()
+  self.statuses(self.base)
+  with patch.object(r,'get',side_effect=lambda url:self.feeds[url]) as calls:
+   with self.assertRaisesRegex(AssertionError,'title mismatch'):r.run()
+   self.assertEqual(calls.call_count,6)
+  self.assertEqual(self.target.read_bytes(),before)
  def test_partial_recovery_and_idempotence(self):
   before=self.events();self.partial();r.run();current=self.current()
   self.assertEqual(json.loads(r.REPORT.read_text())['status'],'partial')
