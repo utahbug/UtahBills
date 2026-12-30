@@ -1,3 +1,4 @@
+import {calendarGeometry,checkCalendarGeometry} from './fixtures/calendar-geometry.mjs';
 import assert from 'node:assert/strict';
 import {chromium,webkit} from 'playwright';import {readFile,mkdir} from 'node:fs/promises';
 const base=process.env.UTAHBILLS_BASE_URL||'http://127.0.0.1:4173/UtahBills/',axe=await readFile('node_modules/axe-core/axe.min.js','utf8');await mkdir('test-results/review-links-calendar',{recursive:true});
@@ -17,7 +18,17 @@ for(const engine of [chromium,webkit]){const b=await engine.launch();try{
   const style=async selector=>p.locator(selector).first().evaluate(e=>{const s=getComputedStyle(e);return Object.fromEntries(['backgroundColor','color','borderRadius','fontFamily','fontSize','fontWeight','lineHeight','padding'].map(k=>[k,s[k]]))});
   for(const category of categories){const legend=await style('.calendar-legend .calendar-key.'+category);assert.deepEqual(await style('.day-kinds .calendar-key.'+category),legend);const listing=p.locator('.calendar-event .calendar-key.'+category);if(category==='deadline'){assert.equal(await listing.count(),0);assert.ok(await p.locator('[data-event="layout-fixture-3"] .event-type svg').isVisible())}else assert.deepEqual(await style('.calendar-event .calendar-key.'+category),legend)}
   await p.evaluate(axe);assert.deepEqual((await p.evaluate(()=>axe.run(document))).violations.map(v=>v.id),[]);await p.keyboard.press('Escape');
-  for(const width of [390,820,1280]){await p.setViewportSize({width,height:900});await p.evaluate(()=>document.documentElement.style.zoom=2);const month=await p.locator('#calendar-month').boundingBox(),event=await p.locator('#calendar-type').locator('xpath=ancestor::label').boundingBox(),toggle=await p.locator('#calendar-toggle').boundingBox(),key=await p.locator('#review-key-dates').boundingBox();assert.ok(Math.abs(toggle.x-key.x)<1);for(const box of [month,event,toggle,key])assert.ok(box.x>=0&&box.x+box.width<=width+1,JSON.stringify({width,box}));assert.ok(key.y>=toggle.y+toggle.height-1);await p.evaluate(()=>document.documentElement.style.zoom='')}
+  for(const width of [390,820,1280]){
+   await p.setViewportSize({width,height:900});
+   await p.evaluate(()=>document.documentElement.style.zoom=2);
+   const rects=await calendarGeometry(p);
+   const context={engine:engine.name(),theme};
+   checkCalendarGeometry(rects,width,context);
+   // Prove that two pixels of genuine overlap still fail the one-pixel tolerance.
+   const overlap={...rects.key,y:rects.toggle.y+rects.toggle.height-2};
+   assert.throws(()=>checkCalendarGeometry({...rects,key:overlap},width,context),/Overlapping rows/);
+   await p.evaluate(()=>document.documentElement.style.zoom='');
+  }
   await p.close();
  }
  const phone=await b.newPage({viewport:{width:390,height:844},hasTouch:true,isMobile:true});await phone.goto(base+'review/#requests');const link=phone.locator('.bill-row h2 a').first(),target=await link.getAttribute('href');await link.tap();await phone.waitForFunction(h=>location.hash===h,target);await phone.goBack();await phone.locator('.bill-row').first().waitFor();assert.equal(await phone.locator('header nav a').count(),5);await phone.close();
