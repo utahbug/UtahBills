@@ -20,23 +20,23 @@ concurrency:
   group: ${{ github.event_name == 'pull_request' && format('pages-pr-{0}', github.event.pull_request.number) || 'pages' }}
   cancel-in-progress: false
 jobs:
-  build:
+  validate_data:
+    permissions:
+      contents: read
     outputs:
+      digest: ${{ steps.seal.outputs.digest }}
+      attempt: ${{ github.run_attempt }}
       calendar_result: ${{ steps.calendar_refresh.outcome }}
       catalog_result: ${{ steps.catalog_refresh.outcome }}
       observation_result: ${{ steps.observation_refresh.outcome }}
       text_result: ${{ steps.text_refresh.outcome }}
       archive_result: ${{ steps.archive_refresh.outcome }}
-    # Playwright 1.56.1 supports this verified image; ubuntu-latest moved to 26.04.
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-          cache: npm
+          persist-credentials: false
       - name: Verify reproducible UTF-8 source analysis
         run: python3 scripts/analyze.py --check
       - name: Refresh official calendar
@@ -117,6 +117,7 @@ jobs:
       - name: Verify bill catalog provenance and associations
         run: |
           python3 tests/snapshot_reliability.py
+          python3 tests/data_handoff.py
           python3 tests/catalog_data.py
           python3 tests/public_search_index.py
           python3 tests/historical_titles.py
@@ -127,6 +128,53 @@ jobs:
           python3 tests/activity_data.py
           python3 tests/version_data.py
           python3 tests/text_acquisition.py
+      - name: Seal data independently of Main and Review browser checks
+        id: seal
+        env:
+          CALENDAR_RESULT: ${{ steps.calendar_refresh.outcome }}
+          CATALOG_RESULT: ${{ steps.catalog_refresh.outcome }}
+          OBSERVATION_RESULT: ${{ steps.observation_refresh.outcome }}
+          TEXT_RESULT: ${{ steps.text_refresh.outcome }}
+          ARCHIVE_RESULT: ${{ steps.archive_refresh.outcome }}
+        run: python3 scripts/data_handoff.py seal
+      - name: Preserve source-tested delta (not a production release)
+        uses: actions/upload-artifact@v4
+        with:
+          name: source-tested-data-${{ github.run_id }}-${{ github.run_attempt }}
+          path: test-results/data-handoff/
+          if-no-files-found: error
+          retention-days: 14
+      - name: Pass the independent observation fixture to the browser suite
+        uses: actions/upload-artifact@v4
+        with:
+          name: browser-fixture-${{ github.run_id }}-${{ github.run_attempt }}
+          path: test-results/phase4q-independent.json
+          if-no-files-found: error
+          retention-days: 7
+
+  build:
+    needs: validate_data
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/download-artifact@v4
+        with:
+          name: source-tested-data-${{ github.run_id }}-${{ needs.validate_data.outputs.attempt }}
+          path: test-results/data-handoff
+      - name: Verify exact base, run, paths and file checksums before Pages build
+        env:
+          EXPECTED_DIGEST: ${{ needs.validate_data.outputs.digest }}
+        run: python3 scripts/data_handoff.py restore
+      - uses: actions/download-artifact@v4
+        with:
+          name: browser-fixture-${{ github.run_id }}-${{ needs.validate_data.outputs.attempt }}
+          path: test-results
       - run: npm ci
       - run: npm run build
       - run: npx playwright install --with-deps chromium webkit
@@ -140,10 +188,10 @@ jobs:
       - name: Preserve tested snapshots
         if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || inputs.refresh_data == true)
         env:
-          TEXT_RESULT: ${{ steps.text_refresh.outcome }}
-          CATALOG_RESULT: ${{ steps.catalog_refresh.outcome }}
-          OBSERVATION_RESULT: ${{ steps.observation_refresh.outcome }}
-          ARCHIVE_RESULT: ${{ steps.archive_refresh.outcome }}
+          TEXT_RESULT: ${{ needs.validate_data.outputs.text_result }}
+          CATALOG_RESULT: ${{ needs.validate_data.outputs.catalog_result }}
+          OBSERVATION_RESULT: ${{ needs.validate_data.outputs.observation_result }}
+          ARCHIVE_RESULT: ${{ needs.validate_data.outputs.archive_result }}
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
@@ -186,8 +234,8 @@ jobs:
         uses: actions/deploy-pages@v4
 
   refresh_health:
-    needs: build
-    if: always() && (needs.build.outputs.calendar_result == 'failure' || needs.build.outputs.catalog_result == 'failure' || needs.build.outputs.archive_result == 'failure' || needs.build.outputs.text_result == 'failure' || needs.build.outputs.observation_result == 'failure')
+    needs: validate_data
+    if: always() && (needs.validate_data.outputs.calendar_result == 'failure' || needs.validate_data.outputs.catalog_result == 'failure' || needs.validate_data.outputs.archive_result == 'failure' || needs.validate_data.outputs.text_result == 'failure' || needs.validate_data.outputs.observation_result == 'failure')
     runs-on: ubuntu-latest
     steps:
       - name: Flag unsuccessful refresh without blocking the independent valid snapshot
