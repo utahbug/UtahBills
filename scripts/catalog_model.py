@@ -64,15 +64,17 @@ def derive(manifest,supplemental=None):
     assert len(people)>=104 and len({p['id'] for p in people})==len(people),'Incomplete/duplicate roster'
     ids={p['id'] for p in people};unmatched=sorted({b[k] for b in measure if b['sessionID']=='2026GS' for k in ('primeSponsor','floorSponsor') if b[k] and b[k] not in ids})
     # Preserve every observed request revision; reconcile only an exact official tracking ID.
-    from request_publication import published_requests as checked_requests, source_identity
+    from request_publication import published_requests as checked_requests, source_identity, conflicts
     snapshots=list(manifest.get('requestHistory',[]))
     if not snapshots or source_identity(snapshots[-1])!=source_identity(sources['requests2027']):snapshots.append(sources['requests2027'])
     archive={}
+    disputed_status={}
     for source in snapshots:
         verification=source.get('requestVerification')
         if verification:
             assert set(verification['previouslyVerifiedIDs'])==set(archive), 'Request verification baseline does not match preserved history'
-            assert not set(archive).intersection(x['trackingID'] for x in verification['withheld']), 'Previously verified request withheld in history'
+            status=verification['statusSource']
+            disputed_status[(status['sha256'],status['retrievedAt'])]=conflicts(verification)
         observed=verification['verifiedAt'] if verification else source['retrievedAt']
         provenance={k:v for k,v in source.items() if k!='requestVerification'}
         for r in checked_requests(source):
@@ -104,8 +106,11 @@ def derive(manifest,supplemental=None):
             assert row and re.sub(r'S\d+$','',re.sub(r'[.\s]','',row['officialNumber']))==b['billNumber'], 'Publication requires verified introduced listing identity'
             assert normalized(row['shortTitle'])==normalized(b['shortTitle']), 'Introduced listing title mismatch'
     publication={k:verification[k] for k in ('status','officialTotal','verifiedTotal','withheld')} if verification else dict(status='success',officialTotal=len(current),verifiedTotal=len(current),withheld=[])
+    disputed=conflicts(publication)
     for ident,r in archive.items():
         r['verificationState']='status-verified';r['introducedBill']=introduced.get(ident);r['currentlyListed']=ident in current
+        if ident in disputed:
+            r['verificationState']='stale-retained'
         if r['currentlyListed']:r['lastSeenAt']=sources['requests2027']['retrievedAt']
         r['sponsorName']=byid.get(r['sponsor'],{}).get('fullName') or next((p['name'] for p in people if p['id']==r['sponsor']),r['sponsor'])
     # Status is a separately sourced fact, never inferred from document availability.
@@ -115,7 +120,7 @@ def derive(manifest,supplemental=None):
     if status_source and (not status_history or status_history[-1]['sha256']!=status_source['sha256']):status_history.append(status_source)
     for source in status_history:
         for ident,status in parse_statuses(read(source)).items():
-            if ident not in archive:continue
+            if ident not in archive or ident in disputed_status.get((source['sha256'],source['retrievedAt']),()):continue
             entry=archive[ident];history=entry.setdefault('statusHistory',[])
             if not history or history[-1]['officialStatus']!=status['officialStatus']:
                 history.append(dict(officialStatus=status['officialStatus'],observedAt=source['retrievedAt'],source=source))

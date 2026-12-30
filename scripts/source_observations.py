@@ -1,5 +1,5 @@
 """Source-supported request existence, separate from the verified publication subset."""
-from request_publication import published_requests, source_identity
+from request_publication import published_requests, source_identity, conflicts
 from refresh_catalog import requests
 
 def project(manifest, verified, supplemental=None):
@@ -19,10 +19,12 @@ def project(manifest, verified, supplemental=None):
         supplement=source.get('supplemental')
         accepted=set() if supplement else {r['trackingID'] for r in published_requests(source)} # Revalidates the bounded policy and pinned source hashes.
         verification=source.get('requestVerification', {})
+        quarantined=set(supplement['facts'].get('conflictingIDs',[])) if supplement else conflicts(verification)
         missing=set(supplement['facts']['missingIDs']) if supplement else {x['trackingID'] for x in verification.get('withheld', [])}
         provenance={k:v for k,v in source.items() if k not in ('requestVerification','supplemental','_stateAt')}
         for row in requests(source):
             ident=row['trackingID']
+            if ident in quarantined:continue
             if ident not in eligible or supplement and ident not in missing and ident in verified:continue
             assert supplement or ident in accepted or ident in missing, 'Unclassified source observation'
             state='status-verified' if ident in accepted else 'source-observed'
@@ -33,8 +35,11 @@ def project(manifest, verified, supplemental=None):
                 entry['verificationHistory'].append(dict(state=state,observedAt=source['_stateAt'],source=provenance,statusSource=supplement['sources']['statuses'] if supplement else verification.get('statusSource')))
             entry.update(row,verificationState=state,lastSeenAt=source['retrievedAt'],pendingCatalogReconciliation=bool(supplement and ident not in missing))
     current_missing={x['trackingID'] for x in current.get('requestVerification',{}).get('withheld',[])}
+    disputed=conflicts(current.get('requestVerification',{}))
+    current_missing-=disputed
     freshest=extra[-1] if extra and stamp(extra[-1]['sources']['requests'])>stamp(current) else None
     if freshest:
+        assert not disputed, 'Newer observations require reconciliation of quarantined records'
         present={r['trackingID'] for r in requests(freshest['sources']['requests'])}
         current_missing|=(eligible&present)-verified.keys()
     archive=[]

@@ -31,7 +31,7 @@ def append_source(history,source):
     from request_publication import source_identity
     if not history or source_identity(history[-1])!=source_identity(source):history.append(dict(source))
 
-def refresh():
+def refresh(first_attempt=None):
     attempt=REPORT.with_name('catalog-sources.json')
     attempt.unlink(missing_ok=True) # Never reuse a stale acquisition after a network failure.
     old=json.loads(TARGET.read_text(encoding='utf-8'))
@@ -80,15 +80,22 @@ def refresh():
     current={r['trackingID'] for r in requests(sources['requests2027'])}
     introduced=[json.loads(read(r))['trackingID'] for k,r in records.items() if k.startswith('2027/')]
     assert len(introduced)==len(set(introduced)),'Ambiguous request-to-bill identity'
-    reconciliation=reconcile(read(sources['requestStatuses2027']),raw_requests,previously_verified,introduced)
-    if reconciliation['withheld'] or old['sources']['requests2027'].get('requestVerification'):
+    reconciliation=reconcile(read(sources['requestStatuses2027']),raw_requests,previously_verified,introduced,after_retry=bool(first_attempt))
+    if first_attempt:
+        reconciliation['firstAttempt']=first_attempt
+    if reconciliation['withheld'] or first_attempt or old['sources']['requests2027'].get('requestVerification'):
         sources['requests2027']['requestVerification']={**reconciliation,'statusSource':sources['requestStatuses2027'],'previouslyVerifiedIDs':sorted(previously_verified),'introducedIDs':sorted(introduced),'verifiedAt':now()}
     assert previous<=current|set(introduced),'Public requests disappeared without introduced records; review required'
     assert len(current-previous)<=MAX_NEW_RECORDS,'Major increase in request count; review required'
     history=list(old.get('requestHistory',[]));append_source(history,old['sources']['requests2027']);append_source(history,sources['requests2027'])
     status_history=list(old.get('requestStatusHistory',[]))
     if 'requestStatuses2027' in old['sources']:append_source(status_history,old['sources']['requestStatuses2027'])
-    append_source(status_history,sources['requestStatuses2027'])
+    from request_publication import conflicts
+    # A recovered filelist can confirm an unchanged status body at a later time.
+    if conflicts(old['sources']['requests2027'].get('requestVerification',{})) != conflicts(reconciliation):
+        status_history.append(sources['requestStatuses2027'])
+    else:
+        append_source(status_history,sources['requestStatuses2027'])
     candidate={**old,'schemaVersion':2,'checkedAt':now(),'sources':sources,'records':records,'requestHistory':history,'measureHistory':measure_history,'requestStatusHistory':status_history}
     from catalog_model import derive
     data=derive(candidate)
@@ -110,7 +117,7 @@ def run():
             evidence.write_bytes(attempt.read_bytes())
             report['firstTitleConflict']=str(conflict)
             print('::warning::'+str(conflict)+'; rechecking complete official feeds once',flush=True)
-            result=refresh()
+            result=refresh(json.loads(evidence.read_bytes())['sources'])
         report.update(result);report['status']=report['reconciliation']['status']
         if report['status']=='partial':print('::warning::Partial request reconciliation; independently verified records published, withheld identities remain unresolved. See catalog-refresh.json.',flush=True)
     except Exception as error:
