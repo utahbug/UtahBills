@@ -1,5 +1,7 @@
 # UtahBills project handoff
 
+**December 30, 2026 — Scheduled recovery for GitHub review.** The 25 source files from #333 were verified against the original archive and replayed on 4ae8468. The calendar tests now use one layout snapshot. Data validation and Pages use separate jobs with a checked transfer. [Evidence, timing and boundaries](DEC30_REFRESH_RECOVERY.md). Hosted CI and subsequent publication remain separate from local tests. No production automation, changes to the schedule, PR 65 or NEWS-002.
+
 **December 29, 2026 — Request quarantine prepared locally.** Based on merged Main 01fe278. Run 329 repeated a conflicting unnumbered title on both acquisitions. [Policy and replay evidence](REQUEST_QUARANTINE.md) cover retry, joint bounds, stale history, coverage, supplemental validation and remaining automatic publication gates. No workflow or deployment changes. Require CI and scheduled acceptance before treating this as operational.
 
 **December 29, 2026 — NEWS-002 Review.** Isolated Review experiment from 4e6942c with Recent on bare entry, medium legislator names, News and lazy Related News. See [coverage, evidence and permissions](NEWS_002_REVIEW.md). Retain separate Main/Review checks and wait for hosted CI before publication. No automatic ingestion, changes to legislative refresh, PR 65 or Cloudflare deployment. RC6 remains production.
