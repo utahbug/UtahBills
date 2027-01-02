@@ -1,6 +1,6 @@
 import {readFile} from 'node:fs/promises';
 import assert from'node:assert/strict';import{chromium,webkit}from'playwright';
-const fixture=JSON.parse(await readFile('dist/data/catalog-ui.json'));for(const id of ['PMJAPMXJQE','JDPVVTMPKT']){const source=fixture.requestArchive2027.find(r=>r.trackingID===id);assert.ok(source);const active={...structuredClone(source),introducedBill:null,currentlyListed:true};fixture.requests2027=[...fixture.requests2027.filter(r=>r.trackingID!==id),active];fixture.requestArchive2027=fixture.requestArchive2027.map(r=>r.trackingID===id?active:r);fixture.measures=fixture.measures.filter(b=>b.sessionID!=='2027GS'||b.trackingID!==id)}
+const fixture=JSON.parse(await readFile('dist/data/catalog-ui.json'));for(const id of ['PMJAPMXJQE','JDPVVTMPKT']){const source=fixture.requestArchive2027.find(r=>r.trackingID===id);assert.ok(source);const active={...structuredClone(source),introducedBill:null,currentlyListed:true,verificationState:'status-verified'};fixture.requests2027=[...fixture.requests2027.filter(r=>r.trackingID!==id),active];fixture.requestArchive2027=fixture.requestArchive2027.map(r=>r.trackingID===id?active:r);fixture.measures=fixture.measures.filter(b=>b.sessionID!=='2027GS'||b.trackingID!==id)}
 const base=process.env.UTAHBILLS_BASE_URL||'http://127.0.0.1:4173/UtahBills/';
 for(const [engine,type]of Object.entries({chromium,webkit})){
  if(process.env.ENGINE&&process.env.ENGINE!==engine)continue;
