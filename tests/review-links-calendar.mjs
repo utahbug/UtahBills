@@ -5,8 +5,15 @@ const base=process.env.UTAHBILLS_BASE_URL||'http://127.0.0.1:4173/UtahBills/',ax
 for(const engine of [chromium,webkit]){const b=await engine.launch();try{
  for(const theme of ['light','dark']){const p=await b.newPage({viewport:{width:1280,height:900},colorScheme:theme});
   for(const [route,selector] of [['requests','.bill-row h2 a'],['legislators','.legislator-row h2 a'],['activity','.activity-row h2 a'],['calendar','.event-links a'],['about','main a[href]']]){
-   await p.goto(base+'review/#'+route);if(route==='activity')await p.locator('#activity-period').selectOption('thirty');const a=p.locator(selector).first();await a.waitFor();await p.mouse.move(0,0);await p.evaluate(()=>document.activeElement.blur());
-   const href=await a.getAttribute('href'),font=await a.evaluate(e=>{const s=getComputedStyle(e);return [s.fontFamily,s.fontSize,s.fontWeight]});assert.equal(await a.evaluate(e=>getComputedStyle(e).textDecorationLine),'none',route);
+   await p.goto(base+'review/#'+route);
+   if(route==='activity'){
+    // The previous range stays visible while the new event pages load.
+    await p.locator('#activity-period').selectOption('thirty');
+    await p.locator('#activity-count').filter({hasText:/recorded events/}).waitFor();
+    assert.equal(await p.locator('#activity-period').inputValue(),'thirty');
+   }
+   const a=p.locator(selector).first();await a.waitFor();await p.mouse.move(0,0);await p.evaluate(()=>document.activeElement.blur());
+   const href=await a.getAttribute('href'),font=await a.evaluate(e=>{const s=getComputedStyle(e);return [s.fontFamily,s.fontSize,s.fontWeight]});assert.ok(font.every(Boolean),route+' must have computed font styles');assert.equal(await a.evaluate(e=>getComputedStyle(e).textDecorationLine),'none',route);
    await a.hover();assert.equal(await a.evaluate(e=>getComputedStyle(e).textDecorationLine),'underline');await p.mouse.move(0,0);await p.keyboard.press('Tab');await a.focus();assert.equal(await a.evaluate(e=>getComputedStyle(e).textDecorationLine),'underline');assert.equal(await a.evaluate(e=>getComputedStyle(e).outlineWidth),'3px');assert.equal(await a.getAttribute('href'),href);assert.deepEqual(await a.evaluate(e=>{const s=getComputedStyle(e);return [s.fontFamily,s.fontSize,s.fontWeight]}),font);
    await p.mouse.move(0,0);await p.evaluate(()=>document.activeElement.blur());await p.evaluate(axe);assert.deepEqual((await p.evaluate(()=>axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa','wcag22aa']}}))).violations.map(v=>({id:v.id,targets:v.nodes.map(n=>n.target)})),[]);
    await p.screenshot({path:`test-results/review-links-calendar/${engine.name()}-${route}-${theme}.png`});
