@@ -690,30 +690,30 @@
       "sources": {
         "requests": {
           "url": "https://le.utah.gov/data/2027GS/filelist.json",
-          "path": "data/catalog-raw/691583d95a7d905a5219c27f00e49d6877d229b20323f6f8857ed6cfcbb7b7b0.json",
-          "sha256": "691583d95a7d905a5219c27f00e49d6877d229b20323f6f8857ed6cfcbb7b7b0",
-          "retrievedAt": "2026-12-30T19:37:37.366401+00:00"
+          "path": "data/catalog-raw/b1b370c09684609db31886aeae2b69a3fdafcc48e2718c62d67ac7256cd1f5ec.json",
+          "sha256": "b1b370c09684609db31886aeae2b69a3fdafcc48e2718c62d67ac7256cd1f5ec",
+          "retrievedAt": "2026-12-31T19:54:40.616445+00:00"
         },
         "statuses": {
           "url": "https://le.utah.gov/bills/billSearch.jsp?sess=2027GS&disp=all&sub=all",
-          "path": "data/catalog-raw/8c63c8024752fbd577b8440f563162f1398000be7905192aeb3902243d42bc3c.txt",
-          "sha256": "8c63c8024752fbd577b8440f563162f1398000be7905192aeb3902243d42bc3c",
-          "retrievedAt": "2026-12-30T19:37:38.217502+00:00"
+          "path": "data/catalog-raw/ea9592fa81e3cbe7eef7c33d689749843b2ff9c14762c095fd1bd492baad5351.txt",
+          "sha256": "ea9592fa81e3cbe7eef7c33d689749843b2ff9c14762c095fd1bd492baad5351",
+          "retrievedAt": "2026-12-31T19:54:41.504949+00:00"
         },
         "index": {
           "url": "https://le.utah.gov/data/2027GS/billlist.json",
-          "path": "data/catalog-raw/4cdb683dbb54d46f92c84b72193a788ed81d4db5abcccbc0896cf3a3c2d588cf.json",
-          "sha256": "4cdb683dbb54d46f92c84b72193a788ed81d4db5abcccbc0896cf3a3c2d588cf",
-          "retrievedAt": "2026-12-30T19:37:36.919590+00:00"
+          "path": "data/catalog-raw/9e60235971986e8f4ebd42acafe63fe2ebacfcfb650f537d2350cfda5e3d7516.json",
+          "sha256": "9e60235971986e8f4ebd42acafe63fe2ebacfcfb650f537d2350cfda5e3d7516",
+          "retrievedAt": "2026-12-31T19:54:40.135057+00:00"
         }
       },
       "baseline": {
-        "path": "data/observation-baselines/1feecc83861a1c5b71bf9f8ebb29580de8acb5cc0939a3c7936fa1ef54574461.json",
-        "sha256": "1feecc83861a1c5b71bf9f8ebb29580de8acb5cc0939a3c7936fa1ef54574461"
+        "path": "data/observation-baselines/176883d3e888349f951f4fb365fec44006fcc54d8365505ebc82647c7c1433a1.json",
+        "sha256": "176883d3e888349f951f4fb365fec44006fcc54d8365505ebc82647c7c1433a1"
       },
       "facts": {
-        "officialTotal": 218,
-        "matchedStatuses": 218,
+        "officialTotal": 220,
+        "matchedStatuses": 220,
         "missingIDs": []
       }
     }
