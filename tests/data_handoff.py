@@ -8,7 +8,7 @@ import tempfile
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
-from data_handoff import restore, seal
+from data_handoff import restore, seal, receipt
 
 
 class Transfer(unittest.TestCase):
@@ -42,6 +42,29 @@ class Transfer(unittest.TestCase):
         self.assertIs(receipt['productionApproved'], False)
         self.assertEqual((self.repo/'data/extra.bin').read_bytes(), bytes(range(256)))
         self.assertEqual((self.repo/'data/catalog.json').read_bytes(), b'new')
+
+    def test_independent_replay(self):
+        components = dict.fromkeys(['CALENDAR','CATALOG','OBSERVATION','TEXT','ARCHIVE'],'success')
+        publication = dict(verifiedTotal=1, withheld=[dict(trackingID='OLD', retained=True)])
+        manifest = dict(baseCommit='base', run='336', attempt='1', event='schedule',
+                        components=components, coverage=dict(requests=publication, measures=1))
+        old = dict(trackingID='OLD', currentlyListed=False, verificationState='stale-retained', introducedBill=None)
+        converted = dict(trackingID='NEW', currentlyListed=True, verificationState='status-verified', introducedBill='HB0001')
+        data = dict(requestPublication=publication, requests2027=[], requestArchive2027=[old,converted],
+                    measures=[dict(sessionID='2027GS',billNumber='HB0001',trackingID='NEW')])
+        def replay(event='schedule', attempt='1'):
+            return receipt(manifest, data, 'digest', event, attempt)
+        self.assertEqual(replay()['conversions'],1)
+        self.assertIs(replay()['productionApproved'],False)
+        with self.assertRaises(ValueError): replay('pull_request')
+        with self.assertRaises(ValueError): replay(attempt='2')
+        for row,key,bad in [(converted,'introducedBill',None),(converted,'introducedBill','SB0002'),
+                            (old,'verificationState','status-verified'),(old,'currentlyListed',True),(data,'requests2027',[old]),
+                            (components,'TEXT','unknown')]:
+            original = row[key]
+            row[key] = bad
+            with self.assertRaises(ValueError): replay()
+            row[key] = original
 
     def test_empty_pull_request_delta(self):
         digest = seal(self.repo, self.bundle, '11', 'pull_request', {})

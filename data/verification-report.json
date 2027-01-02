@@ -15,8 +15,8 @@
       "retrievedAt": "2026-10-21T15:44:19.925740+00:00"
     }
   },
-  "catalogCheckedAt": "2026-12-31T19:56:05.029119+00:00",
-  "voteAcquisitionCheckedAt": "2026-12-31T19:58:03.211863+00:00",
+  "catalogCheckedAt": "2027-01-01T19:55:48.164532+00:00",
+  "voteAcquisitionCheckedAt": "2027-01-01T19:58:41.770490+00:00",
   "sessions": {
     "2026": {
       "expected": 1016,
@@ -38,19 +38,26 @@
       "emptyIndex": false,
       "missing": [],
       "sourceUrl": "https://le.utah.gov/data/2027GS/billlist.json",
-      "checkedAt": "2026-12-31T19:54:40.135057+00:00",
-      "publicRequests": 220,
-      "verifiedPublicRequests": 220,
+      "checkedAt": "2027-01-01T19:55:38.624891+00:00",
+      "publicRequests": 219,
+      "verifiedPublicRequests": 219,
       "sourceObservedRequests": 0,
-      "visiblePublicRequests": 220,
+      "visiblePublicRequests": 219,
       "requestObservationCoverage": null,
       "requestPublication": {
-        "status": "success",
+        "status": "partial",
         "officialTotal": 220,
-        "verifiedTotal": 220,
-        "withheld": []
+        "verifiedTotal": 219,
+        "withheld": [
+          {
+            "trackingID": "JRVDFXPOCA",
+            "kind": "title-conflict",
+            "retained": true,
+            "reason": "Request and status titles disagree after full retry"
+          }
+        ]
       },
-      "requestsCheckedAt": "2026-12-31T19:54:40.616445+00:00",
+      "requestsCheckedAt": "2027-01-01T19:55:39.005195+00:00",
       "humanListingIntroducedCount": 242,
       "listingMissingFromIndex": [],
       "indexMissingFromListing": []

@@ -1,5 +1,7 @@
 # UtahBills project handoff
 
+**January 1, 2027 — PR #68 recovery.** Reconciled December 31 Main 099b24a and the original seven files from scheduled run #336. The unchanged-index regression now exercises full conflict retry. A read-only replay verifies the source handoff before Pages. [Evidence, boundaries and scheduler assessment](JAN01_RECOVERY.md). Hosted validation and acceptance remain separate. No schedule or production change.
+
 **December 30, 2026 — Scheduled recovery for GitHub review.** The 25 source files from #333 were verified against the original archive and replayed on 4ae8468. The calendar tests now use one layout snapshot. Data validation and Pages use separate jobs with a checked transfer. [Evidence, timing and boundaries](DEC30_REFRESH_RECOVERY.md). Hosted CI and subsequent publication remain separate from local tests. No production automation, changes to the schedule, PR 65 or NEWS-002.
 
 **December 29, 2026 — Request quarantine prepared locally.** Based on merged Main 01fe278. Run 329 repeated a conflicting unnumbered title on both acquisitions. [Policy and replay evidence](REQUEST_QUARANTINE.md) cover retry, joint bounds, stale history, coverage, supplemental validation and remaining automatic publication gates. No workflow or deployment changes. Require CI and scheduled acceptance before treating this as operational.

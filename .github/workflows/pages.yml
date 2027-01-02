@@ -128,6 +128,10 @@ jobs:
           python3 tests/activity_data.py
           python3 tests/version_data.py
           python3 tests/text_acquisition.py
+      - name: Validate raw evidence and votes before handoff
+        run: |
+          node scripts/validate.mjs
+          python3 tests/vote_data.py
       - name: Seal data independently of Main and Review browser checks
         id: seal
         env:
@@ -144,16 +148,34 @@ jobs:
           path: test-results/data-handoff/
           if-no-files-found: error
           retention-days: 14
-      - name: Pass the independent observation fixture to the browser suite
-        uses: actions/upload-artifact@v4
+
+  verify_snapshot:
+    needs: validate_data
+    permissions:
+      contents: read
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
         with:
-          name: browser-fixture-${{ github.run_id }}-${{ github.run_attempt }}
-          path: test-results/phase4q-independent.json
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: source-tested-data-${{ github.run_id }}-${{ needs.validate_data.outputs.attempt }}
+          path: test-results/data-handoff
+      - name: Independently replay verified data and check quarantine and conversions
+        env:
+          EXPECTED_DIGEST: ${{ needs.validate_data.outputs.digest }}
+          SOURCE_ATTEMPT: ${{ needs.validate_data.outputs.attempt }}
+        run: python3 scripts/data_handoff.py verify
+      - uses: actions/upload-artifact@v4
+        with:
+          name: snapshot-receipt-${{ github.run_id }}-${{ github.run_attempt }}
+          path: test-results/snapshot-receipt.json
           if-no-files-found: error
-          retention-days: 7
+          retention-days: 14
 
   build:
-    needs: validate_data
+    needs: [validate_data, verify_snapshot]
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
@@ -171,10 +193,8 @@ jobs:
         env:
           EXPECTED_DIGEST: ${{ needs.validate_data.outputs.digest }}
         run: python3 scripts/data_handoff.py restore
-      - uses: actions/download-artifact@v4
-        with:
-          name: browser-fixture-${{ github.run_id }}-${{ needs.validate_data.outputs.attempt }}
-          path: test-results
+      - name: Generate browser-only observation fixture
+        run: python3 tests/supplemental_requests.py Supplemental.test_actual_273_270_evidence
       - run: npm ci
       - run: npm run build
       - run: npx playwright install --with-deps chromium webkit

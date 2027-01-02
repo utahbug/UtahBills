@@ -68,14 +68,35 @@ class CatalogTests(unittest.TestCase):
    self.assertEqual(target.read_text(encoding='utf-8'),before)
  def test_unchanged_records_reused(self):
   # No per-bill requests permitted during an unchanged-index refresh.
-  byurl={s['url']:s for s in self.manifest['sources'].values()}
+  from request_publication import conflicts
+  feeds=[self.manifest['sources'][key] for key in ('index2027','requests2027','requestStatuses2027')]
+  # HTTP returns fresh descriptors, never prior verification receipts.
+  byurl={src['url']:{k:src[k] for k in ('url','path','sha256','retrievedAt')} for src in feeds}
+  publication=self.data['requestPublication']
+  disputed=conflicts(publication)
   with tempfile.TemporaryDirectory() as d:
    target=pathlib.Path(d)/'catalog.json';fresh=copy.deepcopy(self.manifest)
    for item in json.loads(model.read(fresh['sources']['index2027'])):
     entry=fresh['records']['2027/'+item['number']];entry['retrievedAt']=refresh.now();entry['lastActionTime']=item.get('lastActionTime')
    target.write_text(json.dumps(fresh),encoding='utf-8')
-   with patch.object(refresh,'TARGET',target),patch.object(refresh,'CACHE',pathlib.Path(d)/'cache.json'),patch.object(refresh,'get',side_effect=lambda u:byurl[u]) as getter:
-    refresh.refresh();self.assertEqual(getter.call_count,3)
+   report=target.with_name('catalog-refresh.json')
+   with patch.object(refresh,'REPORT',report),patch.object(refresh,'TARGET',target),patch.object(refresh,'CACHE',target.with_name('cache.json')),patch.object(refresh,'get',side_effect=lambda u:byurl[u].copy()) as getter:
+    refresh.run()
+   self.assertEqual([c.args[0] for c in getter.call_args_list],list(byurl)*(2 if disputed else 1))
+   receipt=json.loads(report.read_bytes())
+   if disputed:
+    self.assertIn(receipt['firstTitleConflict'],{'Request/status title mismatch for '+ident for ident in disputed})
+    first=json.loads((report.parent/'catalog-attempt-raw/first-title-conflict.json').read_bytes())
+    self.assertEqual(list(first['sources'].values()),[byurl[feeds[i]['url']] for i in (1,2,0)])
+   else:self.assertNotIn('firstTitleConflict',receipt)
+   candidate=json.loads(target.read_bytes())
+   self.assertEqual(candidate['records'],fresh['records'])
+   data=model.derive(candidate)
+   self.assertEqual(data['requestPublication'],publication)
+   self.assertEqual(data['requests2027'],self.data['requests2027'])
+   self.assertEqual(data['requestArchive2027'],self.data['requestArchive2027'])
+   self.assertEqual(receipt['requestStatusesVerified'],publication['verifiedTotal'])
+   self.assertEqual(receipt['linkedRequests'],sum(bool(r['introducedBill']) for r in self.data['requestArchive2027']))
  def test_official_request_status_coverage_and_example(self):
   from request_status import validate_statuses,parse_statuses
   source=self.manifest['sources']['requestStatuses2027'];rows=validate_statuses(model.read(source),self.data['requests2027'])
