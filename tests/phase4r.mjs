@@ -12,7 +12,7 @@ try {
  assert.match(await page.locator('#count-info').textContent(),new RegExp(`${publication.officialTotal} source requests.*${publication.verifiedTotal} statuses verified`));
  // Explicit historical active-state fixture; later conversions must not invalidate these requirements.
  const ids=['DFTEVYMLXT','VYQQDPXGUY'],before=structuredClone(catalog);
- const active=ids.map(id=>{const record=(catalog.requestArchive2027||catalog.requests2027).find(r=>r.trackingID===id);assert.ok(record,'Preserved original request identity');return {...structuredClone(record),introducedBill:null,currentlyListed:true,officialStatus:'In Process'}});
+ const active=ids.map(id=>{const record=(catalog.requestArchive2027||catalog.requests2027).find(r=>r.trackingID===id);assert.ok(record,'Preserved original request identity');return {...structuredClone(record),introducedBill:null,currentlyListed:true,verificationState:'status-verified',officialStatus:'In Process'}});
  before.requests2027=[...before.requests2027.filter(r=>!ids.includes(r.trackingID)),...active];
  before.requestArchive2027=[...before.requestArchive2027.filter(r=>!ids.includes(r.trackingID)),...active];
  before.sourceObservedRequests2027=before.sourceObservedRequests2027.filter(r=>!ids.includes(r.trackingID));

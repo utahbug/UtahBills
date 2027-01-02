@@ -1,3 +1,4 @@
+import {sessionFixture,interceptSession} from './fixtures/session-transition.mjs';
 import {savedRequestEvents,showRequestWindow} from './fixtures/request-activity.mjs';
 const events=await savedRequestEvents();
 import {chromium} from 'playwright';
@@ -43,5 +44,38 @@ try {
   }
   await page.close();
  }
+ // Exercise both states even after all official discrepancies reconcile.
+ const pair=await browser.newPage();
+ const snapshot=sessionFixture(saved,0,200);
+ const [held,verified]=snapshot.requests2027;
+ Object.assign(held,{currentlyListed:false,verificationState:'stale-retained',lastSeenAt:'2026-12-01T18:00:00Z'});
+ snapshot.requests2027=snapshot.requests2027.slice(1);
+ snapshot.requestObservationCoverage=null;
+ snapshot.requestPublication={status:'partial',officialTotal:200,verifiedTotal:199,
+  withheld:[{trackingID:held.trackingID,kind:'title-conflict',retained:true}]};
+ await interceptSession(pair,snapshot);
+ await pair.goto(base+'#requests');
+ await pair.locator('.bill-row').first().waitFor();
+ await pair.locator('.export-menu>summary').click();
+ const download=pair.waitForEvent('download');
+ await pair.getByRole('button',{name:'Export CSV',exact:true}).click();
+ const csv=await readFile(await (await download).path(),'utf8');
+ assert.ok(!csv.includes(held.trackingID));
+ for(const r of snapshot.requests2027)assert.ok(csv.includes(r.trackingID),r.trackingID);
+ await pair.locator('#search').fill(held.trackingID);
+ assert.equal(await pair.locator('.bill-row').count(),0);
+ for(const row of [verified,held]){
+  await pair.goto(base+'#request/'+row.trackingID);
+  await pair.waitForFunction(id=>document.querySelector('.tracking-id')?.textContent===id,row.trackingID);
+  const note=await pair.locator('.note').innerText();
+  if(row===verified)assert.equal(note,'Official status: '+verified.officialStatus);
+  else{
+   assert.match(note,/^Previous record only\. Official titles disagree\. Current title and status are pending verification\. Last verified /);
+   assert.doesNotMatch(note,/Official status:|In Process/);
+   await pair.locator('.request-source-trigger').click();
+   assert.ok((await pair.locator('.request-sources').innerText()).includes('Previously verified status: '+held.officialStatus));
+  }
+ }
+ await pair.close();
  console.log('Partial publication: counts, verified-subset exclusion, qualified source observations, Activity/detail navigation, keyboard, 320/1280px, enlarged text, 200% zoom and axe passed.');
 } finally {await browser.close()}

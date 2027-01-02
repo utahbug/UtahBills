@@ -1,3 +1,4 @@
+import {calendarGeometry} from './fixtures/calendar-geometry.mjs';
 import assert from 'node:assert/strict';
 import {chromium,webkit,devices} from 'playwright';
 import {readFile,mkdir} from 'node:fs/promises';
@@ -13,9 +14,9 @@ for(const engine of [chromium,webkit]){const b=await engine.launch();try{
   assert.equal(await p.locator('.review-month-controls #calendar-toggle').count(),1);assert.equal(await p.locator('.review-month-controls #calendar-month').count(),1);
   await p.evaluate(()=>window.originalCalendarToggle=document.querySelector('#calendar-toggle'));
   if(enlarged)await p.evaluate(()=>{const es=[...document.querySelectorAll('main *')],sizes=es.map(e=>parseFloat(getComputedStyle(e).fontSize));es.forEach((e,i)=>e.style.fontSize=sizes[i]*2+'px')});
-  const first=await toggle.boundingBox(),second=await key.boundingBox();assert.ok(second.y>=first.y+first.height-1);if(width>360){const a=await month.locator('xpath=ancestor::label').boundingBox(),e=await type.locator('xpath=ancestor::label').boundingBox();assert.ok(Math.abs(a.x-e.x)<1);assert.ok(Math.abs(first.x-second.x)<1,'Shared second-column alignment')}
-  if(!enlarged&&width>=390){const a=await month.boundingBox(),t=await toggle.boundingBox();assert.ok(Math.abs(a.y+a.height/2-t.y-t.height/2)<2,'Month/toggle same row')}
-  for(const control of [month,toggle,type,key]){const r=await control.boundingBox();assert.ok(r.width>=44&&r.height>=44,JSON.stringify({name,r}));assert.ok(r.x>=0&&r.x+r.width<=width+1)}
+  const geometry=await calendarGeometry(p),{toggle:first,key:second}=geometry;assert.ok(second.y>=first.y+first.height-1);if(width>360){const {monthLabel:a,event:e}=geometry;assert.ok(Math.abs(a.x-e.x)<1);assert.ok(Math.abs(first.x-second.x)<1,'Shared second-column alignment')}
+  if(!enlarged&&width>=390){const {month:a,toggle:t}=geometry;assert.ok(Math.abs(a.y+a.height/2-t.y-t.height/2)<2,'Month/toggle same row')}
+  for(const r of [geometry.month,geometry.toggle,geometry.type,geometry.key]){assert.ok(r.width>=44&&r.height>=44,JSON.stringify({name,r}));assert.ok(r.x>=0&&r.x+r.width<=width+1)}
   assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1),false);
   await toggle.focus();await p.keyboard.press('Enter');assert.equal(await toggle.getAttribute('aria-expanded'),'true');assert.ok(await p.locator('#calendar-grid').isVisible());await toggle.click();assert.equal(await toggle.getAttribute('aria-expanded'),'false');
   await type.focus();await p.keyboard.press('Tab');assert.equal(await key.evaluate(e=>e===document.activeElement),true);assert.notEqual(await key.evaluate(e=>getComputedStyle(e).outlineStyle),'none');await p.keyboard.press('Enter');await p.locator('#review-key-dates-dialog[open]').waitFor();await p.keyboard.press('Escape');await p.waitForFunction(()=>document.activeElement.id==='review-key-dates');
